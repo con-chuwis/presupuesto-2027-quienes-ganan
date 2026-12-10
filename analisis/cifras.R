@@ -312,4 +312,4 @@ dir.create("salida", showWarnings = FALSE)
 guardar_cifras("salida/cifras.json", entradas = c(file.path(PROCESADO, "entidad_anio.csv"), file.path(PROCESADO, "gasto_funcional.csv"),
                                                     file.path(PROCESADO, "flujos_cuentas.csv.gz"), file.path(RES, "entidades.csv")))
 x <- jsonlite::fromJSON("salida/cifras.json")$cifras
-for (k in names(x)) cat(sprintf("%-38s %12s %s\n", k, format(round(x[[k]]$valor, 1), big.mark = ".", decimal.mark = ","), x[[k]]$unidad %||% ""))
+for (k in names(x)) cat(sprintf("%-38s %12s %s\n", k, format(round(x[[k]]$valor, if (identical(x[[k]]$unidad, "Bs/USD")) 2 else 1), big.mark = ".", decimal.mark = ","), x[[k]]$unidad %||% ""))

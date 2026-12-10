@@ -19,14 +19,17 @@ veces la misma plata). El detalle de cada cifra está en `salida/cifras.json`.
   real**, con la inflación de 10,7 % que supone el proyecto.
 - **YPFB y el Tesoro General de la Nación (TGN) explican el aumento.** YPFB pasa de Bs 43.904 a 62.745 millones y el TGN
   de 45.576 a 56.893 millones; juntos se llevan el 105 % del aumento nominal del total.
-- **El resto del Estado cae**: de Bs 129.254 a 127.769 millones, 1,2 % menos en nominal y **10,7 % menos en real**
+- **El resto del Estado cae**: de Bs 129.254 a 127.769 millones, 1,1 % menos en nominal y **10,7 % menos en real**
   (Bs 13.835 millones menos, en bolivianos de 2026).
 - Por función, en el resto del Estado y en real: políticas económicas −22,0 %, medio ambiente −15,2 %, administración
   −9,4 %, orden y seguridad −4,5 %, políticas sociales −4,3 % (salud −5,9 %, educación −5,5 %).
 - **La inversión en obras y equipos** (formación bruta de capital fijo) cae 22,4 % en nominal y 29,9 % en real.
 - Por grupo de entidades, en real: gobernaciones +5,5 %, municipios −4,5 %, universidades −6,4 %, cajas de salud −9,9 %,
   ministerios −12,7 %, entidades descentralizadas −16,2 %.
-- **Sensibilidad a la inflación.** El 10,7 % es la inflación de fin de 2027 que proyecta el Gobierno y el FMI. El FMI
+- **Municipios.** Las transferencias de capital que reciben de otras entidades públicas (dinero para obras) bajan de
+  Bs 1.115 a 379 millones. De los 55 municipios que dependían de ellas para al menos un cuarto de su gasto de 2026,
+  pierden 49 (mediana −28,8 % en real); de los 132 que no recibían nada, la mediana sube 3,7 %.
+- **Sensibilidad a la inflación.** El 10,7 % es la inflación de fin de 2027 que proyectan el Gobierno y el FMI. El FMI
   proyecta 15,8 % de promedio anual, que es la que corresponde a comparar dos presupuestos anuales. Con ella, el total
   baja 2,3 % en real, el resto del Estado cae 14,6 % y la inversión en obras, 33,0 %.
 
