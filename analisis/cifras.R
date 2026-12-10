@@ -307,6 +307,11 @@ cifra("sensibilidad.resto.caida_real", -real_fmi(r26, r27), "%", "Resto del Esta
 cifra("sensibilidad.obras.caida_real", -real_fmi(s(eco, "fbkf", 2026), s(eco, "fbkf", 2027)), "%", "Inversión, caída con la inflación promedio del FMI, en positivo")
 xg <- filter(g, grupo == "Gobernaciones")
 cifra("sensibilidad.gobernaciones.var_real", real_fmi(xg$a, xg$b), "%", "Gobernaciones, con la inflación promedio del FMI")
+# Caídas que el texto escribe en positivo ("54,1 % menos"): la misma variación, con el signo cambiado
+caida <- function(desde, clave) cifra(clave, -.cifras$datos[[desde]]$valor, "%", paste0("-", desde, ", en positivo"))
+caida("produccion.var_real", "produccion.caida_real"); caida("obras.var_nominal", "obras.caida_nominal")
+caida("obras.var_real", "obras.caida_real"); caida("municipios.inversion.var_real", "municipios.inversion.caida_real")
+caida("resto.economica.var_nominal", "resto.economica.caida_nominal"); caida("sensibilidad.total.var_real", "sensibilidad.total.caida_real")
 cifra("tipo_cambio.2026", TIPO_CAMBIO[["2026"]], "Bs/USD"); cifra("tipo_cambio.2027", TIPO_CAMBIO[["2027"]], "Bs/USD")
 
 dir.create("salida", showWarnings = FALSE)

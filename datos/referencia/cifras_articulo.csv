@@ -269,5 +269,11 @@
 "sensibilidad.resto.caida_real","Resto del Estado, caída con la inflación promedio del FMI, en positivo","%","14,6",1,14.6364220726825
 "sensibilidad.obras.caida_real","Inversión, caída con la inflación promedio del FMI, en positivo","%","33,0",1,32.966412318292
 "sensibilidad.gobernaciones.var_real","Gobernaciones, con la inflación promedio del FMI","%","0,9",1,0.888157661791
+"produccion.caida_real","-produccion.var_real, en positivo","%","54,1",1,54.0673359994773
+"obras.caida_nominal","-obras.var_nominal, en positivo","%","22,4",1,22.3751054645822
+"obras.caida_real","-obras.var_real, en positivo","%","29,9",1,29.8781440511131
+"municipios.inversion.caida_real","-municipios.inversion.var_real, en positivo","%","22,4",1,22.4358698089611
+"resto.economica.caida_nominal","-resto.economica.var_nominal, en positivo","%","13,7",1,13.6914756027658
+"sensibilidad.total.caida_real","-sensibilidad.total.var_real, en positivo","%","2,3",1,2.3242279857683
 "tipo_cambio.2026","tipo_cambio.2026","Bs/USD","6,96",2,6.96
 "tipo_cambio.2027","tipo_cambio.2027","Bs/USD","12,02",2,12.02
