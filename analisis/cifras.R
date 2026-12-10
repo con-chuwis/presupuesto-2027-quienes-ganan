@@ -143,6 +143,7 @@ cifra("aumento.ypfb_tgn.pct", 100 * ((s(y, "gasto", 2027) + s(tg, "gasto", 2027)
 # Todo el Estado, políticas económicas (con YPFB y el TGN)
 de <- filter(fun, categoria == "Políticas económicas")
 cifra("todo.economica.var_real", real(s(de, "monto", 2026), s(de, "monto", 2027)), "%", "Con YPFB y el TGN")
+cifra("todo.economica.var_nominal", nom(s(de, "monto", 2026), s(de, "monto", 2027)), "%", "Con YPFB y el TGN")
 
 # Resto del Estado por categoría funcional (asignado con la estructura 2025)
 fr <- fun |> filter(!codigo %in% c(99, 513))
@@ -156,6 +157,7 @@ for (k in list(c("social", "Políticas sociales"), c("economica", "Políticas ec
 for (k in list(c("salud", 7), c("educacion", 9), c("proteccion", 10))) {
   d <- filter(fr, finalidad == as.integer(k[2]))
   cifra(paste0("resto.", k[1], ".var_real"), real(s(d, "monto", 2026), s(d, "monto", 2027)), "%")
+  cifra(paste0("resto.", k[1], ".var_nominal"), nom(s(d, "monto", 2026), s(d, "monto", 2027)), "%")
 }
 fs <- function(f) { d <- filter(fr, finalidad == f); -real(s(d, "monto", 2026), s(d, "monto", 2027)) }
 cifra("resto.salud.caida_real", fs(7), "%", "Caída real de salud (finalidad 07), en positivo")
@@ -186,6 +188,8 @@ e <- function(cod, clave, nota = NULL) {
   x <- filter(ent, codigo == cod)
   cifra(paste0(clave, ".2026"), x$m2026, "MBs", nota); cifra(paste0(clave, ".2027"), x$m2027, "MBs")
   cifra(paste0(clave, ".var_real"), x$var_real, "%"); cifra(paste0(clave, ".dif_real"), x$dif_real, "MBs")
+  cifra(paste0(clave, ".var_nominal"), x$var_nominal, "%")
+  cifra(paste0(clave, ".caida_nominal"), -x$var_nominal, "%", "La variación nominal en positivo (el artÃ­culo dice 'X % menos')")
 }
 e(572, "emapa"); e(132, "sedem"); e(517, "comibol"); e(573, "mutun"); e(599, "eba"); e(291, "abc")
 e(41, "produccion", "Ministerio de Desarrollo Productivo, Rural y Agua con los que absorbe (Desarrollo Rural y Tierras, Medio Ambiente y Agua)")
@@ -203,6 +207,7 @@ cifra("obras_publicas.inversion.2026", s(filter(eco, codigo == 81), "fbkf", 2026
 cifra("obras_publicas.inversion.2027", s(filter(eco, codigo == 81), "fbkf", 2027), "MBs")
 cifra("sector_obras.inversion.2026", s(sop, "fbkf", 2026), "MBs", "Ministerio de Obras Públicas + ABC + Agencia Estatal de Vivienda")
 cifra("sector_obras.inversion.2027", s(sop, "fbkf", 2027), "MBs")
+cifra("sector_obras.inversion.caida_nominal", -nom(s(sop, "fbkf", 2026), s(sop, "fbkf", 2027)), "%", "En positivo (el artÃ­culo dice 'invierten X % menos bolivianos')")
 cifra("sector_obras.inversion.caida_real", -real(s(sop, "fbkf", 2026), s(sop, "fbkf", 2027)), "%", "Caída real, en positivo (el artÃ­culo dice 'invierten X % menos')")
 cifra("gestora.transferencias.2027", cta(595, "1.2.7.1", 2027), "MBs", "Transferencias al sector privado de la Gestora en 2027 (nuevas)")
 
@@ -226,6 +231,14 @@ tramo <- function(d, clave) {
 tramo(filter(mu, dependencia_capital >= 0.25), "municipios.dep25")
 tramo(filter(mu, tc2026 == 0), "municipios.dep0")
 
+# Las tres situaciones frente a la inflación esperada, entidad por entidad, sin YPFB ni el Tesoro: recibe menos
+# bolivianos que en 2026; recibe más, pero sube menos que la inflación; sube más que la inflación.
+sit <- filter(ent, !grupo %in% c("YPFB", "Tesoro General de la Nación (deuda, rentas y previsiones)"), m2026 > 0, m2027 > 0)
+cifra("situacion.entidades", nrow(sit), "", "Entidades con presupuesto en los dos años, sin YPFB ni el Tesoro")
+cifra("situacion.menos_bolivianos", sum(sit$var_nominal < 0), "")
+cifra("situacion.bajo_inflacion", sum(sit$var_nominal >= 0 & sit$var_real < 0), "")
+cifra("situacion.sobre_inflacion", sum(sit$var_real >= 0), "")
+
 # Grupos institucionales (medidos)
 g <- read_csv(file.path(RES, "tipo_grupo.csv"), show_col_types = FALSE) |> group_by(grupo) |> summarise(a = sum(m2026), b = sum(m2027))
 gg <- function(nombre, clave) { x <- filter(g, grupo == nombre); cifra(paste0(clave, ".var_real"), real(x$a, x$b), "%"); cifra(paste0(clave, ".var_nominal"), nom(x$a, x$b), "%"); cifra(paste0(clave, ".caida_real"), -real(x$a, x$b), "%", "La caída real, en positivo (el artÃ­culo dice 'pierden')"); cifra(paste0(clave, ".2027"), x$b, "MBs"); cifra(paste0(clave, ".2026"), x$a, "MBs") }
@@ -233,6 +246,10 @@ gg("Gobernaciones", "gobernaciones"); gg("Municipios y autonomías indígenas y 
 gg("Universidades públicas", "universidades"); gg("Seguridad social (cajas de salud)", "cajas")
 gg("Nivel central: ministerios, órganos y control", "ministerios"); gg("Nivel central: entidades descentralizadas", "descentralizadas")
 gg("Otras empresas públicas", "otras_empresas")
+# Peso de cada grupo en el gasto consolidado total (no depende de la inflación)
+peso <- function(nombre, clave) { x <- filter(g, grupo == nombre); cifra(paste0(clave, ".peso_2026"), 100 * x$a / sum(g$a), "%"); cifra(paste0(clave, ".peso_2027"), 100 * x$b / sum(g$b), "%") }
+peso("YPFB", "ypfb"); peso("Tesoro General de la Nación (deuda, rentas y previsiones)", "tgn")
+peso("Nivel central: entidades descentralizadas", "descentralizadas"); peso("Nivel central: ministerios, órganos y control", "ministerios")
 
 # Territorios: lo que reciben gobernaciones y municipios (transferencias públicas + regalías) frente a lo que gastan
 terr <- eco$codigo[eco$nivel %in% c("GAD", "GAM", "GAIOC", "GAR")]
@@ -311,6 +328,7 @@ cifra("sensibilidad.gobernaciones.var_real", real_fmi(xg$a, xg$b), "%", "Goberna
 caida <- function(desde, clave) cifra(clave, -.cifras$datos[[desde]]$valor, "%", paste0("-", desde, ", en positivo"))
 caida("produccion.var_real", "produccion.caida_real"); caida("obras.var_nominal", "obras.caida_nominal")
 caida("obras.var_real", "obras.caida_real"); caida("municipios.inversion.var_real", "municipios.inversion.caida_real")
+caida("resto.economica.var_real", "resto.economica.caida_real"); caida("resto.social.var_real", "resto.social.caida_real")
 caida("resto.economica.var_nominal", "resto.economica.caida_nominal"); caida("sensibilidad.total.var_real", "sensibilidad.total.caida_real")
 cifra("tipo_cambio.2026", TIPO_CAMBIO[["2026"]], "Bs/USD"); cifra("tipo_cambio.2027", TIPO_CAMBIO[["2027"]], "Bs/USD")
 

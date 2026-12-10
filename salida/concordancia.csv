@@ -34,6 +34,7 @@
 "resto.perdida_real","Lo que pierde el resto del Estado, en bolivianos de 2026, en positivo","millones de Bs","13.835",13834.935287271,13834.935287271,0,0.5,TRUE
 "aumento.ypfb_tgn.pct","Parte del aumento nominal del gasto que se llevan YPFB y el TGN","%","105,2",105.17945650845,105.17945650845,0,0.05,TRUE
 "todo.economica.var_real","Con YPFB y el TGN","%","4,1",4.09930483975987,4.09930483975987,0,0.05,TRUE
+"todo.economica.var_nominal","Con YPFB y el TGN","%","15,2",15.2379304576141,15.2379304576141,0,0.05,TRUE
 "resto.social.2026","resto.social.2026","millones de Bs","60.489",60489.1992303692,60489.1992303692,0,0.5,TRUE
 "resto.social.2027","resto.social.2027","millones de Bs","64.064",64064.3627260235,64064.3627260235,0,0.5,TRUE
 "resto.social.var_real","resto.social.var_real","%","-4,3",-4.32663386846441,-4.32663386846441,0,0.05,TRUE
@@ -55,8 +56,11 @@
 "resto.ambiente.var_real","resto.ambiente.var_real","%","-15,2",-15.1607800530126,-15.1607800530126,0,0.05,TRUE
 "resto.ambiente.var_nominal","resto.ambiente.var_nominal","%","-6,1",-6.08298351868497,-6.08298351868497,0,0.05,TRUE
 "resto.salud.var_real","resto.salud.var_real","%","-5,9",-5.86097734411022,-5.86097734411022,0,0.05,TRUE
+"resto.salud.var_nominal","resto.salud.var_nominal","%","4,2",4.21189808006999,4.21189808006999,0,0.05,TRUE
 "resto.educacion.var_real","resto.educacion.var_real","%","-5,5",-5.51366238446426,-5.51366238446426,0,0.05,TRUE
+"resto.educacion.var_nominal","resto.educacion.var_nominal","%","4,6",4.59637574039806,4.59637574039806,0,0.05,TRUE
 "resto.proteccion.var_real","resto.proteccion.var_real","%","20,2",20.2436800121321,20.2436800121321,0,0.05,TRUE
+"resto.proteccion.var_nominal","resto.proteccion.var_nominal","%","33,1",33.1097537734302,33.1097537734302,0,0.05,TRUE
 "resto.salud.caida_real","Caída real de salud (finalidad 07), en positivo","%","5,9",5.86097734411022,5.86097734411022,0,0.05,TRUE
 "resto.educacion.caida_real","Caída real de educación (finalidad 09), en positivo","%","5,5",5.51366238446426,5.51366238446426,0,0.05,TRUE
 "obras.2026","Formación bruta de capital fijo: construcciones, maquinaria y equipo, estudios","millones de Bs","25.536",25536.23875,25536.23875,0,0.5,TRUE
@@ -83,82 +87,122 @@
 "emapa.2027","emapa.2027","millones de Bs","1.470",1469.885861,1469.885861,0,0.5,TRUE
 "emapa.var_real","emapa.var_real","%","-67,7",-67.6823868025176,-67.6823868025176,0,0.05,TRUE
 "emapa.dif_real","emapa.dif_real","millones de Bs","-2.781",-2780.81679946161,-2780.81679946161,0,0.5,TRUE
+"emapa.var_nominal","emapa.var_nominal","%","-64,2",-64.224402190387,-64.224402190387,0,0.05,TRUE
+"emapa.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","64,2",64.224402190387,64.224402190387,0,0.05,TRUE
 "sedem.2026","sedem.2026","millones de Bs","3.933",3933.071689,3933.071689,0,0.5,TRUE
 "sedem.2027","sedem.2027","millones de Bs","1.941",1941.455238,1941.455238,0,0.5,TRUE
 "sedem.var_real","sedem.var_real","%","-55,4",-55.40892950025,-55.40892950025,0,0.05,TRUE
 "sedem.dif_real","sedem.dif_real","millones de Bs","-2.179",-2179.2729193523,-2179.2729193523,0,0.5,TRUE
+"sedem.var_nominal","sedem.var_nominal","%","-50,6",-50.6376849567768,-50.6376849567768,0,0.05,TRUE
+"sedem.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","50,6",50.6376849567768,50.6376849567768,0,0.05,TRUE
 "comibol.2026","comibol.2026","millones de Bs","5.752",5752.010559,5752.010559,0,0.5,TRUE
 "comibol.2027","comibol.2027","millones de Bs","4.182",4182.347034,4182.347034,0,0.5,TRUE
 "comibol.var_real","comibol.var_real","%","-34,3",-34.3170317658542,-34.3170317658542,0,0.05,TRUE
 "comibol.dif_real","comibol.dif_real","millones de Bs","-1.974",-1973.91929070732,-1973.91929070732,0,0.5,TRUE
+"comibol.var_nominal","comibol.var_nominal","%","-27,3",-27.2889541648006,-27.2889541648006,0,0.05,TRUE
+"comibol.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","27,3",27.2889541648006,27.2889541648006,0,0.05,TRUE
 "mutun.2026","mutun.2026","millones de Bs","1.451",1450.806011,1450.806011,0,0.5,TRUE
 "mutun.2027","mutun.2027","millones de Bs","401",401.273922,401.273922,0,0.5,TRUE
 "mutun.var_real","mutun.var_real","%","-75,0",-75.014734453196,-75.014734453196,0,0.05,TRUE
 "mutun.dif_real","mutun.dif_real","millones de Bs","-1.088",-1088.31827658266,-1088.31827658266,0,0.5,TRUE
+"mutun.var_nominal","mutun.var_nominal","%","-72,3",-72.341311039688,-72.341311039688,0,0.05,TRUE
+"mutun.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","72,3",72.341311039688,72.341311039688,0,0.05,TRUE
 "eba.2026","eba.2026","millones de Bs","891",891.359629,891.359629,0,0.5,TRUE
 "eba.2027","eba.2027","millones de Bs","476",476.470488,476.470488,0,0.5,TRUE
 "eba.var_real","eba.var_real","%","-51,7",-51.7124217525244,-51.7124217525244,0,0.05,TRUE
 "eba.dif_real","eba.dif_real","millones de Bs","-461",-460.943650680217,-460.943650680217,0,0.5,TRUE
+"eba.var_nominal","eba.var_nominal","%","-46,5",-46.5456508800445,-46.5456508800445,0,0.05,TRUE
+"eba.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","46,5",46.5456508800445,46.5456508800445,0,0.05,TRUE
 "abc.2026","abc.2026","millones de Bs","4.143",4142.580066,4142.580066,0,0.5,TRUE
 "abc.2027","abc.2027","millones de Bs","2.563",2562.872982,2562.872982,0,0.5,TRUE
 "abc.var_real","abc.var_real","%","-44,1",-44.1132891007,-44.1132891007,0,0.05,TRUE
 "abc.dif_real","abc.dif_real","millones de Bs","-1.827",-1827.42832074255,-1827.42832074255,0,0.5,TRUE
+"abc.var_nominal","abc.var_nominal","%","-38,1",-38.1334110344749,-38.1334110344749,0,0.05,TRUE
+"abc.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","38,1",38.1334110344749,38.1334110344749,0,0.05,TRUE
 "produccion.2026","Ministerio de Desarrollo Productivo, Rural y Agua con los que absorbe (Desarrollo Rural y Tierras, Medio Ambiente y Agua)","millones de Bs","3.630",3629.593613,3629.593613,0,0.5,TRUE
 "produccion.2027","produccion.2027","millones de Bs","1.846",1845.556126,1845.556126,0,0.5,TRUE
 "produccion.var_real","produccion.var_real","%","-54,1",-54.0673359994773,-54.0673359994773,0,0.05,TRUE
 "produccion.dif_real","produccion.dif_real","millones de Bs","-1.962",-1962.42457415628,-1962.42457415628,0,0.5,TRUE
+"produccion.var_nominal","produccion.var_nominal","%","-49,2",-49.1525409514214,-49.1525409514214,0,0.05,TRUE
+"produccion.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","49,2",49.1525409514214,49.1525409514214,0,0.05,TRUE
 "minsalud.2026","minsalud.2026","millones de Bs","4.461",4461.09204,4461.09204,0,0.5,TRUE
 "minsalud.2027","minsalud.2027","millones de Bs","4.417",4417.264334,4417.264334,0,0.5,TRUE
 "minsalud.var_real","minsalud.var_real","%","-10,6",-10.5532461045828,-10.5532461045828,0,0.05,TRUE
 "minsalud.dif_real","minsalud.dif_real","millones de Bs","-471",-470.790021933153,-470.790021933153,0,0.5,TRUE
+"minsalud.var_nominal","minsalud.var_nominal","%","-1,0",-0.98244343777314,-0.98244343777314,0,0.05,TRUE
+"minsalud.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","1,0",0.98244343777314,0.98244343777314,0,0.05,TRUE
 "cns.2026","cns.2026","millones de Bs","5.411",5410.953814,5410.953814,0,0.5,TRUE
 "cns.2027","cns.2027","millones de Bs","5.413",5412.588641,5412.588641,0,0.5,TRUE
 "cns.var_real","cns.var_real","%","-9,6",-9.63847038220166,-9.63847038220166,0,0.05,TRUE
 "cns.dif_real","cns.dif_real","millones de Bs","-522",-521.533180757001,-521.533180757001,0,0.5,TRUE
+"cns.var_nominal","cns.var_nominal","%","0,0",0.0302132869027583,0.0302132869027583,0,0.05,TRUE
+"cns.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-0,0",-0.0302132869027583,-0.0302132869027583,0,0.05,TRUE
 "defensa.2026","defensa.2026","millones de Bs","3.648",3648.274005,3648.274005,0,0.5,TRUE
 "defensa.2027","defensa.2027","millones de Bs","3.663",3662.518495,3662.518495,0,0.5,TRUE
 "defensa.var_real","defensa.var_real","%","-9,3",-9.31305814666768,-9.31305814666768,0,0.05,TRUE
 "defensa.dif_real","defensa.dif_real","millones de Bs","-340",-339.765879435412,-339.765879435412,0,0.5,TRUE
+"defensa.var_nominal","defensa.var_nominal","%","0,4",0.390444631638887,0.390444631638887,0,0.05,TRUE
+"defensa.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-0,4",-0.390444631638887,-0.390444631638887,0,0.05,TRUE
 "sin.2026","sin.2026","millones de Bs","878",877.966725,877.966725,0,0.5,TRUE
 "sin.2027","sin.2027","millones de Bs","514",513.819625,513.819625,0,0.5,TRUE
 "sin.var_real","sin.var_real","%","-47,1",-47.1329581273488,-47.1329581273488,0,0.05,TRUE
 "sin.dif_real","sin.dif_real","millones de Bs","-414",-413.811688866305,-413.811688866305,0,0.5,TRUE
+"sin.var_nominal","sin.var_nominal","%","-41,5",-41.4761846469751,-41.4761846469751,0,0.05,TRUE
+"sin.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","41,5",41.4761846469751,41.4761846469751,0,0.05,TRUE
 "boa.2026","boa.2026","millones de Bs","3.651",3651.374209,3651.374209,0,0.5,TRUE
 "boa.2027","boa.2027","millones de Bs","5.269",5268.956538,5268.956538,0,0.5,TRUE
 "boa.var_real","boa.var_real","%","30,4",30.3528862543021,30.3528862543021,0,0.05,TRUE
 "boa.dif_real","boa.dif_real","millones de Bs","1.108",1108.29746037669,1108.29746037669,0,0.5,TRUE
+"boa.var_nominal","boa.var_nominal","%","44,3",44.3006450835125,44.3006450835125,0,0.05,TRUE
+"boa.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-44,3",-44.3006450835125,-44.3006450835125,0,0.05,TRUE
 "vinto.2026","vinto.2026","millones de Bs","2.528",2527.948116,2527.948116,0,0.5,TRUE
 "vinto.2027","vinto.2027","millones de Bs","3.707",3707.37581,3707.37581,0,0.5,TRUE
 "vinto.var_real","vinto.var_real","%","32,5",32.4801572257843,32.4801572257843,0,0.05,TRUE
 "vinto.dif_real","vinto.dif_real","millones de Bs","821",821.081522663053,821.081522663053,0,0.5,TRUE
+"vinto.var_nominal","vinto.var_nominal","%","46,7",46.6555340489433,46.6555340489433,0,0.05,TRUE
+"vinto.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-46,7",-46.6555340489433,-46.6555340489433,0,0.05,TRUE
 "obras_publicas.2026","obras_publicas.2026","millones de Bs","761",761.36818,761.36818,0,0.5,TRUE
 "obras_publicas.2027","obras_publicas.2027","millones de Bs","1.742",1741.625329,1741.625329,0,0.5,TRUE
 "obras_publicas.var_real","obras_publicas.var_real","%","106,6",106.639046394453,106.639046394453,0,0.05,TRUE
 "obras_publicas.dif_real","obras_publicas.dif_real","millones de Bs","812",811.9157667028,811.9157667028,0,0.5,TRUE
+"obras_publicas.var_nominal","obras_publicas.var_nominal","%","128,7",128.749424358659,128.749424358659,0,0.05,TRUE
+"obras_publicas.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-128,7",-128.749424358659,-128.749424358659,0,0.05,TRUE
 "cancilleria.2026","cancilleria.2026","millones de Bs","443",442.85473,442.85473,0,0.5,TRUE
 "cancilleria.2027","cancilleria.2027","millones de Bs","567",566.592582,566.592582,0,0.5,TRUE
 "cancilleria.var_real","cancilleria.var_real","%","15,6",15.5744873744128,15.5744873744128,0,0.05,TRUE
 "cancilleria.dif_real","cancilleria.dif_real","millones de Bs","69",68.9723540108401,68.9723540108401,0,0.5,TRUE
+"cancilleria.var_nominal","cancilleria.var_nominal","%","27,9",27.940957523475,27.940957523475,0,0.05,TRUE
+"cancilleria.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-27,9",-27.940957523475,-27.940957523475,0,0.05,TRUE
 "gestora.2026","gestora.2026","millones de Bs","501",501.208447,501.208447,0,0.5,TRUE
 "gestora.2027","gestora.2027","millones de Bs","1.776",1775.858204,1775.858204,0,0.5,TRUE
 "gestora.var_real","gestora.var_real","%","220,1",220.068020127801,220.068020127801,0,0.05,TRUE
 "gestora.dif_real","gestora.dif_real","millones de Bs","1.103",1102.9995060262,1102.9995060262,0,0.5,TRUE
+"gestora.var_nominal","gestora.var_nominal","%","254,3",254.315298281475,254.315298281475,0,0.05,TRUE
+"gestora.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-254,3",-254.315298281475,-254.315298281475,0,0.05,TRUE
 "fps.2026","fps.2026","millones de Bs","382",381.870073,381.870073,0,0.5,TRUE
 "fps.2027","fps.2027","millones de Bs","771",770.725976,770.725976,0,0.5,TRUE
 "fps.var_real","fps.var_real","%","82,3",82.3210239575227,82.3210239575227,0,0.05,TRUE
 "fps.dif_real","fps.dif_real","millones de Bs","314",314.359354280939,314.359354280939,0,0.5,TRUE
+"fps.var_nominal","fps.var_nominal","%","101,8",101.829373520978,101.829373520978,0,0.05,TRUE
+"fps.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-101,8",-101.829373520978,-101.829373520978,0,0.05,TRUE
 "ylb.2026","ylb.2026","millones de Bs","539",538.574718,538.574718,0,0.5,TRUE
 "ylb.2027","ylb.2027","millones de Bs","944",943.746488,943.746488,0,0.5,TRUE
 "ylb.var_real","ylb.var_real","%","58,3",58.2930200018278,58.2930200018278,0,0.05,TRUE
 "ylb.dif_real","ylb.dif_real","millones de Bs","314",313.951468088528,313.951468088528,0,0.5,TRUE
+"ylb.var_nominal","ylb.var_nominal","%","75,2",75.2303731420234,75.2303731420234,0,0.05,TRUE
+"ylb.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-75,2",-75.2303731420234,-75.2303731420234,0,0.05,TRUE
 "gam_la_paz.2026","gam_la_paz.2026","millones de Bs","1.379",1378.57481,1378.57481,0,0.5,TRUE
 "gam_la_paz.2027","gam_la_paz.2027","millones de Bs","2.136",2135.839724,2135.839724,0,0.5,TRUE
 "gam_la_paz.var_real","gam_la_paz.var_real","%","40,0",39.9557352489111,39.9557352489111,0,0.05,TRUE
 "gam_la_paz.dif_real","gam_la_paz.dif_real","millones de Bs","551",550.819701291779,550.819701291779,0,0.5,TRUE
+"gam_la_paz.var_nominal","gam_la_paz.var_nominal","%","54,9",54.9309989205446,54.9309989205446,0,0.05,TRUE
+"gam_la_paz.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-54,9",-54.9309989205446,-54.9309989205446,0,0.05,TRUE
 "gam_santa_cruz.2026","gam_santa_cruz.2026","millones de Bs","4.311",4311.189295,4311.189295,0,0.5,TRUE
 "gam_santa_cruz.2027","gam_santa_cruz.2027","millones de Bs","3.831",3831.061697,3831.061697,0,0.5,TRUE
 "gam_santa_cruz.var_real","gam_santa_cruz.var_real","%","-19,7",-19.7260870782508,-19.7260870782508,0,0.05,TRUE
 "gam_santa_cruz.dif_real","gam_santa_cruz.dif_real","millones de Bs","-850",-850.428954439928,-850.428954439928,0,0.5,TRUE
+"gam_santa_cruz.var_nominal","gam_santa_cruz.var_nominal","%","-11,1",-11.1367783956237,-11.1367783956237,0,0.05,TRUE
+"gam_santa_cruz.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","11,1",11.1367783956237,11.1367783956237,0,0.05,TRUE
 "abc.inversion.2026","Formación bruta de capital fijo de la ABC","millones de Bs","3.872",3872.426976,3872.426976,0,0.5,TRUE
 "abc.inversion.2027","abc.inversion.2027","millones de Bs","2.223",2223.459586,2223.459586,0,0.5,TRUE
 "abc.inversion.perdida","Lo que pierde de inversión la ABC, nominal, en positivo","millones de Bs","1.649",1648.96739,1648.96739,0,0.5,TRUE
@@ -166,6 +210,7 @@
 "obras_publicas.inversion.2027","obras_publicas.inversion.2027","millones de Bs","1.598",1597.699589,1597.699589,0,0.5,TRUE
 "sector_obras.inversion.2026","Ministerio de Obras Públicas + ABC + Agencia Estatal de Vivienda","millones de Bs","4.487",4486.647588,4486.647588,0,0.5,TRUE
 "sector_obras.inversion.2027","sector_obras.inversion.2027","millones de Bs","3.824",3824.339425,3824.339425,0,0.5,TRUE
+"sector_obras.inversion.caida_nominal","En positivo (el artículo dice ""invierten X % menos bolivianos"")","%","14,8",14.7617603123412,14.7617603123412,0,0.05,TRUE
 "sector_obras.inversion.caida_real","Caída real, en positivo (el artículo dice ""invierten X % menos"")","%","23,0",23.0006868223498,23.0006868223498,0,0.05,TRUE
 "gestora.transferencias.2027","Transferencias al sector privado de la Gestora en 2027 (nuevas)","millones de Bs","1.264",1264.3315,1264.3315,0,0.5,TRUE
 "municipios.n","Gobiernos municipales y autonomías indígenas con gasto en los dos años","","343,000",343,343,0,5e-04,TRUE
@@ -186,6 +231,10 @@
 "municipios.dep0.pierden","municipios.dep0.pierden","","53,000",53,53,0,5e-04,TRUE
 "municipios.dep0.mediana_real","municipios.dep0.mediana_real","%","3,7",3.71822617051271,3.71822617051271,0,0.05,TRUE
 "municipios.dep0.mediana_caida_real","En positivo (el artículo dice ""caída mediana de"")","%","-3,7",-3.71822617051271,-3.71822617051271,0,0.05,TRUE
+"situacion.entidades","Entidades con presupuesto en los dos años, sin YPFB ni el Tesoro","","571,000",571,571,0,5e-04,TRUE
+"situacion.menos_bolivianos","situacion.menos_bolivianos","","230,000",230,230,0,5e-04,TRUE
+"situacion.bajo_inflacion","situacion.bajo_inflacion","","141,000",141,141,0,5e-04,TRUE
+"situacion.sobre_inflacion","situacion.sobre_inflacion","","200,000",200,200,0,5e-04,TRUE
 "gobernaciones.var_real","gobernaciones.var_real","%","5,5",5.53612156490875,5.53612156490875,0,0.05,TRUE
 "gobernaciones.var_nominal","gobernaciones.var_nominal","%","16,8",16.828486572354,16.828486572354,0,0.05,TRUE
 "gobernaciones.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","-5,5",-5.53612156490875,-5.53612156490875,0,0.05,TRUE
@@ -221,6 +270,14 @@
 "otras_empresas.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","12,3",12.3068952277289,12.3068952277289,0,0.05,TRUE
 "otras_empresas.2027","otras_empresas.2027","millones de Bs","25.206",25206.137075,25206.137075,0,0.5,TRUE
 "otras_empresas.2026","otras_empresas.2026","millones de Bs","25.965",25965.292917,25965.292917,0,0.5,TRUE
+"ypfb.peso_2026","ypfb.peso_2026","%","20,1",20.0718531937675,20.0718531937675,0,0.05,TRUE
+"ypfb.peso_2027","ypfb.peso_2027","%","25,4",25.3612042435426,25.3612042435426,0,0.05,TRUE
+"tgn.peso_2026","tgn.peso_2026","%","20,8",20.8363219304,20.8363219304,0,0.05,TRUE
+"tgn.peso_2027","tgn.peso_2027","%","23,0",22.9955940326916,22.9955940326916,0,0.05,TRUE
+"descentralizadas.peso_2026","descentralizadas.peso_2026","%","17,1",17.1274435384229,17.1274435384229,0,0.05,TRUE
+"descentralizadas.peso_2027","descentralizadas.peso_2027","%","14,0",14.0425643274305,14.0425643274305,0,0.05,TRUE
+"ministerios.peso_2026","ministerios.peso_2026","%","10,3",10.2880489956087,10.2880489956087,0,0.05,TRUE
+"ministerios.peso_2027","ministerios.peso_2027","%","8,8",8.79238560938018,8.79238560938018,0,0.05,TRUE
 "territorios.recursos.var_nominal","Transferencias del sector público y regalías de gobernaciones y municipios","%","27,3",27.2894483806548,27.2894483806548,0,0.05,TRUE
 "territorios.regalias.2026","territorios.regalias.2026","millones de Bs","3.027",3027.319438,3027.319438,0,0.5,TRUE
 "territorios.regalias.2027","territorios.regalias.2027","millones de Bs","6.441",6440.526983,6440.526983,0,0.5,TRUE
@@ -273,6 +330,8 @@
 "obras.caida_nominal","-obras.var_nominal, en positivo","%","22,4",22.3751054645822,22.3751054645822,0,0.05,TRUE
 "obras.caida_real","-obras.var_real, en positivo","%","29,9",29.8781440511131,29.8781440511131,0,0.05,TRUE
 "municipios.inversion.caida_real","-municipios.inversion.var_real, en positivo","%","22,4",22.4358698089611,22.4358698089611,0,0.05,TRUE
+"resto.economica.caida_real","-resto.economica.var_real, en positivo","%","22,0",22.0338532996981,22.0338532996981,0,0.05,TRUE
+"resto.social.caida_real","-resto.social.var_real, en positivo","%","4,3",4.32663386846441,4.32663386846441,0,0.05,TRUE
 "resto.economica.caida_nominal","-resto.economica.var_nominal, en positivo","%","13,7",13.6914756027658,13.6914756027658,0,0.05,TRUE
 "sensibilidad.total.caida_real","-sensibilidad.total.var_real, en positivo","%","2,3",2.3242279857683,2.3242279857683,0,0.05,TRUE
 "tipo_cambio.2026","tipo_cambio.2026","Bs/USD","6,96",6.96,6.96,0,0.005,TRUE
