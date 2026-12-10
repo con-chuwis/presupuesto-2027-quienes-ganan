@@ -1,0 +1,23 @@
+# Exposición de motivos del proyecto de Ley del PGE 2027 (PL 003/2026-2027), Cuadro N° 2: presupuesto total de los
+# ministerios y la Vicepresidencia, millones de Bs. No incluye salud, Policía ni Fuerzas Armadas (por eso Gobierno,
+# Defensa y Salud no son comparables). Sirve para validar la base (06_comparar.R). Transcrito del OCR, revisado a mano.
+codigo,m2026,m2027,comparable
+6,42.9,5.9,TRUE
+10,399.2,566.8,TRUE
+15,550.0,720.4,FALSE
+16,262.9,201.7,TRUE
+20,125.7,112.1,FALSE
+25,1509.6,263.4,TRUE
+30,84.6,0,TRUE
+35,391.4,598.4,TRUE
+41,320.1,2818.2,TRUE
+46,122.1,124.7,FALSE
+47,1052.6,0,TRUE
+53,47.8,0,TRUE
+54,0,0,TRUE
+66,830.6,0,TRUE
+70,75.4,64.5,TRUE
+76,24.3,27.7,TRUE
+78,418.0,469.6,TRUE
+81,763.2,1777.8,TRUE
+86,2653.0,0,TRUE

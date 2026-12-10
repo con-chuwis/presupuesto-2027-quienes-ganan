@@ -1,0 +1,22 @@
+# Entidades cuya función no se toma de su estructura 2025 (Presupuesto Abierto): nuevas en 2026-2027, fusionadas o con
+# mandato distinto. Una fila por entidad y finalidad COFOG (1-10); `parte` suma 1 por entidad. Se completa al tener la
+# lista final de entidades (03_tipologia.R avisa de las que quedan sin clave en datos/procesado/sin_clave.csv).
+codigo,finalidad,parte,motivo
+54,4,0.5,"Turismo (04.7) y culturas (08): ministerio creado en 2026 sin presupuesto 2025; mitad y mitad hasta tener su apertura"
+54,8,0.5,"Turismo (04.7) y culturas (08): ministerio creado en 2026 sin presupuesto 2025; mitad y mitad hasta tener su apertura"
+391,1,1,"Unidad de Comunicación Estratégica del Estado: nueva en 2027; comunicación del Gobierno (01, servicios públicos generales)"
+392,10,1,"Despacho de Gestión Social: nuevo en 2027; asistencia social (10)"
+393,3,1,"Entidad de Servicios Integrales de Acceso a la Justicia: nueva en 2027; justicia (03)"
+394,9,1,"Universidad Pedagógica: nueva en 2027; educación (09)"
+2357,4,1,"Planta industrializadora de frutas (empresa intergubernamental): nueva en 2027; agroindustria (04)"
+2358,5,1,"Empresa Municipal de Aseo de Oruro: sin presupuesto 2025 en Presupuesto Abierto; gestión de residuos (05.1)"
+3302,1,0.287,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,3,0.010,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,4,0.136,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,5,0.104,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,6,0.104,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,7,0.194,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,8,0.025,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,9,0.104,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+3302,10,0.036,"Autonomía indígena Challa: sin presupuesto 2025; estructura promedio de municipios y autonomías indígenas 2025"
+342,6,1,"Agencia Estatal de Vivienda: Presupuesto Abierto 2025 la registra en un 98 % como otros servicios públicos generales, pero su mandato es la vivienda social (06.1 desarrollo de la vivienda); se clasifica por mandato"

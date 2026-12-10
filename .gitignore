@@ -1,0 +1,12 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+renv/library/
+renv/staging/
+renv/local/
+.quarto/
+*.Rcheck/
+__pycache__/
+*.parquet

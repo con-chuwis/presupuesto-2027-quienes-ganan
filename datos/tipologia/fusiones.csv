@@ -1,0 +1,11 @@
+# Ministerios suprimidos y absorbidos (DS 5488 de noviembre de 2025 y DS 5675 de agosto de 2026: quedan 12 ministerios;
+# exposición de motivos del PGE 2027, §6.2 y Cuadro N° 2; Correo del Sur, 14-08-2026). En 2027 la clave funcional del
+# sucesor es la mezcla de la suya y la de sus predecesores, ponderada por el gasto 2026 de cada uno; `finalidades` limita
+# qué parte del predecesor pasa (vacío = toda). En la vista por entidad se agrupan bajo `grupo`.
+# Sin sucesor (quedan solos, con 2027 en cero): 66 Planificación del Desarrollo y Medio Ambiente (la planificación pasa
+# a Presidencia, la inversión pública a Economía, la ciencia a Educación y el medio ambiente al ministerio 41; su gasto
+# 2026 era chico y su clave 2025 no es la de esas funciones) y 30 Justicia (el decreto no dice a dónde, en las fuentes leídas).
+sucesor,predecesor,finalidades,grupo,nota
+41,47,,"Producción Sostenible, Medio Ambiente y Agua (con Desarrollo Rural y Tierras y Medio Ambiente y Agua)",Desarrollo Rural y Tierras se absorbe en el ministerio productivo (DS 5488)
+41,86,,"Producción Sostenible, Medio Ambiente y Agua (con Desarrollo Rural y Tierras y Medio Ambiente y Agua)","Agua, riego y medio ambiente pasan al ministerio que el DS 5675 llama de Producción Sostenible, Medio Ambiente y Agua (en el SIGEP, Desarrollo Productivo, Rural y Agua)"
+10,53,,"Relaciones Exteriores (con Culturas y Turismo)",Turismo y culturas pasan a un viceministerio de Relaciones Exteriores (DS 5675)

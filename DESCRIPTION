@@ -1,0 +1,29 @@
+Package: presupuesto2027quienesganan
+Type: Project
+Title: Presupuesto 2027 de Bolivia: Quiénes Ganan y Quiénes Pierden, Análisis Reproducible
+Version: 0.1.0
+Description: Compara el presupuesto inicial 2026 de cada entidad pública de Bolivia con el
+    proyecto de presupuesto 2027, consolidado, en términos nominales y reales, por función
+    (clasificación COFOG en seis categorías), grupo de entidades, entidad, rubro de gasto y
+    territorio. Lee los reportes públicos del SIGEP, reproduce las cifras del artículo de
+    Con Chuwis "Presupuesto 2027: ¿quiénes ganan y quiénes pierden?" y las compara con las
+    publicadas. No es un paquete: es un proyecto con un punto de entrada (run.R); este
+    archivo solo declara las dependencias.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: es
+Depends: R (>= 4.4.0)
+Imports:
+    digest,
+    dplyr,
+    jsonlite,
+    purrr,
+    readr,
+    stringr,
+    testthat,
+    tidyr
+Suggests:
+    censosbo,
+    duckdb,
+    renv
+SystemRequirements: pdftotext (poppler)

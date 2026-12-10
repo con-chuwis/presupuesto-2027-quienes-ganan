@@ -1,0 +1,11 @@
+finalidad,cofog,desc_cofog,categoria,orden,nota
+1,01,Servicios públicos generales,Administración del Estado,1,"Dirección política, administración general, órganos legislativo y electoral, asuntos fiscales, relaciones exteriores. Los intereses (01.7) no entran aquí: salen de la cuenta 1.2.3 del flujo y van a Obligaciones financieras"
+2,02,Defensa,"Orden, seguridad y justicia",2,Fuerzas Armadas
+3,03,Orden público y seguridad,"Orden, seguridad y justicia",2,"Policía, tribunales, prisiones"
+4,04,Asuntos económicos,Políticas económicas,4,"Agricultura, industria, minería, energía, hidrocarburos, transporte, comunicaciones y promoción productiva; incluye las empresas públicas"
+5,05,Protección del medio ambiente,Medio ambiente y bienes colectivos,6,"Protección ambiental, biodiversidad, residuos, gestión de recursos naturales"
+6,06,Vivienda y servicios comunitarios,Políticas sociales,3,"Vivienda, urbanización, agua potable y alumbrado (la tipología pone la vivienda entre las políticas sociales)"
+7,07,Salud,Políticas sociales,3,
+8,08,"Actividades recreativas, cultura y religión",Políticas sociales,3,Cultura y deporte
+9,09,Educación,Políticas sociales,3,Incluye universidades
+10,10,"Igualdad de género, equidad y protección social",Políticas sociales,3,"Rentas, bonos, seguridad social"

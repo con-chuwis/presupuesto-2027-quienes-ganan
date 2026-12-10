@@ -1,0 +1,2997 @@
+[
+ {
+  "codigo": 6,
+  "nombre": "Vicepresidencia del Estado Plurinacional",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 10,
+  "nombre": "Ministerio de Relaciones Exteriores",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 15,
+  "nombre": "Ministerio de Gobierno",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 16,
+  "nombre": "Ministerio de Educación",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 20,
+  "nombre": "Ministerio de Defensa",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 25,
+  "nombre": "Ministerio de la Presidencia",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 35,
+  "nombre": "Ministerio de Economía y Finanzas Públicas",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 41,
+  "nombre": "Ministerio de Desarrollo Productivo, Rural y Agua",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 46,
+  "nombre": "Ministerio de Salud y Deportes",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 54,
+  "nombre": "Ministerio de Turismo Sostenible, Culturas, Folklore y Gastronomía",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 66,
+  "nombre": "Ministerio de Planificación del Desarrollo y Medio Ambiente",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 70,
+  "nombre": "Ministerio de Trabajo, Empleo y Previsión Social",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 76,
+  "nombre": "Ministerio de Minería y Metalurgia",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 78,
+  "nombre": "Ministerio de Hidrocarburos y Energías",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 81,
+  "nombre": "Ministerio de Obras Públicas, Servicios y Vivienda",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 95,
+  "nombre": "Consejo Supremo de Defensa Plurinacional",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 99,
+  "nombre": "Tesoro General de la Nación",
+  "nivel": "OE"
+ },
+ {
+  "codigo": 108,
+  "nombre": "Orquesta Sinfónica Nacional",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 109,
+  "nombre": "Conservatorio Plurinacional de Musica",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 111,
+  "nombre": "Instituto Boliviano de la Ceguera",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 117,
+  "nombre": "Dirección General de Aeronáutica Civil",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 124,
+  "nombre": "Academia Nacional de Ciencias",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 129,
+  "nombre": "Escuela de Gestión Pública Plurinacional",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 130,
+  "nombre": "Fondo de Financiamiento para la Minería",
+  "nivel": "INSFINOBAN"
+ },
+ {
+  "codigo": 132,
+  "nombre": "Servicio de Desarrollo de las Empresas Púb. Productivas",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 133,
+  "nombre": "Lotería Nacional de Beneficencia y Salubridad",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 134,
+  "nombre": "Consejo Nacional de Vivienda Policial",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 137,
+  "nombre": "Comité Ejecutivo de la Universidad Boliviana",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 138,
+  "nombre": "Universidad Mayor Real y Pontificia de San Francisco Xavier",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 139,
+  "nombre": "Universidad Mayor de San Andrés",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 140,
+  "nombre": "Universidad Pública de El Alto",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 141,
+  "nombre": "Universidad Mayor de San Simón",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 142,
+  "nombre": "Universidad Técnica de Oruro",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 143,
+  "nombre": "Universidad Autónoma Tomás Frías",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 144,
+  "nombre": "Universidad Nacional Siglo XX",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 145,
+  "nombre": "Universidad Autónoma Juan Misael Saracho",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 146,
+  "nombre": "Universidad Autónoma Gabriel René Moreno",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 147,
+  "nombre": "Universidad Autónoma del Beni José Ballivián",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 148,
+  "nombre": "Universidad Amazónica de Pando",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 150,
+  "nombre": "Proyecto Sucre Ciudad Universitaria",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 152,
+  "nombre": "Servicio Plurinacional de Defensa Pública",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 153,
+  "nombre": "Observatorio Plurinacional de la Calidad Educativa",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 154,
+  "nombre": "Museo Nacional de Historia Natural",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 155,
+  "nombre": "Dirección del Notariado Plurinacional",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 156,
+  "nombre": "Servicio Plurinacional de Asistencia a la Víctima",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 159,
+  "nombre": "OficinaTécnica para el Fortalecimiento de la Empresa Pública",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 163,
+  "nombre": "Agencia Nacional de Hidrocarburos",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 169,
+  "nombre": "Autoridad de Impugnación Tributaria",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 170,
+  "nombre": "Escuela Militar de Ingeniería",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 171,
+  "nombre": "Centro de Investigación Agrícola Tropical",
+  "nivel": "INT-DESC-DEP"
+ },
+ {
+  "codigo": 190,
+  "nombre": "Autoridad Jurisdiccional Administrativa Minera",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 192,
+  "nombre": "Servicio al Mejoramiento de la Navegación Amazónica",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 200,
+  "nombre": "Registro Único para la Administración Tributaria Municipal",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 203,
+  "nombre": "Autoridad de Supervisión del Sistema Financiero",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 206,
+  "nombre": "Instituto Nacional de Estadística",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 210,
+  "nombre": "Unidad de Análisis de Políticas Sociales y Económicas",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 212,
+  "nombre": "Instituto Nacional de Reforma Agraria",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 213,
+  "nombre": "Servicio Nacional de Meteorología e Hidrología",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 221,
+  "nombre": "Serv. Nal. de Reg. y Control de la Comer. de Minerales y Metales",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 222,
+  "nombre": "Instituto Nacional de Innovación Agropecuaria y Forestal",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 223,
+  "nombre": "Fondo Nacional de Desarrollo Forestal",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 224,
+  "nombre": "Insumos Bolivia",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 225,
+  "nombre": "Serv. Nal. para la Sostenibilidad en Saneamiento Básico",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 226,
+  "nombre": "Servicio Estatal de Autonomías",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 227,
+  "nombre": "Zona Franca Comercial e Industrial de Cobija",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 234,
+  "nombre": "Servicio Geológico Minero",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 243,
+  "nombre": "Servicio Nacional de Hidrografía Naval",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 244,
+  "nombre": "Servicio Nacional de Aerofotogrametría",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 245,
+  "nombre": "Servicio Geodésico de Mapas",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 249,
+  "nombre": "Central de Abastecimiento y Suministros de Salud",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 251,
+  "nombre": "Instituto Nacional de Salud Ocupacional",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 253,
+  "nombre": "Entidad Ejecutora de Medio Ambiente y Agua",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 254,
+  "nombre": "Instituto del Seguro Agrario",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 265,
+  "nombre": "Direc. Dptal. de Educación Chuquisaca",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 266,
+  "nombre": "Direc. Dptal. de Educación La Paz",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 267,
+  "nombre": "Direc. Dptal. de Educación Cochabamba",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 268,
+  "nombre": "Direc. Dptal. de Educación Oruro",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 269,
+  "nombre": "Direc. Dptal. de Educación Potosí",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 270,
+  "nombre": "Direc. Dptal. de Educación Tarija",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 271,
+  "nombre": "Direc. Dptal. de Educación Santa Cruz",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 272,
+  "nombre": "Direc. Dptal. de Educación Beni",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 273,
+  "nombre": "Direc. Dptal. de Educación Pando",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 281,
+  "nombre": "Oficina Técnica Nacional de los Ríos Pilcomayo y Bermejo",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 283,
+  "nombre": "Aduana Nacional",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 287,
+  "nombre": "Fondo Nacional de Inversión Productiva y Social",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 288,
+  "nombre": "Servicio Nacional de Riego",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 290,
+  "nombre": "Servicio de Impuestos Nacionales",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 291,
+  "nombre": "Administradora Boliviana de Carreteras",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 292,
+  "nombre": "Vías Bolivia",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 293,
+  "nombre": "Fundación Cultural del Banco Central de Bolivia",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 294,
+  "nombre": "Univ. Indígena Bol. Comun. Intercultl Prod. Tupak Katari",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 295,
+  "nombre": "Univ. Indígena Bol. Comun. Intercult Prod. Casimiro Huanca",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 296,
+  "nombre": "Univ. Indígena Bol. Comun. Intercult Prod. Apiaguaiki Tupa",
+  "nivel": "UNIV-PUB"
+ },
+ {
+  "codigo": 298,
+  "nombre": "Servicio Departamental de Riego - Chuquisaca",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 299,
+  "nombre": "Servicio Departamental de Riego - La Paz",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 300,
+  "nombre": "Servicio Departamental de Riego - Cochabamba",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 301,
+  "nombre": "Servicio Departamental de Riego - Oruro",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 302,
+  "nombre": "Servicio Departamental de Riego - Potosí",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 303,
+  "nombre": "Servicio Departamental de Riego - Tarija",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 304,
+  "nombre": "Servicio Departamental de Riego - Santa Cruz",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 305,
+  "nombre": "Servicio Departamental de Riego - Beni",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 306,
+  "nombre": "Servicio Departamental de Riego - Pando",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 309,
+  "nombre": "Autoridad de Fiscalización del Juego",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 310,
+  "nombre": "Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 311,
+  "nombre": "Autoridad de Fisc y Ctrol Soc de Agua Potable Saneam.Básico",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 312,
+  "nombre": "Autoridad de Fiscalizac. y Control Soc de Bosques y Tierras",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 313,
+  "nombre": "Autoridad de Fiscalización y Control de Pensiones y Seguros - APS",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 314,
+  "nombre": "Autoridad de Fiscalización de Electricidad y Tecnología Nuclear",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 315,
+  "nombre": "Autoridad de Fiscalización de Empresas",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 324,
+  "nombre": "Escuela Boliviana Intercultural de Música",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 340,
+  "nombre": "Servicio General de Identificación Personal",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 341,
+  "nombre": "Servicio General de Licencias de Conducir",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 342,
+  "nombre": "Agencia Estatal de Vivienda",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 343,
+  "nombre": "Escuela de Jueces del Estado",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 344,
+  "nombre": "Instituto Plurinacional de Estudio de Lenguas y Culturas",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 345,
+  "nombre": "Mutual de Servicios al Policía",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 346,
+  "nombre": "Unidad de Investigaciones Financieras",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 347,
+  "nombre": "Autoridad de Fiscalización y Control de Cooperativas",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 348,
+  "nombre": "Autoridad Plurinacional de la Madre Tierra",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 349,
+  "nombre": "Centro de Inv.Arqueológicas,Antropológicas y Adm.de Tiwanaku",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 371,
+  "nombre": "Centro Internacional de la Quinua",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 373,
+  "nombre": "Fondo de Desarrollo Indigena",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 374,
+  "nombre": "Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 376,
+  "nombre": "Agencia Boliviana de Energía Nuclear",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 378,
+  "nombre": "Servicio Nacional Textil",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 379,
+  "nombre": "Escuela Boliviana Intercultural de Danza",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 381,
+  "nombre": "Fondo de Apoyo a la Reactivación de la Minería Chica",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 382,
+  "nombre": "Agencia de Infraestructura en Salud y Equipamiento Médico",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 383,
+  "nombre": "Agencia Boliviana de Correos \"Correos de Bolivia\"",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 385,
+  "nombre": "Autoridad de Supervisión de la Seguridad Social de Corto Plazo",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 386,
+  "nombre": "Servicio Plurinacional de la Mujer y de la Despatriarcalización Ana María Romero",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 387,
+  "nombre": "Agencia del Desarrollo del Cine y Audiovisual Bolivianos",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 388,
+  "nombre": "Servicio Plurinacional de Registro de Comercio",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 389,
+  "nombre": "Navegación Aérea y Aeropuertos Bolivianos",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 390,
+  "nombre": "Instituto Gastroenterológico del Bicentenario - Hospital de Cuarto Nivel",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 391,
+  "nombre": "Unidad de Comunicación Estratégica del Estado Plurinacional de Bolivia",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 392,
+  "nombre": "Despacho de Gestión Social de Su Excelencia",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 393,
+  "nombre": "Entidad de Servicios Integrales de Acceso a la Justicia",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 394,
+  "nombre": "Universidad Pedagógica",
+  "nivel": "INS-DESC"
+ },
+ {
+  "codigo": 411,
+  "nombre": "Corporación del Seguro Social Militar",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 417,
+  "nombre": "Caja Nacional de Salud",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 418,
+  "nombre": "Caja Petrolera de Salud",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 422,
+  "nombre": "Caja Bancaria Estatal de Salud",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 423,
+  "nombre": "Caja de Salud del Servicio Nal. de Caminos y Ramas Anexas",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 424,
+  "nombre": "Caja de Salud CORDES",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 425,
+  "nombre": "Seguro Social Universitario de Cochabamba",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 426,
+  "nombre": "Seguro Social Universitario de Oruro",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 427,
+  "nombre": "Seguro Social Universitario de Santa Cruz",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 428,
+  "nombre": "Seguro Social Universitario de Sucre",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 429,
+  "nombre": "Seguro Social Universitario de La Paz",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 432,
+  "nombre": "Seguro Social Universitario de Tarija",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 433,
+  "nombre": "Seguro Social Universitario de Potosí",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 434,
+  "nombre": "Seguro Social Universitario de Beni",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 435,
+  "nombre": "Seguro Integral de Salud",
+  "nivel": "ISS"
+ },
+ {
+  "codigo": 513,
+  "nombre": "Yacimientos Petrolíferos Fiscales Bolivianos",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 514,
+  "nombre": "Empresa Nacional de Electricidad",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 517,
+  "nombre": "Corporación Minera de Bolivia",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 520,
+  "nombre": "Empresa Metalúrgica VINTO - Nacionalizada",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 522,
+  "nombre": "Empresa Nacional de Ferrocarriles - Residual",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 525,
+  "nombre": "Transportes Aéreos Bolivianos",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 526,
+  "nombre": "Bolivia TV",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 548,
+  "nombre": "Corporación de las Fuerzas Armadas p/ el Des. Nacional",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 551,
+  "nombre": "Empresa Naviera Boliviana",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 572,
+  "nombre": "Empresa de Apoyo a la Producción de Alimentos",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 573,
+  "nombre": "Empresa Siderúrgica del Mutún",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 578,
+  "nombre": "Boliviana de Aviación",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 580,
+  "nombre": "Depósitos Aduaneros Bolivianos",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 584,
+  "nombre": "Empresa Boliviana de Industrializacion de Hidrocarburos",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 585,
+  "nombre": "Agencia Boliviana Espacial",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 586,
+  "nombre": "Empresa Azucarera San Buenaventura",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 587,
+  "nombre": "Empresa Estratégica Boliviana de Construcción y Conservación de Infraestructura Civil",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 590,
+  "nombre": "Empresa Pública \"QUIPUS\"",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 591,
+  "nombre": "Empresa Estatal de Transporte por Cable \"Mi teleférico\"",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 593,
+  "nombre": "Empresa Pública YACANA",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 594,
+  "nombre": "Administración de Servicios Portuarios - Bolivia",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 595,
+  "nombre": "Gestora Pública de la Seguridad Social de Largo Plazo",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 596,
+  "nombre": "Empresa Pública Transporte Aéreo Militar",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 597,
+  "nombre": "Empresa Pública Nacional Estratégica de Yacimientos de Litio Bolivianos",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 598,
+  "nombre": "Empresa Pública \"Editorial del Estado Plurinacional de Bolivia\"",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 599,
+  "nombre": "Empresa Boliviana de Alimentos y Derivados",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 600,
+  "nombre": "Empresa Servicios Aéreos Bolivianos",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 601,
+  "nombre": "Empresa Boliviana de Producción Agropecuaria",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 633,
+  "nombre": "Empresa Misicuni",
+  "nivel": "EMP-REG"
+ },
+ {
+  "codigo": 634,
+  "nombre": "Empresa Púb. Deptal. Hotel Terminal-Terminal de Buses Oruro",
+  "nivel": "EMP-DEP"
+ },
+ {
+  "codigo": 650,
+  "nombre": "Asamblea Legislativa Plurinacional",
+  "nivel": "OL"
+ },
+ {
+  "codigo": 660,
+  "nombre": "Órgano Judicial",
+  "nivel": "OJ - TC"
+ },
+ {
+  "codigo": 661,
+  "nombre": "Tribunal Constitucional Plurinacional",
+  "nivel": "OJ - TC"
+ },
+ {
+  "codigo": 670,
+  "nombre": "Órgano Electoral Plurinacional",
+  "nivel": "OEL"
+ },
+ {
+  "codigo": 680,
+  "nombre": "Contraloria General del Estado",
+  "nivel": "ICDE"
+ },
+ {
+  "codigo": 681,
+  "nombre": "Ministerio Público",
+  "nivel": "ICDE"
+ },
+ {
+  "codigo": 682,
+  "nombre": "Defensoria del Pueblo",
+  "nivel": "ICDE"
+ },
+ {
+  "codigo": 683,
+  "nombre": "Procuraduria General del Estado",
+  "nivel": "ICDE"
+ },
+ {
+  "codigo": 716,
+  "nombre": "Empresa Tarijeña del Gas",
+  "nivel": "EMP-REG"
+ },
+ {
+  "codigo": 718,
+  "nombre": "Complejo Agroindustrial Buena Vista",
+  "nivel": "EMP-NAL"
+ },
+ {
+  "codigo": 761,
+  "nombre": "Servicio Autónomo Municipal de Agua Potable y Alcantarillado",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 781,
+  "nombre": "Servicio Municipal de Agua Potable y Alcantarillado",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 802,
+  "nombre": "Empresa Local de Agua Potable y Alcantarillado Sucre",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 821,
+  "nombre": "Administración Autónoma para Obras Sanitarias - Potosí",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 831,
+  "nombre": "Servicio Local de Acueductos y Alcantarillado - Oruro",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 862,
+  "nombre": "Fondo Nacional de Desarrollo Regional",
+  "nivel": "INSFINOBAN"
+ },
+ {
+  "codigo": 865,
+  "nombre": "Fondo de Desarrollo del Sist.Fin. y Apoyo al Sec.Productivo",
+  "nivel": "INSFINOBAN"
+ },
+ {
+  "codigo": 867,
+  "nombre": "Fondo Rotatorio de Fomento Productivo Regional",
+  "nivel": "INSFINOBANREG"
+ },
+ {
+  "codigo": 901,
+  "nombre": "Gobierno Autónomo Departamental de Chuquisaca",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 902,
+  "nombre": "Gobierno Autónomo Departamental de La Paz",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 903,
+  "nombre": "Gobierno Autónomo Departamental de Cochabamba",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 904,
+  "nombre": "Gobierno Autónomo Departamental de Oruro",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 905,
+  "nombre": "Gobierno Autónomo Departamental de Potosí",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 906,
+  "nombre": "Gobierno Autónomo Departamental de Tarija",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 907,
+  "nombre": "Gobierno Autónomo Departamental de Santa Cruz",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 908,
+  "nombre": "Gobierno Autónomo Departamental del Beni",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 909,
+  "nombre": "Gobierno Autónomo Departamental de Pando",
+  "nivel": "GAD"
+ },
+ {
+  "codigo": 951,
+  "nombre": "Banco Central de Bolivia",
+  "nivel": "IFB"
+ },
+ {
+  "codigo": 1101,
+  "nombre": "Gobierno Autónomo Municipal de Sucre",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1102,
+  "nombre": "Gobierno Autónomo Municipal de Yotala",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1103,
+  "nombre": "Gobierno Autónomo Municipal de Poroma",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1104,
+  "nombre": "Gobierno Autónomo Municipal de Villa Azurduy",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1105,
+  "nombre": "Gobierno Autónomo Municipal de Tarvita (Villa Orías)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1106,
+  "nombre": "Gobierno Autónomo Municipal de Villa Zudañez (Tacopaya)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1107,
+  "nombre": "Gobierno Autónomo Municipal de Presto",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1108,
+  "nombre": "Gobierno Autónomo Municipal de Villa Mojocoya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1109,
+  "nombre": "Gobierno Autónomo Municipal de Icla",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1110,
+  "nombre": "Gobierno Autónomo Municipal de Padilla",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1111,
+  "nombre": "Gobierno Autónomo Municipal de Tomina",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1112,
+  "nombre": "Gobierno Autónomo Municipal de Sopachuy",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1113,
+  "nombre": "Gobierno Autónomo Municipal de Villa Alcalá",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1114,
+  "nombre": "Gobierno Autónomo Municipal de El Villar",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1115,
+  "nombre": "Gobierno Autónomo Municipal de Monteagudo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1116,
+  "nombre": "Gobierno Autónomo Municipal de San Pablo de Huacareta",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1117,
+  "nombre": "Gobierno Autónomo Municipal de Tarabuco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1118,
+  "nombre": "Gobierno Autónomo Municipal de Yamparáez",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1119,
+  "nombre": "Gobierno Autónomo Municipal de Camargo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1120,
+  "nombre": "Gobierno Autónomo Municipal de San Lucas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1121,
+  "nombre": "Gobierno Autónomo Municipal de Incahuasi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1122,
+  "nombre": "Gobierno Autónomo Municipal de Villa Serrano",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1123,
+  "nombre": "Gobierno Autónomo Municipal de Camataqui (Villa Abecia)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1124,
+  "nombre": "Gobierno Autónomo Municipal de Culpina",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1125,
+  "nombre": "Gobierno Autónomo Municipal de Las Carreras",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1126,
+  "nombre": "Gobierno Autónomo Municipal de Villa Vaca Guzmán",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1128,
+  "nombre": "Gobierno Autónomo Municipal de Machareti",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1129,
+  "nombre": "Gobierno Autónomo Municipal de Villa Charcas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1201,
+  "nombre": "Gobierno Autónomo Municipal de La Paz",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1202,
+  "nombre": "Gobierno Autónomo Municipal de Palca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1203,
+  "nombre": "Gobierno Autónomo Municipal de Mecapaca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1204,
+  "nombre": "Gobierno Autónomo Municipal Ecológico Productivo de Achocalla",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1205,
+  "nombre": "Gobierno Autónomo Municipal de El Alto de La Paz",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1206,
+  "nombre": "Gobierno Autónomo Municipal de Viacha",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1207,
+  "nombre": "Gobierno Autónomo Municipal de Guaqui",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1208,
+  "nombre": "Gobierno Autónomo Municipal de Tiahuanacu",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1209,
+  "nombre": "Gobierno Autónomo Municipal de Desaguadero",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1210,
+  "nombre": "Gobierno Autónomo Municipal de Caranavi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1211,
+  "nombre": "Gobierno Autónomo Municipal de Sica Sica (Villa Aroma)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1212,
+  "nombre": "Gobierno Autónomo Municipal de Umala",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1213,
+  "nombre": "Gobierno Autónomo Municipal de Ayo Ayo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1214,
+  "nombre": "Gobierno Autónomo Municipal de Calamarca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1215,
+  "nombre": "Gobierno Autónomo Municipal de Patacamaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1216,
+  "nombre": "Gobierno Autónomo Municipal de Colquencha",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1217,
+  "nombre": "Gobierno Autónomo Municipal de Collana",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1218,
+  "nombre": "Gobierno Autónomo Municipal de Inquisivi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1219,
+  "nombre": "Gobierno Autónomo Municipal de Quime",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1220,
+  "nombre": "Gobierno Autónomo Municipal de Cajuata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1221,
+  "nombre": "Gobierno Autónomo Municipal de Colquiri",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1222,
+  "nombre": "Gobierno Autónomo Municipal de Ichoca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1223,
+  "nombre": "Gobierno Autónomo Municipal de Villa Libertad Licoma",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1224,
+  "nombre": "Gobierno Autónomo Municipal de Achacachi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1225,
+  "nombre": "Gobierno Autónomo Municipal de Ancoraimes",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1226,
+  "nombre": "Gobierno Autónomo Municipal de Sorata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1227,
+  "nombre": "Gobierno Autónomo Municipal de Guanay",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1228,
+  "nombre": "Gobierno Autónomo Municipal de Tacacoma",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1229,
+  "nombre": "Gobierno Autónomo Municipal de Tipuani",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1230,
+  "nombre": "Gobierno Autónomo Municipal de Quiabaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1231,
+  "nombre": "Gobierno Autónomo Municipal de Combaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1232,
+  "nombre": "Gobierno Autónomo Municipal de Copacabana",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1233,
+  "nombre": "Gobierno Autónomo Municipal de San Pedro de Tiquina",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1234,
+  "nombre": "Gobierno Autónomo Municipal de Tito Yupanqui",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1235,
+  "nombre": "Gobierno Autónomo Municipal de Chuma",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1236,
+  "nombre": "Gobierno Autónomo Municipal de Ayata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1237,
+  "nombre": "Gobierno Autónomo Municipal de Aucapata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1238,
+  "nombre": "Gobierno Autónomo Municipal de Corocoro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1239,
+  "nombre": "Gobierno Autónomo Municipal de Caquiaviri",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1240,
+  "nombre": "Gobierno Autónomo Municipal de Calacoto",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1241,
+  "nombre": "Gobierno Autónomo Municipal de Comanche",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1242,
+  "nombre": "Gobierno Autónomo Municipal de Charaña",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1243,
+  "nombre": "Gobierno Autónomo Municipal de Waldo Ballivián",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1244,
+  "nombre": "Gobierno Autónomo Municipal de Nazacara de Pacajes",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1245,
+  "nombre": "Gobierno Autónomo Municipal de Santiago de Callapa",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1246,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Acosta",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1247,
+  "nombre": "Gobierno Autónomo Municipal de Mocomoco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1248,
+  "nombre": "Gobierno Autónomo Municipal de Carabuco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1249,
+  "nombre": "Gobierno Autónomo Municipal de Apolo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1250,
+  "nombre": "Gobierno Autónomo Municipal de Pelechuco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1251,
+  "nombre": "Gobierno Autónomo Municipal de Luribay",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1252,
+  "nombre": "Gobierno Autónomo Municipal de Sapahaqui",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1253,
+  "nombre": "Gobierno Autónomo Municipal de Yaco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1254,
+  "nombre": "Gobierno Autónomo Municipal de Malla",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1255,
+  "nombre": "Gobierno Autónomo Municipal de Cairoma",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1256,
+  "nombre": "Gobierno Autónomo Municipal de Chulumani (Villa de la Libertad)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1257,
+  "nombre": "Gobierno Autónomo Municipal de Irupana (Villa de Lanza)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1258,
+  "nombre": "Gobierno Autónomo Municipal de Yanacachi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1259,
+  "nombre": "Gobierno Autónomo Municipal de Palos Blancos",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1260,
+  "nombre": "Gobierno Autónomo Municipal de La Asunta",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1261,
+  "nombre": "Gobierno Autónomo Municipal de Pucarani",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1262,
+  "nombre": "Gobierno Autónomo Municipal de Laja",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1263,
+  "nombre": "Gobierno Autónomo Municipal de Batallas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1264,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Pérez",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1265,
+  "nombre": "Gobierno Autónomo Municipal de Coroico",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1266,
+  "nombre": "Gobierno Autónomo Municipal de Coripata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1267,
+  "nombre": "Gobierno Autónomo Municipal de Ixiamas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1268,
+  "nombre": "Gobierno Autónomo Municipal de San Buenaventura",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1269,
+  "nombre": "Gobierno Autónomo Municipal de General Juan José Pérez (Charazani)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1270,
+  "nombre": "Gobierno Autónomo Municipal de Curva",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1271,
+  "nombre": "Gobierno Autónomo Municipal de San Pedro de Curahuara",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1272,
+  "nombre": "Gobierno Autónomo Municipal de Papel Pampa",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1273,
+  "nombre": "Gobierno Autónomo Municipal de Chacarilla",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1274,
+  "nombre": "Gobierno Autónomo Municipal de Santiago de Machaca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1275,
+  "nombre": "Gobierno Autónomo Municipal de Catacora",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1276,
+  "nombre": "Gobierno Autónomo Municipal de Mapiri",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1277,
+  "nombre": "Gobierno Autónomo Municipal de Teoponte",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1278,
+  "nombre": "Gobierno Autónomo Municipal de San Andrés de Machaca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1279,
+  "nombre": "Gobierno Autónomo Municipal de Jesús de Machaca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1280,
+  "nombre": "Gobierno Autónomo Municipal de Taraco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1281,
+  "nombre": "Gobierno Autónomo Municipal de Huarina",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1282,
+  "nombre": "Gobierno Autónomo Municipal de Santiago de Huata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1283,
+  "nombre": "Gobierno Autónomo Municipal de Escoma",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1284,
+  "nombre": "Gobierno Autónomo Municipal de Humanata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1285,
+  "nombre": "Gobierno Autónomo Municipal de Alto Beni",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1286,
+  "nombre": "Gobierno Autónomo Municipal de Huatajata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1287,
+  "nombre": "Gobierno Autónomo Municipal de Chua Cocani",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1301,
+  "nombre": "Gobierno Autónomo Municipal de Cochabamba",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1302,
+  "nombre": "Gobierno Autónomo Municipal de Quillacollo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1303,
+  "nombre": "Gobierno Autónomo Municipal de Sipe Sipe",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1304,
+  "nombre": "Gobierno Autónomo Municipal de Tiquipaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1305,
+  "nombre": "Gobierno Autónomo Municipal de Vinto",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1306,
+  "nombre": "Gobierno Autónomo Municipal de Colcapirhua",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1307,
+  "nombre": "Gobierno Autónomo Municipal de Aiquile",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1308,
+  "nombre": "Gobierno Autónomo Municipal de Pasorapa",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1309,
+  "nombre": "Gobierno Autónomo Municipal de Omereque",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1310,
+  "nombre": "Gobierno Autónomo Municipal de Independencia",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1311,
+  "nombre": "Gobierno Autónomo Municipal de Morochata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1312,
+  "nombre": "Gobierno Autónomo Municipal de Sacaba",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1313,
+  "nombre": "Gobierno Autónomo Municipal de Colomi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1314,
+  "nombre": "Gobierno Autónomo Municipal de Villa Tunari",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1315,
+  "nombre": "Gobierno Autónomo Municipal de Punata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1316,
+  "nombre": "Gobierno Autónomo Municipal de Villa Rivero",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1317,
+  "nombre": "Gobierno Autónomo Municipal de San Benito (Villa José Quintín Mendoza)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1318,
+  "nombre": "Gobierno Autónomo Municipal de Tacachi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1319,
+  "nombre": "Gobierno Autónomo Municipal Villa Gualberto Villarroel",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1320,
+  "nombre": "Gobierno Autónomo Municipal de Tarata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1321,
+  "nombre": "Gobierno Autónomo Municipal de Anzaldo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1322,
+  "nombre": "Gobierno Autónomo Municipal de Arbieto",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1323,
+  "nombre": "Gobierno Autónomo Municipal de Sacabamba",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1324,
+  "nombre": "Gobierno Autónomo Municipal de Cliza",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1325,
+  "nombre": "Gobierno Autónomo Municipal de Toco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1326,
+  "nombre": "Gobierno Autónomo Municipal de Tolata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1327,
+  "nombre": "Gobierno Autónomo Municipal de Capinota",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1328,
+  "nombre": "Gobierno Autónomo Municipal de Santivañez",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1329,
+  "nombre": "Gobierno Autónomo Municipal de Sicaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1330,
+  "nombre": "Gobierno Autónomo Municipal de Tapacari",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1331,
+  "nombre": "Gobierno Autónomo Municipal de Totora",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1332,
+  "nombre": "Gobierno Autónomo Municipal de Pojo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1333,
+  "nombre": "Gobierno Autónomo Municipal de Pocona",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1334,
+  "nombre": "Gobierno Autónomo Municipal de Chimoré",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1335,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Villarroel",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1336,
+  "nombre": "Gobierno Autónomo Municipal de Arani",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1337,
+  "nombre": "Gobierno Autónomo Municipal de Vacas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1338,
+  "nombre": "Gobierno Autónomo Municipal de Arque",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1339,
+  "nombre": "Gobierno Autónomo Municipal de Tacopaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1340,
+  "nombre": "Gobierno Autónomo Municipal de Bolivar",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1341,
+  "nombre": "Gobierno Autónomo Municipal de Tiraque",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1342,
+  "nombre": "Gobierno Autónomo Municipal de Mizque",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1343,
+  "nombre": "Gobierno Autónomo Municipal de Vila Vila",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1344,
+  "nombre": "Gobierno Autónomo Municipal de Alalay",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1345,
+  "nombre": "Gobierno Autónomo Municipal de Entre Rios",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1346,
+  "nombre": "Gobierno Autónomo Municipal de Cocapata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1347,
+  "nombre": "Gobierno Autónomo Municipal de Shinahota",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1401,
+  "nombre": "Gobierno Autónomo Municipal de Oruro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1402,
+  "nombre": "Gobierno Autónomo Municipal de Caracollo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1403,
+  "nombre": "Gobierno Autónomo Municipal de El Choro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1404,
+  "nombre": "Gobierno Autónomo Municipal de Challapata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1405,
+  "nombre": "Gobierno Autónomo Municipal de Santuario de Quillacas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1406,
+  "nombre": "Gobierno Autónomo Municipal de Huanuni",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1407,
+  "nombre": "Gobierno Autónomo Municipal de Machacamarca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1408,
+  "nombre": "Gobierno Autónomo Municipal de Poopó (Villa Poopó)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1409,
+  "nombre": "Gobierno Autónomo Municipal de Pazña",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1410,
+  "nombre": "Gobierno Autónomo Municipal de Antequera",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1411,
+  "nombre": "Gobierno Autónomo Municipal de Eucaliptus",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1412,
+  "nombre": "Gobierno Autónomo Municipal de Santiago de Huari",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1413,
+  "nombre": "Gobierno Autónomo Municipal de Totora",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1414,
+  "nombre": "Gobierno Autónomo Municipal de Corque",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1415,
+  "nombre": "Gobierno Autónomo Municipal de Choquecota",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1416,
+  "nombre": "Gobierno Autónomo Municipal de Curahuara de Carangas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1417,
+  "nombre": "Gobierno Autónomo Municipal de Turco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1418,
+  "nombre": "Gobierno Autónomo Municipal de Huachacalla",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1419,
+  "nombre": "Gobierno Autónomo Municipal de Escara",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1420,
+  "nombre": "Gobierno Autónomo Municipal de Cruz de Machacamarca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1421,
+  "nombre": "Gobierno Autónomo Municipal de Yunguyo de Litoral",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1422,
+  "nombre": "Gobierno Autónomo Municipal de Esmeralda",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1423,
+  "nombre": "Gobierno Autónomo Municipal de Toledo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1424,
+  "nombre": "Gobierno Autónomo Municipal de Andamarca (Santiago de Andamarca)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1425,
+  "nombre": "Gobierno Autónomo Municipal de Belén de Andamarca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1427,
+  "nombre": "Gobierno Autónomo Municipal de Pampa Aullagas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1428,
+  "nombre": "Gobierno Autónomo Municipal de La Rivera",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1429,
+  "nombre": "Gobierno Autónomo Municipal de Todos Santos",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1430,
+  "nombre": "Gobierno Autónomo Municipal de Carangas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1431,
+  "nombre": "Gobierno Autónomo Municipal de Sabaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1432,
+  "nombre": "Gobierno Autónomo Municipal de Coipasa",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1434,
+  "nombre": "Gobierno Autónomo Municipal de Huayllamarca (Santiago de Huayllamarca)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1435,
+  "nombre": "Gobierno Autónomo Municipal de Soracachi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1501,
+  "nombre": "Gobierno Autónomo Municipal de Potosí",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1502,
+  "nombre": "Gobierno Autónomo Municipal de Tinguipaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1503,
+  "nombre": "Gobierno Autónomo Municipal de Yocalla",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1504,
+  "nombre": "Gobierno Autónomo Municipal de Urmiri",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1505,
+  "nombre": "Gobierno Autónomo Municipal de Uncía",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1506,
+  "nombre": "Gobierno Autónomo Municipal de Chayanta",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1507,
+  "nombre": "Gobierno Autónomo Municipal de Llallagua",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1508,
+  "nombre": "Gobierno Autónomo Municipal de Betanzos",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1509,
+  "nombre": "Gobierno Autónomo Municipal de Chaqui",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1510,
+  "nombre": "Gobierno Autónomo Municipal de Tacobamba",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1511,
+  "nombre": "Gobierno Autónomo Municipal de Colquechaca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1512,
+  "nombre": "Gobierno Autónomo Municipal de Ravelo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1513,
+  "nombre": "Gobierno Autónomo Municipal de Pocoata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1514,
+  "nombre": "Gobierno Autónomo Municipal de Ocurí",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1515,
+  "nombre": "Gobierno Autónomo Municipal de San Pedro de Buena Vista",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1516,
+  "nombre": "Gobierno Autónomo Municipal de Toro Toro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1517,
+  "nombre": "Gobierno Autónomo Municipal de Cotagaita",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1518,
+  "nombre": "Gobierno Autónomo Municipal de Vitichi",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1519,
+  "nombre": "Gobierno Autónomo Municipal de Tupiza",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1520,
+  "nombre": "Gobierno Autónomo Municipal de Atocha",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1521,
+  "nombre": "Gobierno Autónomo Municipal de Colcha\"K\" (Villa Martín)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1522,
+  "nombre": "Gobierno Autónomo Municipal de San Pedro de Quemes",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1523,
+  "nombre": "Gobierno Autónomo Municipal de San Pablo de Lípez",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1524,
+  "nombre": "Gobierno Autónomo Municipal de Mojinete",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1525,
+  "nombre": "Gobierno Autónomo Municipal de San Antonio de Esmoruco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1526,
+  "nombre": "Gobierno Autónomo Municipal de Sacaca (Villa de Sacaca)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1527,
+  "nombre": "Gobierno Autónomo Municipal de Caripuyo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1528,
+  "nombre": "Gobierno Autónomo Municipal de Puna (Villa Talavera)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1529,
+  "nombre": "Gobierno Autónomo Municipal de Caiza \"D\"",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1530,
+  "nombre": "Gobierno Autónomo Municipal de Uyuni",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1531,
+  "nombre": "Gobierno Autónomo Municipal de Tomave",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1532,
+  "nombre": "Gobierno Autónomo Municipal de Porco",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1533,
+  "nombre": "Gobierno Autónomo Municipal de Arampampa",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1534,
+  "nombre": "Gobierno Autónomo Municipal de Acasio",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1535,
+  "nombre": "Gobierno Autónomo Municipal de Llica",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1536,
+  "nombre": "Gobierno Autónomo Municipal de Tahua",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1537,
+  "nombre": "Gobierno Autónomo Municipal de Villazón",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1538,
+  "nombre": "Gobierno Autónomo Municipal de San Agustín",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1539,
+  "nombre": "Gobierno Autónomo Municipal de Ckochas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1540,
+  "nombre": "Gobierno Autónomo Municipal de Chuquihuta Ayllu Jucumani",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1541,
+  "nombre": "Gobierno Autónomo Municipal de San Pedro de Macha",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1601,
+  "nombre": "Gobierno Autónomo Municipal de Tarija",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1602,
+  "nombre": "Gobierno Autónomo Municipal de Padcaya",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1603,
+  "nombre": "Gobierno Autónomo Municipal de Bermejo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1604,
+  "nombre": "Gobierno Autónomo Municipal de Yacuiba",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1605,
+  "nombre": "Gobierno Autónomo Municipal de Caraparí",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1606,
+  "nombre": "Gobierno Autónomo Municipal de Villamontes",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1607,
+  "nombre": "Gobierno Autónomo Municipal de Uriondo (Concepción)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1608,
+  "nombre": "Gobierno Autónomo Municipal de Yunchara",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1609,
+  "nombre": "Gobierno Autónomo Municipal de San Lorenzo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1610,
+  "nombre": "Gobierno Autónomo Municipal de El Puente",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1611,
+  "nombre": "Gobierno Autónomo Municipal de Entre Ríos",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1701,
+  "nombre": "Gobierno Autónomo Municipal de Santa Cruz de La Sierra",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1702,
+  "nombre": "Gobierno Autónomo Municipal de Cotoca",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1703,
+  "nombre": "Gobierno Autónomo Municipal de Porongo (Ayacucho)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1704,
+  "nombre": "Gobierno Autónomo Municipal de La Guardia",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1705,
+  "nombre": "Gobierno Autónomo Municipal de El Torno",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1706,
+  "nombre": "Gobierno Autónomo Municipal de Warnes",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1707,
+  "nombre": "Gobierno Autónomo Municipal de San Ignacio (San Ignacio de Velasco)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1708,
+  "nombre": "Gobierno Autónomo Municipal de San Miguel (San Miguel de Velasco)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1709,
+  "nombre": "Gobierno Autónomo Municipal de San Rafael",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1710,
+  "nombre": "Gobierno Autónomo Municipal de Buena Vista",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1711,
+  "nombre": "Gobierno Autónomo Municipal de San Carlos",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1712,
+  "nombre": "Gobierno Autónomo Municipal de Yapacaní",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1713,
+  "nombre": "Gobierno Autónomo Municipal de San José",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1714,
+  "nombre": "Gobierno Autónomo Municipal de Pailón",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1715,
+  "nombre": "Gobierno Autónomo Municipal de Roboré",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1716,
+  "nombre": "Gobierno Autónomo Municipal de Portachuelo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1717,
+  "nombre": "Gobierno Autónomo Municipal de Santa Rosa del Sara",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1718,
+  "nombre": "Gobierno Autónomo Municipal de Lagunillas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1720,
+  "nombre": "Gobierno Autónomo Municipal de Cabezas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1721,
+  "nombre": "Gobierno Autónomo Municipal de Cuevo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1723,
+  "nombre": "Gobierno Autónomo Municipal de Camiri",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1724,
+  "nombre": "Gobierno Autónomo Municipal de Boyuibe",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1725,
+  "nombre": "Gobierno Autónomo Municipal de Vallegrande",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1726,
+  "nombre": "Gobierno Autónomo Municipal de Trigal",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1727,
+  "nombre": "Gobierno Autónomo Municipal de Moro Moro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1728,
+  "nombre": "Gobierno Autónomo Municipal de Postrer Valle",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1729,
+  "nombre": "Gobierno Autónomo Municipal de Pucara",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1730,
+  "nombre": "Gobierno Autónomo Municipal de Samaipata",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1731,
+  "nombre": "Gobierno Autónomo Municipal de Pampa Grande",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1732,
+  "nombre": "Gobierno Autónomo Municipal de Mairana",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1733,
+  "nombre": "Gobierno Autónomo Municipal de Quirusillas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1734,
+  "nombre": "Gobierno Autónomo Municipal de Montero",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1735,
+  "nombre": "Gobierno Autónomo Municipal de General Agustín Saavedra",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1736,
+  "nombre": "Gobierno Autónomo Municipal de Mineros",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1737,
+  "nombre": "Gobierno Autónomo Municipal de Concepción",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1738,
+  "nombre": "Gobierno Autónomo Municipal de San Javier",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1739,
+  "nombre": "Gobierno Autónomo Municipal de San Julián",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1740,
+  "nombre": "Gobierno Autónomo Municipal de San Matías",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1741,
+  "nombre": "Gobierno Autónomo Municipal de Comarapa",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1742,
+  "nombre": "Gobierno Autónomo Municipal de Saipina",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1743,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Suárez",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1744,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Quijarro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1745,
+  "nombre": "Gobierno Autónomo Municipal de Ascención de Guarayos",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1746,
+  "nombre": "Gobierno Autónomo Municipal de Urubicha",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1747,
+  "nombre": "Gobierno Autónomo Municipal de El Puente",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1748,
+  "nombre": "Gobierno Autónomo Municipal de Okinawa Uno",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1749,
+  "nombre": "Gobierno Autónomo Municipal de San Antonio de Lomerio",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1750,
+  "nombre": "Gobierno Autónomo Municipal de San Ramón",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1751,
+  "nombre": "Gobierno Autónomo Municipal de El Carmen Rivero Tórrez",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1752,
+  "nombre": "Gobierno Autónomo Municipal de San Juan",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1753,
+  "nombre": "Gobierno Autónomo Municipal de Fernández Alonso",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1754,
+  "nombre": "Gobierno Autónomo Municipal de San Pedro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1755,
+  "nombre": "Gobierno Autónomo Municipal de Cuatro Cañadas",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1756,
+  "nombre": "Gobierno Autónomo Municipal de Colpa Bélgica",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1801,
+  "nombre": "Gobierno Autónomo Municipal de Trinidad",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1802,
+  "nombre": "Gobierno Autónomo Municipal de San Javier",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1803,
+  "nombre": "Gobierno Autónomo Municipal de Riberalta",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1805,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Guayaramerín",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1806,
+  "nombre": "Gobierno Autónomo Municipal de Reyes",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1807,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Rurrenabaque",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1808,
+  "nombre": "Gobierno Autónomo Municipal de San Borja",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1809,
+  "nombre": "Gobierno Autónomo Municipal de Santa Rosa",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1810,
+  "nombre": "Gobierno Autónomo Municipal de Santa Ana",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1811,
+  "nombre": "Gobierno Autónomo Municipal de San Ignacio",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1812,
+  "nombre": "Gobierno Autónomo Municipal de Loreto",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1813,
+  "nombre": "Gobierno Autónomo Municipal de San Andrés",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1814,
+  "nombre": "Gobierno Autónomo Municipal de San Joaquín",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1815,
+  "nombre": "Gobierno Autónomo Municipal de San Ramón",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1816,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Síles",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1817,
+  "nombre": "Gobierno Autónomo Municipal de Magdalena",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1818,
+  "nombre": "Gobierno Autónomo Municipal de Baures",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1819,
+  "nombre": "Gobierno Autónomo Municipal de Huacaraje",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1820,
+  "nombre": "Gobierno Autónomo Municipal de Exaltación",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1901,
+  "nombre": "Gobierno Autónomo Municipal de Cobija",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1902,
+  "nombre": "Gobierno Autónomo Municipal de Porvenir",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1903,
+  "nombre": "Gobierno Autónomo Municipal de Bolpebra",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1904,
+  "nombre": "Gobierno Autónomo Municipal de Bella Flor",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1905,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Rico",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1906,
+  "nombre": "Gobierno Autónomo Municipal de San Pedro",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1907,
+  "nombre": "Gobierno Autónomo Municipal de Filadelfia",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1908,
+  "nombre": "Gobierno Autónomo Municipal de Puerto Gonzalo Moreno",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1909,
+  "nombre": "Gobierno Autónomo Municipal de San Lorenzo",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1910,
+  "nombre": "Gobierno Autónomo Municipal de Sena",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1911,
+  "nombre": "Gobierno Autónomo Municipal de Santa Rosa del Abuná",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1912,
+  "nombre": "Gobierno Autónomo Municipal de Ingavi (Humaita)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1913,
+  "nombre": "Gobierno Autónomo Municipal de Nueva Esperanza",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1914,
+  "nombre": "Gobierno Autónomo Municipal de Villa Nueva (Loma Alta)",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 1915,
+  "nombre": "Gobierno Autónomo Municipal de Santos Mercado",
+  "nivel": "GAM"
+ },
+ {
+  "codigo": 2301,
+  "nombre": "Empresa Municipal de Gestión de Residuos Sólidos",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2302,
+  "nombre": "Empresa Municipal de Agua Potable y Alcantarillado Sacaba",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2303,
+  "nombre": "Empresa Municipal de Areas Verdes y Recreación alternativa",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2311,
+  "nombre": "SERVICIO DE ENCAUZAMIENTO DE RIOS (SEARPI)",
+  "nivel": "INT-DESC-DEP"
+ },
+ {
+  "codigo": 2312,
+  "nombre": "EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO VIACHA",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2313,
+  "nombre": "ENTIDAD MUNICIPAL DE ASEO URBANO SUCRE",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2314,
+  "nombre": "EMPRESA MUNICIPAL DE AREAS VERDES SUCRE",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2315,
+  "nombre": "Empresa Municipal de Servicio de Aseo",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2316,
+  "nombre": "Empresa Municipal de Áreas Verdes, Parques y Forestación",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2317,
+  "nombre": "Empresa Municipal de Asfaltos y Vías",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2318,
+  "nombre": "Entidad Descentralizada UMMIPRE PROMAN",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2319,
+  "nombre": "EMPRESA PÚBLICA DEPARTAMENTAL ESTRATÉGICA DE AGUAS - LA PAZ",
+  "nivel": "EMP-DEP"
+ },
+ {
+  "codigo": 2320,
+  "nombre": "EMPRESA PUBLICA MUNICIPAL DE SERVICIOS DE AGUA Y ALCANTARRILLADO SANITARIO DE COBIJA",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2321,
+  "nombre": "EMPRESA MUNICIPAL DE ASEO DE EL ALTO",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2322,
+  "nombre": "ENTIDAD MATADERO FRIGORIFICO MUNICIPAL DE TARIJA",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2323,
+  "nombre": "ENTIDAD ASEO MUNICIPAL DE TARIJA",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2324,
+  "nombre": "ENTIDAD OBRAS PUBLICAS MUNICIPALES DE TARIJA",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2325,
+  "nombre": "ENTIDAD ORDENAMIENTO TERRITORIAL DE TARIJA",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2326,
+  "nombre": "ENTIDAD ORDEN Y SEGURIDAD CIUDADANA MUNICIPAL DE TARIJA",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2327,
+  "nombre": "EMPRESA MUNICIPAL AUTONOMA DE AGUA POTABLE Y ALCANTARILLADO DE YACUIBA",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2328,
+  "nombre": "EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE URIONDO",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2330,
+  "nombre": "EMPRESA PÚBLICA DEPARTAMENTAL DE SERVICIOS ELECTRICOS TARIJA - SETAR",
+  "nivel": "EMP-DEP"
+ },
+ {
+  "codigo": 2331,
+  "nombre": "ENTIDAD DESCENTRALIZADA MUNICIPAL TERMINAL DE BUSES LA PAZ",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2333,
+  "nombre": "ENTIDAD DIRECCIÓN DE LA TERMINAL DE BUSES DE TARIJA",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2334,
+  "nombre": "ENTIDAD DESCENTRALIZADA MUNICIPAL DE MAQUINARIA Y EQUIPO",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2335,
+  "nombre": "ENTIDAD MUNICIPAL DE ASEO POTOSI",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2336,
+  "nombre": "EMPRESA PÚBLICA DEPARTAMENTAL FÁBRICA DE CALAMINAS Y CLAVOS POTOSI",
+  "nivel": "EMP-DEP"
+ },
+ {
+  "codigo": 2337,
+  "nombre": "ENTIDAD DESCENTRALIZADA MUNICIPAL DE CEMENTERIOS DE LA PAZ",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2338,
+  "nombre": "EMPRESA PRESTADORA DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2339,
+  "nombre": "EMPRESA MUNICIPAL FABRICA DE JOYAS",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2341,
+  "nombre": "EMPRESA MUNICIPAL DE DISTRIBUCION DE ENERGIA ELECTRICA LLALLAGUA",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2342,
+  "nombre": "ENTIDAD DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO MUNICIPAL",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2344,
+  "nombre": "NUEVA VIDA SANTA CRUZ",
+  "nivel": "INT-DESC-DEP"
+ },
+ {
+  "codigo": 2345,
+  "nombre": "Empresa Municipal de Aseo Oruro",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2346,
+  "nombre": "ENTIDAD DESCENTRALIZADA TERMINAL METROPOLITANA EL ALTO",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2351,
+  "nombre": "LABORATORIO INDUSTRIAL DE PRODUCTOS NATURALES KALLPAWAWA",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2353,
+  "nombre": "EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE RIBERALTA - \"EMAAR\"",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2354,
+  "nombre": "EMPRESA PRESTADORA DE SERVICIOS DE AGUA Y ALCANTARILLADO (EPSA-COROICO)",
+  "nivel": "INT-DESC-MUN"
+ },
+ {
+  "codigo": 2355,
+  "nombre": "EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO-PATACAMAYA",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2357,
+  "nombre": "EMPRESA PÚBLICA INTERGUBERNAMENTAL - PLANTA INDUSTRIALIZADORA DE FRUTAS REGIÓN SUD",
+  "nivel": "EMP-DEP"
+ },
+ {
+  "codigo": 2358,
+  "nombre": "EMPRESA MUNICIPAL DE ASEO ORURO",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 2359,
+  "nombre": "EMPRESA MUNICIPAL DE EXTRACCION Y COMERCIALIZACION DE ESENCIAS \"AROMA MENDEZ\"",
+  "nivel": "EMP-MUN"
+ },
+ {
+  "codigo": 3101,
+  "nombre": "Autonomía del Territorio Indígena Originario Campesino Guaraní Chaqueño de Huacaya",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3301,
+  "nombre": "Gobierno Autónomo Indígena Originario Campesino del Territorio de Raqaypampa",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3302,
+  "nombre": "Gobierno Autónomo Originario Challa",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3401,
+  "nombre": "GAIOC de la Nación Originaria Uru Chipaya",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3402,
+  "nombre": "Gobierno Autónomo Indígena Originario Campesino de Salinas",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3501,
+  "nombre": "Gobierno Autónomo Indígena Originario Campesino de la Autonomía Originaria del Jatún Ayllu Yura",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3701,
+  "nombre": "GAIOC de Charagua Iyambae",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3702,
+  "nombre": "Gobierno Autónomo Indígena Guaraní Kereimba Iyaambae",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 3801,
+  "nombre": "Gobierno Indígena Autónomo del Territorio Indígena Multiétnico",
+  "nivel": "GAIOC"
+ },
+ {
+  "codigo": 4601,
+  "nombre": "Gobierno Autónomo Regional del Gran Chaco",
+  "nivel": "GAR"
+ }
+]

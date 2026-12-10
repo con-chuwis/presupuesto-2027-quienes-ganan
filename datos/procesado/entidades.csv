@@ -1,0 +1,605 @@
+codigo,nombre_2026,nombre_2027,nivel,en_2026,en_2027,nombre
+6,Vicepresidencia del Estado Plurinacional,Vicepresidencia del Estado Plurinacional,OE,TRUE,TRUE,Vicepresidencia del Estado Plurinacional
+10,Ministerio de Relaciones Exteriores,Ministerio de Relaciones Exteriores,OE,TRUE,TRUE,Ministerio de Relaciones Exteriores
+15,Ministerio de Gobierno,Ministerio de Gobierno,OE,TRUE,TRUE,Ministerio de Gobierno
+16,Ministerio de Educación,Ministerio de Educación,OE,TRUE,TRUE,Ministerio de Educación
+20,Ministerio de Defensa,Ministerio de Defensa,OE,TRUE,TRUE,Ministerio de Defensa
+25,Ministerio de la Presidencia,Ministerio de la Presidencia,OE,TRUE,TRUE,Ministerio de la Presidencia
+30,Ministerio de Justicia y Transparencia Institucional,NA,OE,TRUE,FALSE,Ministerio de Justicia y Transparencia Institucional
+35,Ministerio de Economía y Finanzas Públicas,Ministerio de Economía y Finanzas Públicas,OE,TRUE,TRUE,Ministerio de Economía y Finanzas Públicas
+41,"Ministerio de Desarrollo Productivo, Rural y Agua","Ministerio de Desarrollo Productivo, Rural y Agua",OE,TRUE,TRUE,"Ministerio de Desarrollo Productivo, Rural y Agua"
+46,Ministerio de Salud y Deportes,Ministerio de Salud y Deportes,OE,TRUE,TRUE,Ministerio de Salud y Deportes
+47,Ministerio de Desarrollo Rural y Tierras,NA,OE,TRUE,FALSE,Ministerio de Desarrollo Rural y Tierras
+53,"Ministerio de Culturas, Descolonización y Despatriarcalización",NA,OE,TRUE,FALSE,"Ministerio de Culturas, Descolonización y Despatriarcalización"
+54,"Ministerio de Turismo Sostenible, Culturas, Folklore y Gastronomía","Ministerio de Turismo Sostenible, Culturas, Folklore y Gastronomía",OE,TRUE,TRUE,"Ministerio de Turismo Sostenible, Culturas, Folklore y Gastronomía"
+66,Ministerio de Planificación del Desarrollo y Medio Ambiente,Ministerio de Planificación del Desarrollo y Medio Ambiente,OE,TRUE,TRUE,Ministerio de Planificación del Desarrollo y Medio Ambiente
+70,"Ministerio de Trabajo, Empleo y Previsión Social","Ministerio de Trabajo, Empleo y Previsión Social",OE,TRUE,TRUE,"Ministerio de Trabajo, Empleo y Previsión Social"
+76,Ministerio de Minería y Metalurgia,Ministerio de Minería y Metalurgia,OE,TRUE,TRUE,Ministerio de Minería y Metalurgia
+78,Ministerio de Hidrocarburos y Energías,Ministerio de Hidrocarburos y Energías,OE,TRUE,TRUE,Ministerio de Hidrocarburos y Energías
+81,"Ministerio de Obras Públicas, Servicios y Vivienda","Ministerio de Obras Públicas, Servicios y Vivienda",OE,TRUE,TRUE,"Ministerio de Obras Públicas, Servicios y Vivienda"
+86,Ministerio de Medio Ambiente y Agua,NA,OE,TRUE,FALSE,Ministerio de Medio Ambiente y Agua
+95,Consejo Supremo de Defensa Plurinacional,Consejo Supremo de Defensa Plurinacional,OE,TRUE,TRUE,Consejo Supremo de Defensa Plurinacional
+99,Tesoro General de la Nación,Tesoro General de la Nación,OE,TRUE,TRUE,Tesoro General de la Nación
+108,Orquesta Sinfónica Nacional,Orquesta Sinfónica Nacional,INS-DESC,TRUE,TRUE,Orquesta Sinfónica Nacional
+109,Conservatorio Plurinacional de Musica,Conservatorio Plurinacional de Musica,INS-DESC,TRUE,TRUE,Conservatorio Plurinacional de Musica
+111,Instituto Boliviano de la Ceguera,Instituto Boliviano de la Ceguera,INS-DESC,TRUE,TRUE,Instituto Boliviano de la Ceguera
+117,Dirección General de Aeronáutica Civil,Dirección General de Aeronáutica Civil,INS-DESC,TRUE,TRUE,Dirección General de Aeronáutica Civil
+119,Agencia para el Des. de la Soc. de la Información en Bolivia,NA,INS-DESC,TRUE,FALSE,Agencia para el Des. de la Soc. de la Información en Bolivia
+124,Academia Nacional de Ciencias,Academia Nacional de Ciencias,INS-DESC,TRUE,TRUE,Academia Nacional de Ciencias
+129,Escuela de Gestión Pública Plurinacional,Escuela de Gestión Pública Plurinacional,INS-DESC,TRUE,TRUE,Escuela de Gestión Pública Plurinacional
+130,Fondo de Financiamiento para la Minería,Fondo de Financiamiento para la Minería,INSFINOBAN,TRUE,TRUE,Fondo de Financiamiento para la Minería
+132,Servicio de Desarrollo de las Empresas Púb. Productivas,Servicio de Desarrollo de las Empresas Púb. Productivas,INS-DESC,TRUE,TRUE,Servicio de Desarrollo de las Empresas Púb. Productivas
+133,Lotería Nacional de Beneficencia y Salubridad,Lotería Nacional de Beneficencia y Salubridad,INS-DESC,TRUE,TRUE,Lotería Nacional de Beneficencia y Salubridad
+134,Consejo Nacional de Vivienda Policial,Consejo Nacional de Vivienda Policial,INS-DESC,TRUE,TRUE,Consejo Nacional de Vivienda Policial
+137,Comité Ejecutivo de la Universidad Boliviana,Comité Ejecutivo de la Universidad Boliviana,INS-DESC,TRUE,TRUE,Comité Ejecutivo de la Universidad Boliviana
+138,Universidad Mayor Real y Pontificia de San Francisco Xavier,Universidad Mayor Real y Pontificia de San Francisco Xavier,UNIV-PUB,TRUE,TRUE,Universidad Mayor Real y Pontificia de San Francisco Xavier
+139,Universidad Mayor de San Andrés,Universidad Mayor de San Andrés,UNIV-PUB,TRUE,TRUE,Universidad Mayor de San Andrés
+140,Universidad Pública de El Alto,Universidad Pública de El Alto,UNIV-PUB,TRUE,TRUE,Universidad Pública de El Alto
+141,Universidad Mayor de San Simón,Universidad Mayor de San Simón,UNIV-PUB,TRUE,TRUE,Universidad Mayor de San Simón
+142,Universidad Técnica de Oruro,Universidad Técnica de Oruro,UNIV-PUB,TRUE,TRUE,Universidad Técnica de Oruro
+143,Universidad Autónoma Tomás Frías,Universidad Autónoma Tomás Frías,UNIV-PUB,TRUE,TRUE,Universidad Autónoma Tomás Frías
+144,Universidad Nacional Siglo XX,Universidad Nacional Siglo XX,UNIV-PUB,TRUE,TRUE,Universidad Nacional Siglo XX
+145,Universidad Autónoma Juan Misael Saracho,Universidad Autónoma Juan Misael Saracho,UNIV-PUB,TRUE,TRUE,Universidad Autónoma Juan Misael Saracho
+146,Universidad Autónoma Gabriel René Moreno,Universidad Autónoma Gabriel René Moreno,UNIV-PUB,TRUE,TRUE,Universidad Autónoma Gabriel René Moreno
+147,Universidad Autónoma del Beni José Ballivián,Universidad Autónoma del Beni José Ballivián,UNIV-PUB,TRUE,TRUE,Universidad Autónoma del Beni José Ballivián
+148,Universidad Amazónica de Pando,Universidad Amazónica de Pando,UNIV-PUB,TRUE,TRUE,Universidad Amazónica de Pando
+150,Proyecto Sucre Ciudad Universitaria,Proyecto Sucre Ciudad Universitaria,INS-DESC,TRUE,TRUE,Proyecto Sucre Ciudad Universitaria
+152,Servicio Plurinacional de Defensa Pública,Servicio Plurinacional de Defensa Pública,INS-DESC,TRUE,TRUE,Servicio Plurinacional de Defensa Pública
+153,Observatorio Plurinacional de la Calidad Educativa,Observatorio Plurinacional de la Calidad Educativa,INS-DESC,TRUE,TRUE,Observatorio Plurinacional de la Calidad Educativa
+154,Museo Nacional de Historia Natural,Museo Nacional de Historia Natural,INS-DESC,TRUE,TRUE,Museo Nacional de Historia Natural
+155,Dirección del Notariado Plurinacional,Dirección del Notariado Plurinacional,INS-DESC,TRUE,TRUE,Dirección del Notariado Plurinacional
+156,Servicio Plurinacional de Asistencia a la Víctima,Servicio Plurinacional de Asistencia a la Víctima,INS-DESC,TRUE,TRUE,Servicio Plurinacional de Asistencia a la Víctima
+159,OficinaTécnica para el Fortalecimiento de la Empresa Pública,OficinaTécnica para el Fortalecimiento de la Empresa Pública,INS-DESC,TRUE,TRUE,OficinaTécnica para el Fortalecimiento de la Empresa Pública
+163,Agencia Nacional de Hidrocarburos,Agencia Nacional de Hidrocarburos,INS-DESC,TRUE,TRUE,Agencia Nacional de Hidrocarburos
+169,Autoridad de Impugnación Tributaria,Autoridad de Impugnación Tributaria,INS-DESC,TRUE,TRUE,Autoridad de Impugnación Tributaria
+170,Escuela Militar de Ingeniería,Escuela Militar de Ingeniería,INS-DESC,TRUE,TRUE,Escuela Militar de Ingeniería
+171,Centro de Investigación Agrícola Tropical,Centro de Investigación Agrícola Tropical,INT-DESC-DEP,TRUE,TRUE,Centro de Investigación Agrícola Tropical
+190,Autoridad Jurisdiccional Administrativa Minera,Autoridad Jurisdiccional Administrativa Minera,INS-DESC,TRUE,TRUE,Autoridad Jurisdiccional Administrativa Minera
+192,Servicio al Mejoramiento de la Navegación Amazónica,Servicio al Mejoramiento de la Navegación Amazónica,INS-DESC,TRUE,TRUE,Servicio al Mejoramiento de la Navegación Amazónica
+200,Registro Único para la Administración Tributaria Municipal,Registro Único para la Administración Tributaria Municipal,INS-DESC,TRUE,TRUE,Registro Único para la Administración Tributaria Municipal
+203,Autoridad de Supervisión del Sistema Financiero,Autoridad de Supervisión del Sistema Financiero,INS-DESC,TRUE,TRUE,Autoridad de Supervisión del Sistema Financiero
+206,Instituto Nacional de Estadística,Instituto Nacional de Estadística,INS-DESC,TRUE,TRUE,Instituto Nacional de Estadística
+210,Unidad de Análisis de Políticas Sociales y Económicas,Unidad de Análisis de Políticas Sociales y Económicas,INS-DESC,TRUE,TRUE,Unidad de Análisis de Políticas Sociales y Económicas
+212,Instituto Nacional de Reforma Agraria,Instituto Nacional de Reforma Agraria,INS-DESC,TRUE,TRUE,Instituto Nacional de Reforma Agraria
+213,Servicio Nacional de Meteorología e Hidrología,Servicio Nacional de Meteorología e Hidrología,INS-DESC,TRUE,TRUE,Servicio Nacional de Meteorología e Hidrología
+221,Serv. Nal. de Reg. y Control de la Comer. de Minerales y Metales,Serv. Nal. de Reg. y Control de la Comer. de Minerales y Metales,INS-DESC,TRUE,TRUE,Serv. Nal. de Reg. y Control de la Comer. de Minerales y Metales
+222,Instituto Nacional de Innovación Agropecuaria y Forestal,Instituto Nacional de Innovación Agropecuaria y Forestal,INS-DESC,TRUE,TRUE,Instituto Nacional de Innovación Agropecuaria y Forestal
+223,Fondo Nacional de Desarrollo Forestal,Fondo Nacional de Desarrollo Forestal,INS-DESC,TRUE,TRUE,Fondo Nacional de Desarrollo Forestal
+224,Insumos Bolivia,Insumos Bolivia,INS-DESC,TRUE,TRUE,Insumos Bolivia
+225,Serv. Nal. para la Sostenibilidad en Saneamiento Básico,Serv. Nal. para la Sostenibilidad en Saneamiento Básico,INS-DESC,TRUE,TRUE,Serv. Nal. para la Sostenibilidad en Saneamiento Básico
+226,Servicio Estatal de Autonomías,Servicio Estatal de Autonomías,INS-DESC,TRUE,TRUE,Servicio Estatal de Autonomías
+227,Zona Franca Comercial e Industrial de Cobija,Zona Franca Comercial e Industrial de Cobija,INS-DESC,TRUE,TRUE,Zona Franca Comercial e Industrial de Cobija
+234,Servicio Geológico Minero,Servicio Geológico Minero,INS-DESC,TRUE,TRUE,Servicio Geológico Minero
+243,Servicio Nacional de Hidrografía Naval,Servicio Nacional de Hidrografía Naval,INS-DESC,TRUE,TRUE,Servicio Nacional de Hidrografía Naval
+244,Servicio Nacional de Aerofotogrametría,Servicio Nacional de Aerofotogrametría,INS-DESC,TRUE,TRUE,Servicio Nacional de Aerofotogrametría
+245,Servicio Geodésico de Mapas,Servicio Geodésico de Mapas,INS-DESC,TRUE,TRUE,Servicio Geodésico de Mapas
+249,Central de Abastecimiento y Suministros de Salud,Central de Abastecimiento y Suministros de Salud,INS-DESC,TRUE,TRUE,Central de Abastecimiento y Suministros de Salud
+251,Instituto Nacional de Salud Ocupacional,Instituto Nacional de Salud Ocupacional,INS-DESC,TRUE,TRUE,Instituto Nacional de Salud Ocupacional
+253,Entidad Ejecutora de Medio Ambiente y Agua,Entidad Ejecutora de Medio Ambiente y Agua,INS-DESC,TRUE,TRUE,Entidad Ejecutora de Medio Ambiente y Agua
+254,Instituto del Seguro Agrario,Instituto del Seguro Agrario,INS-DESC,TRUE,TRUE,Instituto del Seguro Agrario
+265,Direc. Dptal. de Educación Chuquisaca,Direc. Dptal. de Educación Chuquisaca,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Chuquisaca
+266,Direc. Dptal. de Educación La Paz,Direc. Dptal. de Educación La Paz,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación La Paz
+267,Direc. Dptal. de Educación Cochabamba,Direc. Dptal. de Educación Cochabamba,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Cochabamba
+268,Direc. Dptal. de Educación Oruro,Direc. Dptal. de Educación Oruro,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Oruro
+269,Direc. Dptal. de Educación Potosí,Direc. Dptal. de Educación Potosí,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Potosí
+270,Direc. Dptal. de Educación Tarija,Direc. Dptal. de Educación Tarija,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Tarija
+271,Direc. Dptal. de Educación Santa Cruz,Direc. Dptal. de Educación Santa Cruz,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Santa Cruz
+272,Direc. Dptal. de Educación Beni,Direc. Dptal. de Educación Beni,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Beni
+273,Direc. Dptal. de Educación Pando,Direc. Dptal. de Educación Pando,INS-DESC,TRUE,TRUE,Direc. Dptal. de Educación Pando
+281,Oficina Técnica Nacional de los Ríos Pilcomayo y Bermejo,Oficina Técnica Nacional de los Ríos Pilcomayo y Bermejo,INS-DESC,TRUE,TRUE,Oficina Técnica Nacional de los Ríos Pilcomayo y Bermejo
+283,Aduana Nacional,Aduana Nacional,INS-DESC,TRUE,TRUE,Aduana Nacional
+287,Fondo Nacional de Inversión Productiva y Social,Fondo Nacional de Inversión Productiva y Social,INS-DESC,TRUE,TRUE,Fondo Nacional de Inversión Productiva y Social
+288,Servicio Nacional de Riego,Servicio Nacional de Riego,INS-DESC,TRUE,TRUE,Servicio Nacional de Riego
+290,Servicio de Impuestos Nacionales,Servicio de Impuestos Nacionales,INS-DESC,TRUE,TRUE,Servicio de Impuestos Nacionales
+291,Administradora Boliviana de Carreteras,Administradora Boliviana de Carreteras,INS-DESC,TRUE,TRUE,Administradora Boliviana de Carreteras
+292,Vías Bolivia,Vías Bolivia,INS-DESC,TRUE,TRUE,Vías Bolivia
+293,Fundación Cultural del Banco Central de Bolivia,Fundación Cultural del Banco Central de Bolivia,INS-DESC,TRUE,TRUE,Fundación Cultural del Banco Central de Bolivia
+294,Univ. Indígena Bol. Comun. Intercultl Prod. Tupak Katari,Univ. Indígena Bol. Comun. Intercultl Prod. Tupak Katari,UNIV-PUB,TRUE,TRUE,Univ. Indígena Bol. Comun. Intercultl Prod. Tupak Katari
+295,Univ. Indígena Bol. Comun. Intercult Prod. Casimiro Huanca,Univ. Indígena Bol. Comun. Intercult Prod. Casimiro Huanca,UNIV-PUB,TRUE,TRUE,Univ. Indígena Bol. Comun. Intercult Prod. Casimiro Huanca
+296,Univ. Indígena Bol. Comun. Intercult Prod. Apiaguaiki Tupa,Univ. Indígena Bol. Comun. Intercult Prod. Apiaguaiki Tupa,UNIV-PUB,TRUE,TRUE,Univ. Indígena Bol. Comun. Intercult Prod. Apiaguaiki Tupa
+298,Servicio Departamental de Riego - Chuquisaca,Servicio Departamental de Riego - Chuquisaca,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Chuquisaca
+299,Servicio Departamental de Riego - La Paz,Servicio Departamental de Riego - La Paz,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - La Paz
+300,Servicio Departamental de Riego - Cochabamba,Servicio Departamental de Riego - Cochabamba,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Cochabamba
+301,Servicio Departamental de Riego - Oruro,Servicio Departamental de Riego - Oruro,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Oruro
+302,Servicio Departamental de Riego - Potosí,Servicio Departamental de Riego - Potosí,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Potosí
+303,Servicio Departamental de Riego - Tarija,Servicio Departamental de Riego - Tarija,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Tarija
+304,Servicio Departamental de Riego - Santa Cruz,Servicio Departamental de Riego - Santa Cruz,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Santa Cruz
+305,Servicio Departamental de Riego - Beni,Servicio Departamental de Riego - Beni,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Beni
+306,Servicio Departamental de Riego - Pando,Servicio Departamental de Riego - Pando,INS-DESC,TRUE,TRUE,Servicio Departamental de Riego - Pando
+309,Autoridad de Fiscalización del Juego,Autoridad de Fiscalización del Juego,INS-DESC,TRUE,TRUE,Autoridad de Fiscalización del Juego
+310,Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes,Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes,INS-DESC,TRUE,TRUE,Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes
+311,Autoridad de Fisc y Ctrol Soc de Agua Potable Saneam.Básico,Autoridad de Fisc y Ctrol Soc de Agua Potable Saneam.Básico,INS-DESC,TRUE,TRUE,Autoridad de Fisc y Ctrol Soc de Agua Potable Saneam.Básico
+312,Autoridad de Fiscalizac. y Control Soc de Bosques y Tierras,Autoridad de Fiscalizac. y Control Soc de Bosques y Tierras,INS-DESC,TRUE,TRUE,Autoridad de Fiscalizac. y Control Soc de Bosques y Tierras
+313,Autoridad de Fiscalización y Control de Pensiones y Seguros - APS,Autoridad de Fiscalización y Control de Pensiones y Seguros - APS,INS-DESC,TRUE,TRUE,Autoridad de Fiscalización y Control de Pensiones y Seguros - APS
+314,Autoridad de Fiscalización de Electricidad y Tecnología Nuclear,Autoridad de Fiscalización de Electricidad y Tecnología Nuclear,INS-DESC,TRUE,TRUE,Autoridad de Fiscalización de Electricidad y Tecnología Nuclear
+315,Autoridad de Fiscalización de Empresas,Autoridad de Fiscalización de Empresas,INS-DESC,TRUE,TRUE,Autoridad de Fiscalización de Empresas
+324,Escuela Boliviana Intercultural de Música,Escuela Boliviana Intercultural de Música,INS-DESC,TRUE,TRUE,Escuela Boliviana Intercultural de Música
+340,Servicio General de Identificación Personal,Servicio General de Identificación Personal,INS-DESC,TRUE,TRUE,Servicio General de Identificación Personal
+341,Servicio General de Licencias de Conducir,Servicio General de Licencias de Conducir,INS-DESC,TRUE,TRUE,Servicio General de Licencias de Conducir
+342,Agencia Estatal de Vivienda,Agencia Estatal de Vivienda,INS-DESC,TRUE,TRUE,Agencia Estatal de Vivienda
+343,Escuela de Jueces del Estado,Escuela de Jueces del Estado,INS-DESC,TRUE,TRUE,Escuela de Jueces del Estado
+344,Instituto Plurinacional de Estudio de Lenguas y Culturas,Instituto Plurinacional de Estudio de Lenguas y Culturas,INS-DESC,TRUE,TRUE,Instituto Plurinacional de Estudio de Lenguas y Culturas
+345,Mutual de Servicios al Policía,Mutual de Servicios al Policía,INS-DESC,TRUE,TRUE,Mutual de Servicios al Policía
+346,Unidad de Investigaciones Financieras,Unidad de Investigaciones Financieras,INS-DESC,TRUE,TRUE,Unidad de Investigaciones Financieras
+347,Autoridad de Fiscalización y Control de Cooperativas,Autoridad de Fiscalización y Control de Cooperativas,INS-DESC,TRUE,TRUE,Autoridad de Fiscalización y Control de Cooperativas
+348,Autoridad Plurinacional de la Madre Tierra,Autoridad Plurinacional de la Madre Tierra,INS-DESC,TRUE,TRUE,Autoridad Plurinacional de la Madre Tierra
+349,"Centro de Inv.Arqueológicas,Antropológicas y Adm.de Tiwanaku","Centro de Inv.Arqueológicas,Antropológicas y Adm.de Tiwanaku",INS-DESC,TRUE,TRUE,"Centro de Inv.Arqueológicas,Antropológicas y Adm.de Tiwanaku"
+371,Centro Internacional de la Quinua,Centro Internacional de la Quinua,INS-DESC,TRUE,TRUE,Centro Internacional de la Quinua
+373,Fondo de Desarrollo Indigena,Fondo de Desarrollo Indigena,INS-DESC,TRUE,TRUE,Fondo de Desarrollo Indigena
+374,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación,INS-DESC,TRUE,TRUE,Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación
+376,Agencia Boliviana de Energía Nuclear,Agencia Boliviana de Energía Nuclear,INS-DESC,TRUE,TRUE,Agencia Boliviana de Energía Nuclear
+378,Servicio Nacional Textil,Servicio Nacional Textil,INS-DESC,TRUE,TRUE,Servicio Nacional Textil
+379,Escuela Boliviana Intercultural de Danza,Escuela Boliviana Intercultural de Danza,INS-DESC,TRUE,TRUE,Escuela Boliviana Intercultural de Danza
+381,Fondo de Apoyo a la Reactivación de la Minería Chica,Fondo de Apoyo a la Reactivación de la Minería Chica,INS-DESC,TRUE,TRUE,Fondo de Apoyo a la Reactivación de la Minería Chica
+382,Agencia de Infraestructura en Salud y Equipamiento Médico,Agencia de Infraestructura en Salud y Equipamiento Médico,INS-DESC,TRUE,TRUE,Agencia de Infraestructura en Salud y Equipamiento Médico
+383,"Agencia Boliviana de Correos ""Correos de Bolivia""","Agencia Boliviana de Correos ""Correos de Bolivia""",INS-DESC,TRUE,TRUE,"Agencia Boliviana de Correos ""Correos de Bolivia"""
+385,Autoridad de Supervisión de la Seguridad Social de Corto Plazo,Autoridad de Supervisión de la Seguridad Social de Corto Plazo,INS-DESC,TRUE,TRUE,Autoridad de Supervisión de la Seguridad Social de Corto Plazo
+386,Servicio Plurinacional de la Mujer y de la Despatriarcalización Ana María Romero,Servicio Plurinacional de la Mujer y de la Despatriarcalización Ana María Romero,INS-DESC,TRUE,TRUE,Servicio Plurinacional de la Mujer y de la Despatriarcalización Ana María Romero
+387,Agencia del Desarrollo del Cine y Audiovisual Bolivianos,Agencia del Desarrollo del Cine y Audiovisual Bolivianos,INS-DESC,TRUE,TRUE,Agencia del Desarrollo del Cine y Audiovisual Bolivianos
+388,Servicio Plurinacional de Registro de Comercio,Servicio Plurinacional de Registro de Comercio,INS-DESC,TRUE,TRUE,Servicio Plurinacional de Registro de Comercio
+389,Navegación Aérea y Aeropuertos Bolivianos,Navegación Aérea y Aeropuertos Bolivianos,INS-DESC,TRUE,TRUE,Navegación Aérea y Aeropuertos Bolivianos
+390,Instituto Gastroenterológico del Bicentenario - Hospital de Cuarto Nivel,Instituto Gastroenterológico del Bicentenario - Hospital de Cuarto Nivel,INS-DESC,TRUE,TRUE,Instituto Gastroenterológico del Bicentenario - Hospital de Cuarto Nivel
+391,Unidad de Comunicación Estratégica del Estado Plurinacional de Bolivia,Unidad de Comunicación Estratégica del Estado Plurinacional de Bolivia,INS-DESC,TRUE,TRUE,Unidad de Comunicación Estratégica del Estado Plurinacional de Bolivia
+392,Despacho de Gestión Social de Su Excelencia,Despacho de Gestión Social de Su Excelencia,INS-DESC,TRUE,TRUE,Despacho de Gestión Social de Su Excelencia
+393,Entidad de Servicios Integrales de Acceso a la Justicia,Entidad de Servicios Integrales de Acceso a la Justicia,INS-DESC,TRUE,TRUE,Entidad de Servicios Integrales de Acceso a la Justicia
+394,Universidad Pedagógica,Universidad Pedagógica,INS-DESC,TRUE,TRUE,Universidad Pedagógica
+411,Corporación del Seguro Social Militar,Corporación del Seguro Social Militar,ISS,TRUE,TRUE,Corporación del Seguro Social Militar
+417,Caja Nacional de Salud,Caja Nacional de Salud,ISS,TRUE,TRUE,Caja Nacional de Salud
+418,Caja Petrolera de Salud,Caja Petrolera de Salud,ISS,TRUE,TRUE,Caja Petrolera de Salud
+422,Caja Bancaria Estatal de Salud,Caja Bancaria Estatal de Salud,ISS,TRUE,TRUE,Caja Bancaria Estatal de Salud
+423,Caja de Salud del Servicio Nal. de Caminos y Ramas Anexas,Caja de Salud del Servicio Nal. de Caminos y Ramas Anexas,ISS,TRUE,TRUE,Caja de Salud del Servicio Nal. de Caminos y Ramas Anexas
+424,Caja de Salud CORDES,Caja de Salud CORDES,ISS,TRUE,TRUE,Caja de Salud CORDES
+425,Seguro Social Universitario de Cochabamba,Seguro Social Universitario de Cochabamba,ISS,TRUE,TRUE,Seguro Social Universitario de Cochabamba
+426,Seguro Social Universitario de Oruro,Seguro Social Universitario de Oruro,ISS,TRUE,TRUE,Seguro Social Universitario de Oruro
+427,Seguro Social Universitario de Santa Cruz,Seguro Social Universitario de Santa Cruz,ISS,TRUE,TRUE,Seguro Social Universitario de Santa Cruz
+428,Seguro Social Universitario de Sucre,Seguro Social Universitario de Sucre,ISS,TRUE,TRUE,Seguro Social Universitario de Sucre
+429,Seguro Social Universitario de La Paz,Seguro Social Universitario de La Paz,ISS,TRUE,TRUE,Seguro Social Universitario de La Paz
+432,Seguro Social Universitario de Tarija,Seguro Social Universitario de Tarija,ISS,TRUE,TRUE,Seguro Social Universitario de Tarija
+433,Seguro Social Universitario de Potosí,Seguro Social Universitario de Potosí,ISS,TRUE,TRUE,Seguro Social Universitario de Potosí
+434,Seguro Social Universitario de Beni,Seguro Social Universitario de Beni,ISS,TRUE,TRUE,Seguro Social Universitario de Beni
+435,Seguro Integral de Salud,Seguro Integral de Salud,ISS,TRUE,TRUE,Seguro Integral de Salud
+513,Yacimientos Petrolíferos Fiscales Bolivianos,Yacimientos Petrolíferos Fiscales Bolivianos,EMP-NAL,TRUE,TRUE,Yacimientos Petrolíferos Fiscales Bolivianos
+514,Empresa Nacional de Electricidad,Empresa Nacional de Electricidad,EMP-NAL,TRUE,TRUE,Empresa Nacional de Electricidad
+517,Corporación Minera de Bolivia,Corporación Minera de Bolivia,EMP-NAL,TRUE,TRUE,Corporación Minera de Bolivia
+520,Empresa Metalúrgica VINTO - Nacionalizada,Empresa Metalúrgica VINTO - Nacionalizada,EMP-NAL,TRUE,TRUE,Empresa Metalúrgica VINTO - Nacionalizada
+522,Empresa Nacional de Ferrocarriles - Residual,Empresa Nacional de Ferrocarriles - Residual,EMP-NAL,TRUE,TRUE,Empresa Nacional de Ferrocarriles - Residual
+525,Transportes Aéreos Bolivianos,Transportes Aéreos Bolivianos,EMP-NAL,TRUE,TRUE,Transportes Aéreos Bolivianos
+526,Bolivia TV,Bolivia TV,EMP-NAL,TRUE,TRUE,Bolivia TV
+548,Corporación de las Fuerzas Armadas p/ el Des. Nacional,Corporación de las Fuerzas Armadas p/ el Des. Nacional,EMP-NAL,TRUE,TRUE,Corporación de las Fuerzas Armadas p/ el Des. Nacional
+551,Empresa Naviera Boliviana,Empresa Naviera Boliviana,EMP-NAL,TRUE,TRUE,Empresa Naviera Boliviana
+572,Empresa de Apoyo a la Producción de Alimentos,Empresa de Apoyo a la Producción de Alimentos,EMP-NAL,TRUE,TRUE,Empresa de Apoyo a la Producción de Alimentos
+573,Empresa Siderúrgica del Mutún,Empresa Siderúrgica del Mutún,EMP-NAL,TRUE,TRUE,Empresa Siderúrgica del Mutún
+578,Boliviana de Aviación,Boliviana de Aviación,EMP-NAL,TRUE,TRUE,Boliviana de Aviación
+580,Depósitos Aduaneros Bolivianos,Depósitos Aduaneros Bolivianos,EMP-NAL,TRUE,TRUE,Depósitos Aduaneros Bolivianos
+584,Empresa Boliviana de Industrializacion de Hidrocarburos,Empresa Boliviana de Industrializacion de Hidrocarburos,EMP-NAL,TRUE,TRUE,Empresa Boliviana de Industrializacion de Hidrocarburos
+585,Agencia Boliviana Espacial,Agencia Boliviana Espacial,EMP-NAL,TRUE,TRUE,Agencia Boliviana Espacial
+586,Empresa Azucarera San Buenaventura,Empresa Azucarera San Buenaventura,EMP-NAL,TRUE,TRUE,Empresa Azucarera San Buenaventura
+587,Empresa Estratégica Boliviana de Construcción y Conservación de Infraestructura Civil,Empresa Estratégica Boliviana de Construcción y Conservación de Infraestructura Civil,EMP-NAL,TRUE,TRUE,Empresa Estratégica Boliviana de Construcción y Conservación de Infraestructura Civil
+590,"Empresa Pública ""QUIPUS""","Empresa Pública ""QUIPUS""",EMP-NAL,TRUE,TRUE,"Empresa Pública ""QUIPUS"""
+591,"Empresa Estatal de Transporte por Cable ""Mi teleférico""","Empresa Estatal de Transporte por Cable ""Mi teleférico""",EMP-NAL,TRUE,TRUE,"Empresa Estatal de Transporte por Cable ""Mi teleférico"""
+593,Empresa Pública YACANA,Empresa Pública YACANA,EMP-NAL,TRUE,TRUE,Empresa Pública YACANA
+594,Administración de Servicios Portuarios - Bolivia,Administración de Servicios Portuarios - Bolivia,EMP-NAL,TRUE,TRUE,Administración de Servicios Portuarios - Bolivia
+595,Gestora Pública de la Seguridad Social de Largo Plazo,Gestora Pública de la Seguridad Social de Largo Plazo,EMP-NAL,TRUE,TRUE,Gestora Pública de la Seguridad Social de Largo Plazo
+596,Empresa Pública Transporte Aéreo Militar,Empresa Pública Transporte Aéreo Militar,EMP-NAL,TRUE,TRUE,Empresa Pública Transporte Aéreo Militar
+597,Empresa Pública Nacional Estratégica de Yacimientos de Litio Bolivianos,Empresa Pública Nacional Estratégica de Yacimientos de Litio Bolivianos,EMP-NAL,TRUE,TRUE,Empresa Pública Nacional Estratégica de Yacimientos de Litio Bolivianos
+598,"Empresa Pública ""Editorial del Estado Plurinacional de Bolivia""","Empresa Pública ""Editorial del Estado Plurinacional de Bolivia""",EMP-NAL,TRUE,TRUE,"Empresa Pública ""Editorial del Estado Plurinacional de Bolivia"""
+599,Empresa Boliviana de Alimentos y Derivados,Empresa Boliviana de Alimentos y Derivados,EMP-NAL,TRUE,TRUE,Empresa Boliviana de Alimentos y Derivados
+600,Empresa Servicios Aéreos Bolivianos,Empresa Servicios Aéreos Bolivianos,EMP-NAL,TRUE,TRUE,Empresa Servicios Aéreos Bolivianos
+601,Empresa Boliviana de Producción Agropecuaria,Empresa Boliviana de Producción Agropecuaria,EMP-NAL,TRUE,TRUE,Empresa Boliviana de Producción Agropecuaria
+633,Empresa Misicuni,Empresa Misicuni,EMP-REG,TRUE,TRUE,Empresa Misicuni
+634,Empresa Púb. Deptal. Hotel Terminal-Terminal de Buses Oruro,Empresa Púb. Deptal. Hotel Terminal-Terminal de Buses Oruro,EMP-DEP,TRUE,TRUE,Empresa Púb. Deptal. Hotel Terminal-Terminal de Buses Oruro
+650,Asamblea Legislativa Plurinacional,Asamblea Legislativa Plurinacional,OL,TRUE,TRUE,Asamblea Legislativa Plurinacional
+660,Órgano Judicial,Órgano Judicial,OJ - TC,TRUE,TRUE,Órgano Judicial
+661,Tribunal Constitucional Plurinacional,Tribunal Constitucional Plurinacional,OJ - TC,TRUE,TRUE,Tribunal Constitucional Plurinacional
+670,Órgano Electoral Plurinacional,Órgano Electoral Plurinacional,OEL,TRUE,TRUE,Órgano Electoral Plurinacional
+680,Contraloria General del Estado,Contraloria General del Estado,ICDE,TRUE,TRUE,Contraloria General del Estado
+681,Ministerio Público,Ministerio Público,ICDE,TRUE,TRUE,Ministerio Público
+682,Defensoria del Pueblo,Defensoria del Pueblo,ICDE,TRUE,TRUE,Defensoria del Pueblo
+683,Procuraduria General del Estado,Procuraduria General del Estado,ICDE,TRUE,TRUE,Procuraduria General del Estado
+716,Empresa Tarijeña del Gas,Empresa Tarijeña del Gas,EMP-REG,TRUE,TRUE,Empresa Tarijeña del Gas
+718,Complejo Agroindustrial Buena Vista,Complejo Agroindustrial Buena Vista,EMP-NAL,TRUE,TRUE,Complejo Agroindustrial Buena Vista
+761,Servicio Autónomo Municipal de Agua Potable y Alcantarillado,Servicio Autónomo Municipal de Agua Potable y Alcantarillado,EMP-MUN,TRUE,TRUE,Servicio Autónomo Municipal de Agua Potable y Alcantarillado
+781,Servicio Municipal de Agua Potable y Alcantarillado,Servicio Municipal de Agua Potable y Alcantarillado,EMP-MUN,TRUE,TRUE,Servicio Municipal de Agua Potable y Alcantarillado
+802,Empresa Local de Agua Potable y Alcantarillado Sucre,Empresa Local de Agua Potable y Alcantarillado Sucre,EMP-MUN,TRUE,TRUE,Empresa Local de Agua Potable y Alcantarillado Sucre
+821,Administración Autónoma para Obras Sanitarias - Potosí,Administración Autónoma para Obras Sanitarias - Potosí,EMP-MUN,TRUE,TRUE,Administración Autónoma para Obras Sanitarias - Potosí
+831,Servicio Local de Acueductos y Alcantarillado - Oruro,Servicio Local de Acueductos y Alcantarillado - Oruro,EMP-MUN,TRUE,TRUE,Servicio Local de Acueductos y Alcantarillado - Oruro
+862,Fondo Nacional de Desarrollo Regional,Fondo Nacional de Desarrollo Regional,INSFINOBAN,TRUE,TRUE,Fondo Nacional de Desarrollo Regional
+865,Fondo de Desarrollo del Sist.Fin. y Apoyo al Sec.Productivo,Fondo de Desarrollo del Sist.Fin. y Apoyo al Sec.Productivo,INSFINOBAN,TRUE,TRUE,Fondo de Desarrollo del Sist.Fin. y Apoyo al Sec.Productivo
+867,Fondo Rotatorio de Fomento Productivo Regional,Fondo Rotatorio de Fomento Productivo Regional,INSFINOBANREG,TRUE,TRUE,Fondo Rotatorio de Fomento Productivo Regional
+901,Gobierno Autónomo Departamental de Chuquisaca,Gobierno Autónomo Departamental de Chuquisaca,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de Chuquisaca
+902,Gobierno Autónomo Departamental de La Paz,Gobierno Autónomo Departamental de La Paz,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de La Paz
+903,Gobierno Autónomo Departamental de Cochabamba,Gobierno Autónomo Departamental de Cochabamba,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de Cochabamba
+904,Gobierno Autónomo Departamental de Oruro,Gobierno Autónomo Departamental de Oruro,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de Oruro
+905,Gobierno Autónomo Departamental de Potosí,Gobierno Autónomo Departamental de Potosí,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de Potosí
+906,Gobierno Autónomo Departamental de Tarija,Gobierno Autónomo Departamental de Tarija,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de Tarija
+907,Gobierno Autónomo Departamental de Santa Cruz,Gobierno Autónomo Departamental de Santa Cruz,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de Santa Cruz
+908,Gobierno Autónomo Departamental del Beni,Gobierno Autónomo Departamental del Beni,GAD,TRUE,TRUE,Gobierno Autónomo Departamental del Beni
+909,Gobierno Autónomo Departamental de Pando,Gobierno Autónomo Departamental de Pando,GAD,TRUE,TRUE,Gobierno Autónomo Departamental de Pando
+951,Banco Central de Bolivia,Banco Central de Bolivia,IFB,TRUE,TRUE,Banco Central de Bolivia
+1101,Gobierno Autónomo Municipal de Sucre,Gobierno Autónomo Municipal de Sucre,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sucre
+1102,Gobierno Autónomo Municipal de Yotala,Gobierno Autónomo Municipal de Yotala,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yotala
+1103,Gobierno Autónomo Municipal de Poroma,Gobierno Autónomo Municipal de Poroma,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Poroma
+1104,Gobierno Autónomo Municipal de Villa Azurduy,Gobierno Autónomo Municipal de Villa Azurduy,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Azurduy
+1105,Gobierno Autónomo Municipal de Tarvita (Villa Orías),Gobierno Autónomo Municipal de Tarvita (Villa Orías),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tarvita (Villa Orías)
+1106,Gobierno Autónomo Municipal de Villa Zudañez (Tacopaya),Gobierno Autónomo Municipal de Villa Zudañez (Tacopaya),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Zudañez (Tacopaya)
+1107,Gobierno Autónomo Municipal de Presto,Gobierno Autónomo Municipal de Presto,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Presto
+1108,Gobierno Autónomo Municipal de Villa Mojocoya,Gobierno Autónomo Municipal de Villa Mojocoya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Mojocoya
+1109,Gobierno Autónomo Municipal de Icla,Gobierno Autónomo Municipal de Icla,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Icla
+1110,Gobierno Autónomo Municipal de Padilla,Gobierno Autónomo Municipal de Padilla,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Padilla
+1111,Gobierno Autónomo Municipal de Tomina,Gobierno Autónomo Municipal de Tomina,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tomina
+1112,Gobierno Autónomo Municipal de Sopachuy,Gobierno Autónomo Municipal de Sopachuy,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sopachuy
+1113,Gobierno Autónomo Municipal de Villa Alcalá,Gobierno Autónomo Municipal de Villa Alcalá,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Alcalá
+1114,Gobierno Autónomo Municipal de El Villar,Gobierno Autónomo Municipal de El Villar,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de El Villar
+1115,Gobierno Autónomo Municipal de Monteagudo,Gobierno Autónomo Municipal de Monteagudo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Monteagudo
+1116,Gobierno Autónomo Municipal de San Pablo de Huacareta,Gobierno Autónomo Municipal de San Pablo de Huacareta,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pablo de Huacareta
+1117,Gobierno Autónomo Municipal de Tarabuco,Gobierno Autónomo Municipal de Tarabuco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tarabuco
+1118,Gobierno Autónomo Municipal de Yamparáez,Gobierno Autónomo Municipal de Yamparáez,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yamparáez
+1119,Gobierno Autónomo Municipal de Camargo,Gobierno Autónomo Municipal de Camargo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Camargo
+1120,Gobierno Autónomo Municipal de San Lucas,Gobierno Autónomo Municipal de San Lucas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Lucas
+1121,Gobierno Autónomo Municipal de Incahuasi,Gobierno Autónomo Municipal de Incahuasi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Incahuasi
+1122,Gobierno Autónomo Municipal de Villa Serrano,Gobierno Autónomo Municipal de Villa Serrano,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Serrano
+1123,Gobierno Autónomo Municipal de Camataqui (Villa Abecia),Gobierno Autónomo Municipal de Camataqui (Villa Abecia),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Camataqui (Villa Abecia)
+1124,Gobierno Autónomo Municipal de Culpina,Gobierno Autónomo Municipal de Culpina,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Culpina
+1125,Gobierno Autónomo Municipal de Las Carreras,Gobierno Autónomo Municipal de Las Carreras,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Las Carreras
+1126,Gobierno Autónomo Municipal de Villa Vaca Guzmán,Gobierno Autónomo Municipal de Villa Vaca Guzmán,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Vaca Guzmán
+1128,Gobierno Autónomo Municipal de Machareti,Gobierno Autónomo Municipal de Machareti,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Machareti
+1129,Gobierno Autónomo Municipal de Villa Charcas,Gobierno Autónomo Municipal de Villa Charcas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Charcas
+1201,Gobierno Autónomo Municipal de La Paz,Gobierno Autónomo Municipal de La Paz,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de La Paz
+1202,Gobierno Autónomo Municipal de Palca,Gobierno Autónomo Municipal de Palca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Palca
+1203,Gobierno Autónomo Municipal de Mecapaca,Gobierno Autónomo Municipal de Mecapaca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Mecapaca
+1204,Gobierno Autónomo Municipal Ecológico Productivo de Achocalla,Gobierno Autónomo Municipal Ecológico Productivo de Achocalla,GAM,TRUE,TRUE,Gobierno Autónomo Municipal Ecológico Productivo de Achocalla
+1205,Gobierno Autónomo Municipal de El Alto de La Paz,Gobierno Autónomo Municipal de El Alto de La Paz,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de El Alto de La Paz
+1206,Gobierno Autónomo Municipal de Viacha,Gobierno Autónomo Municipal de Viacha,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Viacha
+1207,Gobierno Autónomo Municipal de Guaqui,Gobierno Autónomo Municipal de Guaqui,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Guaqui
+1208,Gobierno Autónomo Municipal de Tiahuanacu,Gobierno Autónomo Municipal de Tiahuanacu,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tiahuanacu
+1209,Gobierno Autónomo Municipal de Desaguadero,Gobierno Autónomo Municipal de Desaguadero,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Desaguadero
+1210,Gobierno Autónomo Municipal de Caranavi,Gobierno Autónomo Municipal de Caranavi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Caranavi
+1211,Gobierno Autónomo Municipal de Sica Sica (Villa Aroma),Gobierno Autónomo Municipal de Sica Sica (Villa Aroma),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sica Sica (Villa Aroma)
+1212,Gobierno Autónomo Municipal de Umala,Gobierno Autónomo Municipal de Umala,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Umala
+1213,Gobierno Autónomo Municipal de Ayo Ayo,Gobierno Autónomo Municipal de Ayo Ayo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ayo Ayo
+1214,Gobierno Autónomo Municipal de Calamarca,Gobierno Autónomo Municipal de Calamarca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Calamarca
+1215,Gobierno Autónomo Municipal de Patacamaya,Gobierno Autónomo Municipal de Patacamaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Patacamaya
+1216,Gobierno Autónomo Municipal de Colquencha,Gobierno Autónomo Municipal de Colquencha,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Colquencha
+1217,Gobierno Autónomo Municipal de Collana,Gobierno Autónomo Municipal de Collana,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Collana
+1218,Gobierno Autónomo Municipal de Inquisivi,Gobierno Autónomo Municipal de Inquisivi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Inquisivi
+1219,Gobierno Autónomo Municipal de Quime,Gobierno Autónomo Municipal de Quime,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Quime
+1220,Gobierno Autónomo Municipal de Cajuata,Gobierno Autónomo Municipal de Cajuata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cajuata
+1221,Gobierno Autónomo Municipal de Colquiri,Gobierno Autónomo Municipal de Colquiri,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Colquiri
+1222,Gobierno Autónomo Municipal de Ichoca,Gobierno Autónomo Municipal de Ichoca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ichoca
+1223,Gobierno Autónomo Municipal de Villa Libertad Licoma,Gobierno Autónomo Municipal de Villa Libertad Licoma,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Libertad Licoma
+1224,Gobierno Autónomo Municipal de Achacachi,Gobierno Autónomo Municipal de Achacachi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Achacachi
+1225,Gobierno Autónomo Municipal de Ancoraimes,Gobierno Autónomo Municipal de Ancoraimes,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ancoraimes
+1226,Gobierno Autónomo Municipal de Sorata,Gobierno Autónomo Municipal de Sorata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sorata
+1227,Gobierno Autónomo Municipal de Guanay,Gobierno Autónomo Municipal de Guanay,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Guanay
+1228,Gobierno Autónomo Municipal de Tacacoma,Gobierno Autónomo Municipal de Tacacoma,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tacacoma
+1229,Gobierno Autónomo Municipal de Tipuani,Gobierno Autónomo Municipal de Tipuani,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tipuani
+1230,Gobierno Autónomo Municipal de Quiabaya,Gobierno Autónomo Municipal de Quiabaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Quiabaya
+1231,Gobierno Autónomo Municipal de Combaya,Gobierno Autónomo Municipal de Combaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Combaya
+1232,Gobierno Autónomo Municipal de Copacabana,Gobierno Autónomo Municipal de Copacabana,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Copacabana
+1233,Gobierno Autónomo Municipal de San Pedro de Tiquina,Gobierno Autónomo Municipal de San Pedro de Tiquina,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pedro de Tiquina
+1234,Gobierno Autónomo Municipal de Tito Yupanqui,Gobierno Autónomo Municipal de Tito Yupanqui,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tito Yupanqui
+1235,Gobierno Autónomo Municipal de Chuma,Gobierno Autónomo Municipal de Chuma,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chuma
+1236,Gobierno Autónomo Municipal de Ayata,Gobierno Autónomo Municipal de Ayata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ayata
+1237,Gobierno Autónomo Municipal de Aucapata,Gobierno Autónomo Municipal de Aucapata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Aucapata
+1238,Gobierno Autónomo Municipal de Corocoro,Gobierno Autónomo Municipal de Corocoro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Corocoro
+1239,Gobierno Autónomo Municipal de Caquiaviri,Gobierno Autónomo Municipal de Caquiaviri,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Caquiaviri
+1240,Gobierno Autónomo Municipal de Calacoto,Gobierno Autónomo Municipal de Calacoto,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Calacoto
+1241,Gobierno Autónomo Municipal de Comanche,Gobierno Autónomo Municipal de Comanche,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Comanche
+1242,Gobierno Autónomo Municipal de Charaña,Gobierno Autónomo Municipal de Charaña,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Charaña
+1243,Gobierno Autónomo Municipal de Waldo Ballivián,Gobierno Autónomo Municipal de Waldo Ballivián,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Waldo Ballivián
+1244,Gobierno Autónomo Municipal de Nazacara de Pacajes,Gobierno Autónomo Municipal de Nazacara de Pacajes,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Nazacara de Pacajes
+1245,Gobierno Autónomo Municipal de Santiago de Callapa,Gobierno Autónomo Municipal de Santiago de Callapa,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santiago de Callapa
+1246,Gobierno Autónomo Municipal de Puerto Acosta,Gobierno Autónomo Municipal de Puerto Acosta,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Acosta
+1247,Gobierno Autónomo Municipal de Mocomoco,Gobierno Autónomo Municipal de Mocomoco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Mocomoco
+1248,Gobierno Autónomo Municipal de Carabuco,Gobierno Autónomo Municipal de Carabuco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Carabuco
+1249,Gobierno Autónomo Municipal de Apolo,Gobierno Autónomo Municipal de Apolo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Apolo
+1250,Gobierno Autónomo Municipal de Pelechuco,Gobierno Autónomo Municipal de Pelechuco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pelechuco
+1251,Gobierno Autónomo Municipal de Luribay,Gobierno Autónomo Municipal de Luribay,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Luribay
+1252,Gobierno Autónomo Municipal de Sapahaqui,Gobierno Autónomo Municipal de Sapahaqui,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sapahaqui
+1253,Gobierno Autónomo Municipal de Yaco,Gobierno Autónomo Municipal de Yaco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yaco
+1254,Gobierno Autónomo Municipal de Malla,Gobierno Autónomo Municipal de Malla,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Malla
+1255,Gobierno Autónomo Municipal de Cairoma,Gobierno Autónomo Municipal de Cairoma,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cairoma
+1256,Gobierno Autónomo Municipal de Chulumani (Villa de la Libertad),Gobierno Autónomo Municipal de Chulumani (Villa de la Libertad),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chulumani (Villa de la Libertad)
+1257,Gobierno Autónomo Municipal de Irupana (Villa de Lanza),Gobierno Autónomo Municipal de Irupana (Villa de Lanza),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Irupana (Villa de Lanza)
+1258,Gobierno Autónomo Municipal de Yanacachi,Gobierno Autónomo Municipal de Yanacachi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yanacachi
+1259,Gobierno Autónomo Municipal de Palos Blancos,Gobierno Autónomo Municipal de Palos Blancos,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Palos Blancos
+1260,Gobierno Autónomo Municipal de La Asunta,Gobierno Autónomo Municipal de La Asunta,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de La Asunta
+1261,Gobierno Autónomo Municipal de Pucarani,Gobierno Autónomo Municipal de Pucarani,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pucarani
+1262,Gobierno Autónomo Municipal de Laja,Gobierno Autónomo Municipal de Laja,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Laja
+1263,Gobierno Autónomo Municipal de Batallas,Gobierno Autónomo Municipal de Batallas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Batallas
+1264,Gobierno Autónomo Municipal de Puerto Pérez,Gobierno Autónomo Municipal de Puerto Pérez,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Pérez
+1265,Gobierno Autónomo Municipal de Coroico,Gobierno Autónomo Municipal de Coroico,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Coroico
+1266,Gobierno Autónomo Municipal de Coripata,Gobierno Autónomo Municipal de Coripata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Coripata
+1267,Gobierno Autónomo Municipal de Ixiamas,Gobierno Autónomo Municipal de Ixiamas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ixiamas
+1268,Gobierno Autónomo Municipal de San Buenaventura,Gobierno Autónomo Municipal de San Buenaventura,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Buenaventura
+1269,Gobierno Autónomo Municipal de General Juan José Pérez (Charazani),Gobierno Autónomo Municipal de General Juan José Pérez (Charazani),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de General Juan José Pérez (Charazani)
+1270,Gobierno Autónomo Municipal de Curva,Gobierno Autónomo Municipal de Curva,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Curva
+1271,Gobierno Autónomo Municipal de San Pedro de Curahuara,Gobierno Autónomo Municipal de San Pedro de Curahuara,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pedro de Curahuara
+1272,Gobierno Autónomo Municipal de Papel Pampa,Gobierno Autónomo Municipal de Papel Pampa,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Papel Pampa
+1273,Gobierno Autónomo Municipal de Chacarilla,Gobierno Autónomo Municipal de Chacarilla,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chacarilla
+1274,Gobierno Autónomo Municipal de Santiago de Machaca,Gobierno Autónomo Municipal de Santiago de Machaca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santiago de Machaca
+1275,Gobierno Autónomo Municipal de Catacora,Gobierno Autónomo Municipal de Catacora,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Catacora
+1276,Gobierno Autónomo Municipal de Mapiri,Gobierno Autónomo Municipal de Mapiri,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Mapiri
+1277,Gobierno Autónomo Municipal de Teoponte,Gobierno Autónomo Municipal de Teoponte,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Teoponte
+1278,Gobierno Autónomo Municipal de San Andrés de Machaca,Gobierno Autónomo Municipal de San Andrés de Machaca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Andrés de Machaca
+1279,Gobierno Autónomo Municipal de Jesús de Machaca,Gobierno Autónomo Municipal de Jesús de Machaca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Jesús de Machaca
+1280,Gobierno Autónomo Municipal de Taraco,Gobierno Autónomo Municipal de Taraco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Taraco
+1281,Gobierno Autónomo Municipal de Huarina,Gobierno Autónomo Municipal de Huarina,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Huarina
+1282,Gobierno Autónomo Municipal de Santiago de Huata,Gobierno Autónomo Municipal de Santiago de Huata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santiago de Huata
+1283,Gobierno Autónomo Municipal de Escoma,Gobierno Autónomo Municipal de Escoma,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Escoma
+1284,Gobierno Autónomo Municipal de Humanata,Gobierno Autónomo Municipal de Humanata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Humanata
+1285,Gobierno Autónomo Municipal de Alto Beni,Gobierno Autónomo Municipal de Alto Beni,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Alto Beni
+1286,Gobierno Autónomo Municipal de Huatajata,Gobierno Autónomo Municipal de Huatajata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Huatajata
+1287,Gobierno Autónomo Municipal de Chua Cocani,Gobierno Autónomo Municipal de Chua Cocani,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chua Cocani
+1301,Gobierno Autónomo Municipal de Cochabamba,Gobierno Autónomo Municipal de Cochabamba,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cochabamba
+1302,Gobierno Autónomo Municipal de Quillacollo,Gobierno Autónomo Municipal de Quillacollo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Quillacollo
+1303,Gobierno Autónomo Municipal de Sipe Sipe,Gobierno Autónomo Municipal de Sipe Sipe,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sipe Sipe
+1304,Gobierno Autónomo Municipal de Tiquipaya,Gobierno Autónomo Municipal de Tiquipaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tiquipaya
+1305,Gobierno Autónomo Municipal de Vinto,Gobierno Autónomo Municipal de Vinto,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Vinto
+1306,Gobierno Autónomo Municipal de Colcapirhua,Gobierno Autónomo Municipal de Colcapirhua,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Colcapirhua
+1307,Gobierno Autónomo Municipal de Aiquile,Gobierno Autónomo Municipal de Aiquile,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Aiquile
+1308,Gobierno Autónomo Municipal de Pasorapa,Gobierno Autónomo Municipal de Pasorapa,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pasorapa
+1309,Gobierno Autónomo Municipal de Omereque,Gobierno Autónomo Municipal de Omereque,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Omereque
+1310,Gobierno Autónomo Municipal de Independencia,Gobierno Autónomo Municipal de Independencia,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Independencia
+1311,Gobierno Autónomo Municipal de Morochata,Gobierno Autónomo Municipal de Morochata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Morochata
+1312,Gobierno Autónomo Municipal de Sacaba,Gobierno Autónomo Municipal de Sacaba,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sacaba
+1313,Gobierno Autónomo Municipal de Colomi,Gobierno Autónomo Municipal de Colomi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Colomi
+1314,Gobierno Autónomo Municipal de Villa Tunari,Gobierno Autónomo Municipal de Villa Tunari,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Tunari
+1315,Gobierno Autónomo Municipal de Punata,Gobierno Autónomo Municipal de Punata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Punata
+1316,Gobierno Autónomo Municipal de Villa Rivero,Gobierno Autónomo Municipal de Villa Rivero,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Rivero
+1317,Gobierno Autónomo Municipal de San Benito (Villa José Quintín Mendoza),Gobierno Autónomo Municipal de San Benito (Villa José Quintín Mendoza),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Benito (Villa José Quintín Mendoza)
+1318,Gobierno Autónomo Municipal de Tacachi,Gobierno Autónomo Municipal de Tacachi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tacachi
+1319,Gobierno Autónomo Municipal Villa Gualberto Villarroel,Gobierno Autónomo Municipal Villa Gualberto Villarroel,GAM,TRUE,TRUE,Gobierno Autónomo Municipal Villa Gualberto Villarroel
+1320,Gobierno Autónomo Municipal de Tarata,Gobierno Autónomo Municipal de Tarata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tarata
+1321,Gobierno Autónomo Municipal de Anzaldo,Gobierno Autónomo Municipal de Anzaldo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Anzaldo
+1322,Gobierno Autónomo Municipal de Arbieto,Gobierno Autónomo Municipal de Arbieto,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Arbieto
+1323,Gobierno Autónomo Municipal de Sacabamba,Gobierno Autónomo Municipal de Sacabamba,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sacabamba
+1324,Gobierno Autónomo Municipal de Cliza,Gobierno Autónomo Municipal de Cliza,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cliza
+1325,Gobierno Autónomo Municipal de Toco,Gobierno Autónomo Municipal de Toco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Toco
+1326,Gobierno Autónomo Municipal de Tolata,Gobierno Autónomo Municipal de Tolata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tolata
+1327,Gobierno Autónomo Municipal de Capinota,Gobierno Autónomo Municipal de Capinota,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Capinota
+1328,Gobierno Autónomo Municipal de Santivañez,Gobierno Autónomo Municipal de Santivañez,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santivañez
+1329,Gobierno Autónomo Municipal de Sicaya,Gobierno Autónomo Municipal de Sicaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sicaya
+1330,Gobierno Autónomo Municipal de Tapacari,Gobierno Autónomo Municipal de Tapacari,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tapacari
+1331,Gobierno Autónomo Municipal de Totora,Gobierno Autónomo Municipal de Totora,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Totora
+1332,Gobierno Autónomo Municipal de Pojo,Gobierno Autónomo Municipal de Pojo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pojo
+1333,Gobierno Autónomo Municipal de Pocona,Gobierno Autónomo Municipal de Pocona,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pocona
+1334,Gobierno Autónomo Municipal de Chimoré,Gobierno Autónomo Municipal de Chimoré,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chimoré
+1335,Gobierno Autónomo Municipal de Puerto Villarroel,Gobierno Autónomo Municipal de Puerto Villarroel,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Villarroel
+1336,Gobierno Autónomo Municipal de Arani,Gobierno Autónomo Municipal de Arani,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Arani
+1337,Gobierno Autónomo Municipal de Vacas,Gobierno Autónomo Municipal de Vacas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Vacas
+1338,Gobierno Autónomo Municipal de Arque,Gobierno Autónomo Municipal de Arque,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Arque
+1339,Gobierno Autónomo Municipal de Tacopaya,Gobierno Autónomo Municipal de Tacopaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tacopaya
+1340,Gobierno Autónomo Municipal de Bolivar,Gobierno Autónomo Municipal de Bolivar,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Bolivar
+1341,Gobierno Autónomo Municipal de Tiraque,Gobierno Autónomo Municipal de Tiraque,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tiraque
+1342,Gobierno Autónomo Municipal de Mizque,Gobierno Autónomo Municipal de Mizque,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Mizque
+1343,Gobierno Autónomo Municipal de Vila Vila,Gobierno Autónomo Municipal de Vila Vila,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Vila Vila
+1344,Gobierno Autónomo Municipal de Alalay,Gobierno Autónomo Municipal de Alalay,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Alalay
+1345,Gobierno Autónomo Municipal de Entre Rios,Gobierno Autónomo Municipal de Entre Rios,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Entre Rios
+1346,Gobierno Autónomo Municipal de Cocapata,Gobierno Autónomo Municipal de Cocapata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cocapata
+1347,Gobierno Autónomo Municipal de Shinahota,Gobierno Autónomo Municipal de Shinahota,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Shinahota
+1401,Gobierno Autónomo Municipal de Oruro,Gobierno Autónomo Municipal de Oruro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Oruro
+1402,Gobierno Autónomo Municipal de Caracollo,Gobierno Autónomo Municipal de Caracollo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Caracollo
+1403,Gobierno Autónomo Municipal de El Choro,Gobierno Autónomo Municipal de El Choro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de El Choro
+1404,Gobierno Autónomo Municipal de Challapata,Gobierno Autónomo Municipal de Challapata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Challapata
+1405,Gobierno Autónomo Municipal de Santuario de Quillacas,Gobierno Autónomo Municipal de Santuario de Quillacas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santuario de Quillacas
+1406,Gobierno Autónomo Municipal de Huanuni,Gobierno Autónomo Municipal de Huanuni,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Huanuni
+1407,Gobierno Autónomo Municipal de Machacamarca,Gobierno Autónomo Municipal de Machacamarca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Machacamarca
+1408,Gobierno Autónomo Municipal de Poopó (Villa Poopó),Gobierno Autónomo Municipal de Poopó (Villa Poopó),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Poopó (Villa Poopó)
+1409,Gobierno Autónomo Municipal de Pazña,Gobierno Autónomo Municipal de Pazña,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pazña
+1410,Gobierno Autónomo Municipal de Antequera,Gobierno Autónomo Municipal de Antequera,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Antequera
+1411,Gobierno Autónomo Municipal de Eucaliptus,Gobierno Autónomo Municipal de Eucaliptus,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Eucaliptus
+1412,Gobierno Autónomo Municipal de Santiago de Huari,Gobierno Autónomo Municipal de Santiago de Huari,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santiago de Huari
+1413,Gobierno Autónomo Municipal de Totora,Gobierno Autónomo Municipal de Totora,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Totora
+1414,Gobierno Autónomo Municipal de Corque,Gobierno Autónomo Municipal de Corque,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Corque
+1415,Gobierno Autónomo Municipal de Choquecota,Gobierno Autónomo Municipal de Choquecota,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Choquecota
+1416,Gobierno Autónomo Municipal de Curahuara de Carangas,Gobierno Autónomo Municipal de Curahuara de Carangas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Curahuara de Carangas
+1417,Gobierno Autónomo Municipal de Turco,Gobierno Autónomo Municipal de Turco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Turco
+1418,Gobierno Autónomo Municipal de Huachacalla,Gobierno Autónomo Municipal de Huachacalla,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Huachacalla
+1419,Gobierno Autónomo Municipal de Escara,Gobierno Autónomo Municipal de Escara,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Escara
+1420,Gobierno Autónomo Municipal de Cruz de Machacamarca,Gobierno Autónomo Municipal de Cruz de Machacamarca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cruz de Machacamarca
+1421,Gobierno Autónomo Municipal de Yunguyo de Litoral,Gobierno Autónomo Municipal de Yunguyo de Litoral,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yunguyo de Litoral
+1422,Gobierno Autónomo Municipal de Esmeralda,Gobierno Autónomo Municipal de Esmeralda,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Esmeralda
+1423,Gobierno Autónomo Municipal de Toledo,Gobierno Autónomo Municipal de Toledo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Toledo
+1424,Gobierno Autónomo Municipal de Andamarca (Santiago de Andamarca),Gobierno Autónomo Municipal de Andamarca (Santiago de Andamarca),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Andamarca (Santiago de Andamarca)
+1425,Gobierno Autónomo Municipal de Belén de Andamarca,Gobierno Autónomo Municipal de Belén de Andamarca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Belén de Andamarca
+1427,Gobierno Autónomo Municipal de Pampa Aullagas,Gobierno Autónomo Municipal de Pampa Aullagas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pampa Aullagas
+1428,Gobierno Autónomo Municipal de La Rivera,Gobierno Autónomo Municipal de La Rivera,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de La Rivera
+1429,Gobierno Autónomo Municipal de Todos Santos,Gobierno Autónomo Municipal de Todos Santos,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Todos Santos
+1430,Gobierno Autónomo Municipal de Carangas,Gobierno Autónomo Municipal de Carangas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Carangas
+1431,Gobierno Autónomo Municipal de Sabaya,Gobierno Autónomo Municipal de Sabaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sabaya
+1432,Gobierno Autónomo Municipal de Coipasa,Gobierno Autónomo Municipal de Coipasa,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Coipasa
+1434,Gobierno Autónomo Municipal de Huayllamarca (Santiago de Huayllamarca),Gobierno Autónomo Municipal de Huayllamarca (Santiago de Huayllamarca),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Huayllamarca (Santiago de Huayllamarca)
+1435,Gobierno Autónomo Municipal de Soracachi,Gobierno Autónomo Municipal de Soracachi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Soracachi
+1501,Gobierno Autónomo Municipal de Potosí,Gobierno Autónomo Municipal de Potosí,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Potosí
+1502,Gobierno Autónomo Municipal de Tinguipaya,Gobierno Autónomo Municipal de Tinguipaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tinguipaya
+1503,Gobierno Autónomo Municipal de Yocalla,Gobierno Autónomo Municipal de Yocalla,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yocalla
+1504,Gobierno Autónomo Municipal de Urmiri,Gobierno Autónomo Municipal de Urmiri,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Urmiri
+1505,Gobierno Autónomo Municipal de Uncía,Gobierno Autónomo Municipal de Uncía,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Uncía
+1506,Gobierno Autónomo Municipal de Chayanta,Gobierno Autónomo Municipal de Chayanta,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chayanta
+1507,Gobierno Autónomo Municipal de Llallagua,Gobierno Autónomo Municipal de Llallagua,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Llallagua
+1508,Gobierno Autónomo Municipal de Betanzos,Gobierno Autónomo Municipal de Betanzos,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Betanzos
+1509,Gobierno Autónomo Municipal de Chaqui,Gobierno Autónomo Municipal de Chaqui,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chaqui
+1510,Gobierno Autónomo Municipal de Tacobamba,Gobierno Autónomo Municipal de Tacobamba,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tacobamba
+1511,Gobierno Autónomo Municipal de Colquechaca,Gobierno Autónomo Municipal de Colquechaca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Colquechaca
+1512,Gobierno Autónomo Municipal de Ravelo,Gobierno Autónomo Municipal de Ravelo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ravelo
+1513,Gobierno Autónomo Municipal de Pocoata,Gobierno Autónomo Municipal de Pocoata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pocoata
+1514,Gobierno Autónomo Municipal de Ocurí,Gobierno Autónomo Municipal de Ocurí,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ocurí
+1515,Gobierno Autónomo Municipal de San Pedro de Buena Vista,Gobierno Autónomo Municipal de San Pedro de Buena Vista,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pedro de Buena Vista
+1516,Gobierno Autónomo Municipal de Toro Toro,Gobierno Autónomo Municipal de Toro Toro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Toro Toro
+1517,Gobierno Autónomo Municipal de Cotagaita,Gobierno Autónomo Municipal de Cotagaita,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cotagaita
+1518,Gobierno Autónomo Municipal de Vitichi,Gobierno Autónomo Municipal de Vitichi,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Vitichi
+1519,Gobierno Autónomo Municipal de Tupiza,Gobierno Autónomo Municipal de Tupiza,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tupiza
+1520,Gobierno Autónomo Municipal de Atocha,Gobierno Autónomo Municipal de Atocha,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Atocha
+1521,"Gobierno Autónomo Municipal de Colcha""K"" (Villa Martín)","Gobierno Autónomo Municipal de Colcha""K"" (Villa Martín)",GAM,TRUE,TRUE,"Gobierno Autónomo Municipal de Colcha""K"" (Villa Martín)"
+1522,Gobierno Autónomo Municipal de San Pedro de Quemes,Gobierno Autónomo Municipal de San Pedro de Quemes,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pedro de Quemes
+1523,Gobierno Autónomo Municipal de San Pablo de Lípez,Gobierno Autónomo Municipal de San Pablo de Lípez,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pablo de Lípez
+1524,Gobierno Autónomo Municipal de Mojinete,Gobierno Autónomo Municipal de Mojinete,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Mojinete
+1525,Gobierno Autónomo Municipal de San Antonio de Esmoruco,Gobierno Autónomo Municipal de San Antonio de Esmoruco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Antonio de Esmoruco
+1526,Gobierno Autónomo Municipal de Sacaca (Villa de Sacaca),Gobierno Autónomo Municipal de Sacaca (Villa de Sacaca),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sacaca (Villa de Sacaca)
+1527,Gobierno Autónomo Municipal de Caripuyo,Gobierno Autónomo Municipal de Caripuyo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Caripuyo
+1528,Gobierno Autónomo Municipal de Puna (Villa Talavera),Gobierno Autónomo Municipal de Puna (Villa Talavera),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puna (Villa Talavera)
+1529,"Gobierno Autónomo Municipal de Caiza ""D""","Gobierno Autónomo Municipal de Caiza ""D""",GAM,TRUE,TRUE,"Gobierno Autónomo Municipal de Caiza ""D"""
+1530,Gobierno Autónomo Municipal de Uyuni,Gobierno Autónomo Municipal de Uyuni,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Uyuni
+1531,Gobierno Autónomo Municipal de Tomave,Gobierno Autónomo Municipal de Tomave,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tomave
+1532,Gobierno Autónomo Municipal de Porco,Gobierno Autónomo Municipal de Porco,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Porco
+1533,Gobierno Autónomo Municipal de Arampampa,Gobierno Autónomo Municipal de Arampampa,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Arampampa
+1534,Gobierno Autónomo Municipal de Acasio,Gobierno Autónomo Municipal de Acasio,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Acasio
+1535,Gobierno Autónomo Municipal de Llica,Gobierno Autónomo Municipal de Llica,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Llica
+1536,Gobierno Autónomo Municipal de Tahua,Gobierno Autónomo Municipal de Tahua,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tahua
+1537,Gobierno Autónomo Municipal de Villazón,Gobierno Autónomo Municipal de Villazón,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villazón
+1538,Gobierno Autónomo Municipal de San Agustín,Gobierno Autónomo Municipal de San Agustín,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Agustín
+1539,Gobierno Autónomo Municipal de Ckochas,Gobierno Autónomo Municipal de Ckochas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ckochas
+1540,Gobierno Autónomo Municipal de Chuquihuta Ayllu Jucumani,Gobierno Autónomo Municipal de Chuquihuta Ayllu Jucumani,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Chuquihuta Ayllu Jucumani
+1541,Gobierno Autónomo Municipal de San Pedro de Macha,Gobierno Autónomo Municipal de San Pedro de Macha,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pedro de Macha
+1601,Gobierno Autónomo Municipal de Tarija,Gobierno Autónomo Municipal de Tarija,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Tarija
+1602,Gobierno Autónomo Municipal de Padcaya,Gobierno Autónomo Municipal de Padcaya,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Padcaya
+1603,Gobierno Autónomo Municipal de Bermejo,Gobierno Autónomo Municipal de Bermejo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Bermejo
+1604,Gobierno Autónomo Municipal de Yacuiba,Gobierno Autónomo Municipal de Yacuiba,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yacuiba
+1605,Gobierno Autónomo Municipal de Caraparí,Gobierno Autónomo Municipal de Caraparí,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Caraparí
+1606,Gobierno Autónomo Municipal de Villamontes,Gobierno Autónomo Municipal de Villamontes,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villamontes
+1607,Gobierno Autónomo Municipal de Uriondo (Concepción),Gobierno Autónomo Municipal de Uriondo (Concepción),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Uriondo (Concepción)
+1608,Gobierno Autónomo Municipal de Yunchara,Gobierno Autónomo Municipal de Yunchara,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yunchara
+1609,Gobierno Autónomo Municipal de San Lorenzo,Gobierno Autónomo Municipal de San Lorenzo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Lorenzo
+1610,Gobierno Autónomo Municipal de El Puente,Gobierno Autónomo Municipal de El Puente,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de El Puente
+1611,Gobierno Autónomo Municipal de Entre Ríos,Gobierno Autónomo Municipal de Entre Ríos,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Entre Ríos
+1701,Gobierno Autónomo Municipal de Santa Cruz de La Sierra,Gobierno Autónomo Municipal de Santa Cruz de La Sierra,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santa Cruz de La Sierra
+1702,Gobierno Autónomo Municipal de Cotoca,Gobierno Autónomo Municipal de Cotoca,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cotoca
+1703,Gobierno Autónomo Municipal de Porongo (Ayacucho),Gobierno Autónomo Municipal de Porongo (Ayacucho),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Porongo (Ayacucho)
+1704,Gobierno Autónomo Municipal de La Guardia,Gobierno Autónomo Municipal de La Guardia,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de La Guardia
+1705,Gobierno Autónomo Municipal de El Torno,Gobierno Autónomo Municipal de El Torno,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de El Torno
+1706,Gobierno Autónomo Municipal de Warnes,Gobierno Autónomo Municipal de Warnes,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Warnes
+1707,Gobierno Autónomo Municipal de San Ignacio (San Ignacio de Velasco),Gobierno Autónomo Municipal de San Ignacio (San Ignacio de Velasco),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Ignacio (San Ignacio de Velasco)
+1708,Gobierno Autónomo Municipal de San Miguel (San Miguel de Velasco),Gobierno Autónomo Municipal de San Miguel (San Miguel de Velasco),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Miguel (San Miguel de Velasco)
+1709,Gobierno Autónomo Municipal de San Rafael,Gobierno Autónomo Municipal de San Rafael,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Rafael
+1710,Gobierno Autónomo Municipal de Buena Vista,Gobierno Autónomo Municipal de Buena Vista,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Buena Vista
+1711,Gobierno Autónomo Municipal de San Carlos,Gobierno Autónomo Municipal de San Carlos,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Carlos
+1712,Gobierno Autónomo Municipal de Yapacaní,Gobierno Autónomo Municipal de Yapacaní,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Yapacaní
+1713,Gobierno Autónomo Municipal de San José,Gobierno Autónomo Municipal de San José,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San José
+1714,Gobierno Autónomo Municipal de Pailón,Gobierno Autónomo Municipal de Pailón,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pailón
+1715,Gobierno Autónomo Municipal de Roboré,Gobierno Autónomo Municipal de Roboré,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Roboré
+1716,Gobierno Autónomo Municipal de Portachuelo,Gobierno Autónomo Municipal de Portachuelo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Portachuelo
+1717,Gobierno Autónomo Municipal de Santa Rosa del Sara,Gobierno Autónomo Municipal de Santa Rosa del Sara,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santa Rosa del Sara
+1718,Gobierno Autónomo Municipal de Lagunillas,Gobierno Autónomo Municipal de Lagunillas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Lagunillas
+1720,Gobierno Autónomo Municipal de Cabezas,Gobierno Autónomo Municipal de Cabezas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cabezas
+1721,Gobierno Autónomo Municipal de Cuevo,Gobierno Autónomo Municipal de Cuevo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cuevo
+1723,Gobierno Autónomo Municipal de Camiri,Gobierno Autónomo Municipal de Camiri,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Camiri
+1724,Gobierno Autónomo Municipal de Boyuibe,Gobierno Autónomo Municipal de Boyuibe,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Boyuibe
+1725,Gobierno Autónomo Municipal de Vallegrande,Gobierno Autónomo Municipal de Vallegrande,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Vallegrande
+1726,Gobierno Autónomo Municipal de Trigal,Gobierno Autónomo Municipal de Trigal,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Trigal
+1727,Gobierno Autónomo Municipal de Moro Moro,Gobierno Autónomo Municipal de Moro Moro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Moro Moro
+1728,Gobierno Autónomo Municipal de Postrer Valle,Gobierno Autónomo Municipal de Postrer Valle,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Postrer Valle
+1729,Gobierno Autónomo Municipal de Pucara,Gobierno Autónomo Municipal de Pucara,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pucara
+1730,Gobierno Autónomo Municipal de Samaipata,Gobierno Autónomo Municipal de Samaipata,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Samaipata
+1731,Gobierno Autónomo Municipal de Pampa Grande,Gobierno Autónomo Municipal de Pampa Grande,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Pampa Grande
+1732,Gobierno Autónomo Municipal de Mairana,Gobierno Autónomo Municipal de Mairana,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Mairana
+1733,Gobierno Autónomo Municipal de Quirusillas,Gobierno Autónomo Municipal de Quirusillas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Quirusillas
+1734,Gobierno Autónomo Municipal de Montero,Gobierno Autónomo Municipal de Montero,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Montero
+1735,Gobierno Autónomo Municipal de General Agustín Saavedra,Gobierno Autónomo Municipal de General Agustín Saavedra,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de General Agustín Saavedra
+1736,Gobierno Autónomo Municipal de Mineros,Gobierno Autónomo Municipal de Mineros,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Mineros
+1737,Gobierno Autónomo Municipal de Concepción,Gobierno Autónomo Municipal de Concepción,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Concepción
+1738,Gobierno Autónomo Municipal de San Javier,Gobierno Autónomo Municipal de San Javier,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Javier
+1739,Gobierno Autónomo Municipal de San Julián,Gobierno Autónomo Municipal de San Julián,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Julián
+1740,Gobierno Autónomo Municipal de San Matías,Gobierno Autónomo Municipal de San Matías,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Matías
+1741,Gobierno Autónomo Municipal de Comarapa,Gobierno Autónomo Municipal de Comarapa,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Comarapa
+1742,Gobierno Autónomo Municipal de Saipina,Gobierno Autónomo Municipal de Saipina,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Saipina
+1743,Gobierno Autónomo Municipal de Puerto Suárez,Gobierno Autónomo Municipal de Puerto Suárez,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Suárez
+1744,Gobierno Autónomo Municipal de Puerto Quijarro,Gobierno Autónomo Municipal de Puerto Quijarro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Quijarro
+1745,Gobierno Autónomo Municipal de Ascención de Guarayos,Gobierno Autónomo Municipal de Ascención de Guarayos,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ascención de Guarayos
+1746,Gobierno Autónomo Municipal de Urubicha,Gobierno Autónomo Municipal de Urubicha,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Urubicha
+1747,Gobierno Autónomo Municipal de El Puente,Gobierno Autónomo Municipal de El Puente,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de El Puente
+1748,Gobierno Autónomo Municipal de Okinawa Uno,Gobierno Autónomo Municipal de Okinawa Uno,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Okinawa Uno
+1749,Gobierno Autónomo Municipal de San Antonio de Lomerio,Gobierno Autónomo Municipal de San Antonio de Lomerio,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Antonio de Lomerio
+1750,Gobierno Autónomo Municipal de San Ramón,Gobierno Autónomo Municipal de San Ramón,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Ramón
+1751,Gobierno Autónomo Municipal de El Carmen Rivero Tórrez,Gobierno Autónomo Municipal de El Carmen Rivero Tórrez,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de El Carmen Rivero Tórrez
+1752,Gobierno Autónomo Municipal de San Juan,Gobierno Autónomo Municipal de San Juan,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Juan
+1753,Gobierno Autónomo Municipal de Fernández Alonso,Gobierno Autónomo Municipal de Fernández Alonso,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Fernández Alonso
+1754,Gobierno Autónomo Municipal de San Pedro,Gobierno Autónomo Municipal de San Pedro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pedro
+1755,Gobierno Autónomo Municipal de Cuatro Cañadas,Gobierno Autónomo Municipal de Cuatro Cañadas,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cuatro Cañadas
+1756,Gobierno Autónomo Municipal de Colpa Bélgica,Gobierno Autónomo Municipal de Colpa Bélgica,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Colpa Bélgica
+1801,Gobierno Autónomo Municipal de Trinidad,Gobierno Autónomo Municipal de Trinidad,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Trinidad
+1802,Gobierno Autónomo Municipal de San Javier,Gobierno Autónomo Municipal de San Javier,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Javier
+1803,Gobierno Autónomo Municipal de Riberalta,Gobierno Autónomo Municipal de Riberalta,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Riberalta
+1805,Gobierno Autónomo Municipal de Puerto Guayaramerín,Gobierno Autónomo Municipal de Puerto Guayaramerín,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Guayaramerín
+1806,Gobierno Autónomo Municipal de Reyes,Gobierno Autónomo Municipal de Reyes,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Reyes
+1807,Gobierno Autónomo Municipal de Puerto Rurrenabaque,Gobierno Autónomo Municipal de Puerto Rurrenabaque,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Rurrenabaque
+1808,Gobierno Autónomo Municipal de San Borja,Gobierno Autónomo Municipal de San Borja,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Borja
+1809,Gobierno Autónomo Municipal de Santa Rosa,Gobierno Autónomo Municipal de Santa Rosa,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santa Rosa
+1810,Gobierno Autónomo Municipal de Santa Ana,Gobierno Autónomo Municipal de Santa Ana,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santa Ana
+1811,Gobierno Autónomo Municipal de San Ignacio,Gobierno Autónomo Municipal de San Ignacio,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Ignacio
+1812,Gobierno Autónomo Municipal de Loreto,Gobierno Autónomo Municipal de Loreto,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Loreto
+1813,Gobierno Autónomo Municipal de San Andrés,Gobierno Autónomo Municipal de San Andrés,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Andrés
+1814,Gobierno Autónomo Municipal de San Joaquín,Gobierno Autónomo Municipal de San Joaquín,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Joaquín
+1815,Gobierno Autónomo Municipal de San Ramón,Gobierno Autónomo Municipal de San Ramón,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Ramón
+1816,Gobierno Autónomo Municipal de Puerto Síles,Gobierno Autónomo Municipal de Puerto Síles,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Síles
+1817,Gobierno Autónomo Municipal de Magdalena,Gobierno Autónomo Municipal de Magdalena,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Magdalena
+1818,Gobierno Autónomo Municipal de Baures,Gobierno Autónomo Municipal de Baures,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Baures
+1819,Gobierno Autónomo Municipal de Huacaraje,Gobierno Autónomo Municipal de Huacaraje,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Huacaraje
+1820,Gobierno Autónomo Municipal de Exaltación,Gobierno Autónomo Municipal de Exaltación,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Exaltación
+1901,Gobierno Autónomo Municipal de Cobija,Gobierno Autónomo Municipal de Cobija,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Cobija
+1902,Gobierno Autónomo Municipal de Porvenir,Gobierno Autónomo Municipal de Porvenir,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Porvenir
+1903,Gobierno Autónomo Municipal de Bolpebra,Gobierno Autónomo Municipal de Bolpebra,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Bolpebra
+1904,Gobierno Autónomo Municipal de Bella Flor,Gobierno Autónomo Municipal de Bella Flor,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Bella Flor
+1905,Gobierno Autónomo Municipal de Puerto Rico,Gobierno Autónomo Municipal de Puerto Rico,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Rico
+1906,Gobierno Autónomo Municipal de San Pedro,Gobierno Autónomo Municipal de San Pedro,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Pedro
+1907,Gobierno Autónomo Municipal de Filadelfia,Gobierno Autónomo Municipal de Filadelfia,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Filadelfia
+1908,Gobierno Autónomo Municipal de Puerto Gonzalo Moreno,Gobierno Autónomo Municipal de Puerto Gonzalo Moreno,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Puerto Gonzalo Moreno
+1909,Gobierno Autónomo Municipal de San Lorenzo,Gobierno Autónomo Municipal de San Lorenzo,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de San Lorenzo
+1910,Gobierno Autónomo Municipal de Sena,Gobierno Autónomo Municipal de Sena,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Sena
+1911,Gobierno Autónomo Municipal de Santa Rosa del Abuná,Gobierno Autónomo Municipal de Santa Rosa del Abuná,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santa Rosa del Abuná
+1912,Gobierno Autónomo Municipal de Ingavi (Humaita),Gobierno Autónomo Municipal de Ingavi (Humaita),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Ingavi (Humaita)
+1913,Gobierno Autónomo Municipal de Nueva Esperanza,Gobierno Autónomo Municipal de Nueva Esperanza,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Nueva Esperanza
+1914,Gobierno Autónomo Municipal de Villa Nueva (Loma Alta),Gobierno Autónomo Municipal de Villa Nueva (Loma Alta),GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Villa Nueva (Loma Alta)
+1915,Gobierno Autónomo Municipal de Santos Mercado,Gobierno Autónomo Municipal de Santos Mercado,GAM,TRUE,TRUE,Gobierno Autónomo Municipal de Santos Mercado
+2301,Empresa Municipal de Gestión de Residuos Sólidos,Empresa Municipal de Gestión de Residuos Sólidos,EMP-MUN,TRUE,TRUE,Empresa Municipal de Gestión de Residuos Sólidos
+2302,Empresa Municipal de Agua Potable y Alcantarillado Sacaba,Empresa Municipal de Agua Potable y Alcantarillado Sacaba,EMP-MUN,TRUE,TRUE,Empresa Municipal de Agua Potable y Alcantarillado Sacaba
+2303,Empresa Municipal de Areas Verdes y Recreación alternativa,Empresa Municipal de Areas Verdes y Recreación alternativa,EMP-MUN,TRUE,TRUE,Empresa Municipal de Areas Verdes y Recreación alternativa
+2311,SERVICIO DE ENCAUZAMIENTO DE RIOS (SEARPI),SERVICIO DE ENCAUZAMIENTO DE RIOS (SEARPI),INT-DESC-DEP,TRUE,TRUE,SERVICIO DE ENCAUZAMIENTO DE RIOS (SEARPI)
+2312,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO VIACHA,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO VIACHA,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO VIACHA
+2313,ENTIDAD MUNICIPAL DE ASEO URBANO SUCRE,ENTIDAD MUNICIPAL DE ASEO URBANO SUCRE,INT-DESC-MUN,TRUE,TRUE,ENTIDAD MUNICIPAL DE ASEO URBANO SUCRE
+2314,EMPRESA MUNICIPAL DE AREAS VERDES SUCRE,EMPRESA MUNICIPAL DE AREAS VERDES SUCRE,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL DE AREAS VERDES SUCRE
+2315,Empresa Municipal de Servicio de Aseo,Empresa Municipal de Servicio de Aseo,EMP-MUN,TRUE,TRUE,Empresa Municipal de Servicio de Aseo
+2316,"Empresa Municipal de Áreas Verdes, Parques y Forestación","Empresa Municipal de Áreas Verdes, Parques y Forestación",EMP-MUN,TRUE,TRUE,"Empresa Municipal de Áreas Verdes, Parques y Forestación"
+2317,Empresa Municipal de Asfaltos y Vías,Empresa Municipal de Asfaltos y Vías,EMP-MUN,TRUE,TRUE,Empresa Municipal de Asfaltos y Vías
+2318,Entidad Descentralizada UMMIPRE PROMAN,Entidad Descentralizada UMMIPRE PROMAN,INT-DESC-MUN,TRUE,TRUE,Entidad Descentralizada UMMIPRE PROMAN
+2319,EMPRESA PÚBLICA DEPARTAMENTAL ESTRATÉGICA DE AGUAS - LA PAZ,EMPRESA PÚBLICA DEPARTAMENTAL ESTRATÉGICA DE AGUAS - LA PAZ,EMP-DEP,TRUE,TRUE,EMPRESA PÚBLICA DEPARTAMENTAL ESTRATÉGICA DE AGUAS - LA PAZ
+2320,EMPRESA PUBLICA MUNICIPAL DE SERVICIOS DE AGUA Y ALCANTARRILLADO SANITARIO DE COBIJA,EMPRESA PUBLICA MUNICIPAL DE SERVICIOS DE AGUA Y ALCANTARRILLADO SANITARIO DE COBIJA,EMP-MUN,TRUE,TRUE,EMPRESA PUBLICA MUNICIPAL DE SERVICIOS DE AGUA Y ALCANTARRILLADO SANITARIO DE COBIJA
+2321,EMPRESA MUNICIPAL DE ASEO DE EL ALTO,EMPRESA MUNICIPAL DE ASEO DE EL ALTO,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL DE ASEO DE EL ALTO
+2322,ENTIDAD MATADERO FRIGORIFICO MUNICIPAL DE TARIJA,ENTIDAD MATADERO FRIGORIFICO MUNICIPAL DE TARIJA,INT-DESC-MUN,TRUE,TRUE,ENTIDAD MATADERO FRIGORIFICO MUNICIPAL DE TARIJA
+2323,ENTIDAD ASEO MUNICIPAL DE TARIJA,ENTIDAD ASEO MUNICIPAL DE TARIJA,INT-DESC-MUN,TRUE,TRUE,ENTIDAD ASEO MUNICIPAL DE TARIJA
+2324,ENTIDAD OBRAS PUBLICAS MUNICIPALES DE TARIJA,ENTIDAD OBRAS PUBLICAS MUNICIPALES DE TARIJA,INT-DESC-MUN,TRUE,TRUE,ENTIDAD OBRAS PUBLICAS MUNICIPALES DE TARIJA
+2325,ENTIDAD ORDENAMIENTO TERRITORIAL DE TARIJA,ENTIDAD ORDENAMIENTO TERRITORIAL DE TARIJA,INT-DESC-MUN,TRUE,TRUE,ENTIDAD ORDENAMIENTO TERRITORIAL DE TARIJA
+2326,ENTIDAD ORDEN Y SEGURIDAD CIUDADANA MUNICIPAL DE TARIJA,ENTIDAD ORDEN Y SEGURIDAD CIUDADANA MUNICIPAL DE TARIJA,INT-DESC-MUN,TRUE,TRUE,ENTIDAD ORDEN Y SEGURIDAD CIUDADANA MUNICIPAL DE TARIJA
+2327,EMPRESA MUNICIPAL AUTONOMA DE AGUA POTABLE Y ALCANTARILLADO DE YACUIBA,EMPRESA MUNICIPAL AUTONOMA DE AGUA POTABLE Y ALCANTARILLADO DE YACUIBA,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL AUTONOMA DE AGUA POTABLE Y ALCANTARILLADO DE YACUIBA
+2328,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE URIONDO,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE URIONDO,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE URIONDO
+2330,EMPRESA PÚBLICA DEPARTAMENTAL DE SERVICIOS ELECTRICOS TARIJA - SETAR,EMPRESA PÚBLICA DEPARTAMENTAL DE SERVICIOS ELECTRICOS TARIJA - SETAR,EMP-DEP,TRUE,TRUE,EMPRESA PÚBLICA DEPARTAMENTAL DE SERVICIOS ELECTRICOS TARIJA - SETAR
+2331,ENTIDAD DESCENTRALIZADA MUNICIPAL TERMINAL DE BUSES LA PAZ,ENTIDAD DESCENTRALIZADA MUNICIPAL TERMINAL DE BUSES LA PAZ,INT-DESC-MUN,TRUE,TRUE,ENTIDAD DESCENTRALIZADA MUNICIPAL TERMINAL DE BUSES LA PAZ
+2333,ENTIDAD DIRECCIÓN DE LA TERMINAL DE BUSES DE TARIJA,ENTIDAD DIRECCIÓN DE LA TERMINAL DE BUSES DE TARIJA,INT-DESC-MUN,TRUE,TRUE,ENTIDAD DIRECCIÓN DE LA TERMINAL DE BUSES DE TARIJA
+2334,ENTIDAD DESCENTRALIZADA MUNICIPAL DE MAQUINARIA Y EQUIPO,ENTIDAD DESCENTRALIZADA MUNICIPAL DE MAQUINARIA Y EQUIPO,INT-DESC-MUN,TRUE,TRUE,ENTIDAD DESCENTRALIZADA MUNICIPAL DE MAQUINARIA Y EQUIPO
+2335,ENTIDAD MUNICIPAL DE ASEO POTOSI,ENTIDAD MUNICIPAL DE ASEO POTOSI,INT-DESC-MUN,TRUE,TRUE,ENTIDAD MUNICIPAL DE ASEO POTOSI
+2336,EMPRESA PÚBLICA DEPARTAMENTAL FÁBRICA DE CALAMINAS Y CLAVOS POTOSI,EMPRESA PÚBLICA DEPARTAMENTAL FÁBRICA DE CALAMINAS Y CLAVOS POTOSI,EMP-DEP,TRUE,TRUE,EMPRESA PÚBLICA DEPARTAMENTAL FÁBRICA DE CALAMINAS Y CLAVOS POTOSI
+2337,ENTIDAD DESCENTRALIZADA MUNICIPAL DE CEMENTERIOS DE LA PAZ,ENTIDAD DESCENTRALIZADA MUNICIPAL DE CEMENTERIOS DE LA PAZ,INT-DESC-MUN,TRUE,TRUE,ENTIDAD DESCENTRALIZADA MUNICIPAL DE CEMENTERIOS DE LA PAZ
+2338,EMPRESA PRESTADORA DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO,EMPRESA PRESTADORA DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO,EMP-MUN,TRUE,TRUE,EMPRESA PRESTADORA DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO
+2339,EMPRESA MUNICIPAL FABRICA DE JOYAS,EMPRESA MUNICIPAL FABRICA DE JOYAS,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL FABRICA DE JOYAS
+2341,EMPRESA MUNICIPAL DE DISTRIBUCION DE ENERGIA ELECTRICA LLALLAGUA,EMPRESA MUNICIPAL DE DISTRIBUCION DE ENERGIA ELECTRICA LLALLAGUA,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL DE DISTRIBUCION DE ENERGIA ELECTRICA LLALLAGUA
+2342,ENTIDAD DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO MUNICIPAL,ENTIDAD DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO MUNICIPAL,INT-DESC-MUN,TRUE,TRUE,ENTIDAD DE SERVICIO DE AGUA POTABLE Y ALCANTARILLADO MUNICIPAL
+2344,NUEVA VIDA SANTA CRUZ,NUEVA VIDA SANTA CRUZ,INT-DESC-DEP,TRUE,TRUE,NUEVA VIDA SANTA CRUZ
+2345,Empresa Municipal de Aseo Oruro,Empresa Municipal de Aseo Oruro,INT-DESC-MUN,TRUE,TRUE,Empresa Municipal de Aseo Oruro
+2346,ENTIDAD DESCENTRALIZADA TERMINAL METROPOLITANA EL ALTO,ENTIDAD DESCENTRALIZADA TERMINAL METROPOLITANA EL ALTO,INT-DESC-MUN,TRUE,TRUE,ENTIDAD DESCENTRALIZADA TERMINAL METROPOLITANA EL ALTO
+2351,LABORATORIO INDUSTRIAL DE PRODUCTOS NATURALES KALLPAWAWA,LABORATORIO INDUSTRIAL DE PRODUCTOS NATURALES KALLPAWAWA,EMP-MUN,TRUE,TRUE,LABORATORIO INDUSTRIAL DE PRODUCTOS NATURALES KALLPAWAWA
+2353,"EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE RIBERALTA - ""EMAAR""","EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE RIBERALTA - ""EMAAR""",INT-DESC-MUN,TRUE,TRUE,"EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO SANITARIO DE RIBERALTA - ""EMAAR"""
+2354,EMPRESA PRESTADORA DE SERVICIOS DE AGUA Y ALCANTARILLADO (EPSA-COROICO),EMPRESA PRESTADORA DE SERVICIOS DE AGUA Y ALCANTARILLADO (EPSA-COROICO),INT-DESC-MUN,TRUE,TRUE,EMPRESA PRESTADORA DE SERVICIOS DE AGUA Y ALCANTARILLADO (EPSA-COROICO)
+2355,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO-PATACAMAYA,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO-PATACAMAYA,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO-PATACAMAYA
+2357,NA,EMPRESA PÚBLICA INTERGUBERNAMENTAL - PLANTA INDUSTRIALIZADORA DE FRUTAS REGIÓN SUD,EMP-DEP,FALSE,TRUE,EMPRESA PÚBLICA INTERGUBERNAMENTAL - PLANTA INDUSTRIALIZADORA DE FRUTAS REGIÓN SUD
+2358,EMPRESA MUNICIPAL DE ASEO ORURO,EMPRESA MUNICIPAL DE ASEO ORURO,EMP-MUN,TRUE,TRUE,EMPRESA MUNICIPAL DE ASEO ORURO
+2359,NA,"EMPRESA MUNICIPAL DE EXTRACCION Y COMERCIALIZACION DE ESENCIAS ""AROMA MENDEZ""",EMP-MUN,FALSE,TRUE,"EMPRESA MUNICIPAL DE EXTRACCION Y COMERCIALIZACION DE ESENCIAS ""AROMA MENDEZ"""
+3101,Autonomía del Territorio Indígena Originario Campesino Guaraní Chaqueño de Huacaya,Autonomía del Territorio Indígena Originario Campesino Guaraní Chaqueño de Huacaya,GAIOC,TRUE,TRUE,Autonomía del Territorio Indígena Originario Campesino Guaraní Chaqueño de Huacaya
+3301,Gobierno Autónomo Indígena Originario Campesino del Territorio de Raqaypampa,Gobierno Autónomo Indígena Originario Campesino del Territorio de Raqaypampa,GAIOC,TRUE,TRUE,Gobierno Autónomo Indígena Originario Campesino del Territorio de Raqaypampa
+3302,Gobierno Autónomo Originario Challa,Gobierno Autónomo Originario Challa,GAIOC,TRUE,TRUE,Gobierno Autónomo Originario Challa
+3401,GAIOC de la Nación Originaria Uru Chipaya,GAIOC de la Nación Originaria Uru Chipaya,GAIOC,TRUE,TRUE,GAIOC de la Nación Originaria Uru Chipaya
+3402,Gobierno Autónomo Indígena Originario Campesino de Salinas,Gobierno Autónomo Indígena Originario Campesino de Salinas,GAIOC,TRUE,TRUE,Gobierno Autónomo Indígena Originario Campesino de Salinas
+3501,Gobierno Autónomo Indígena Originario Campesino de la Autonomía Originaria del Jatún Ayllu Yura,Gobierno Autónomo Indígena Originario Campesino de la Autonomía Originaria del Jatún Ayllu Yura,GAIOC,TRUE,TRUE,Gobierno Autónomo Indígena Originario Campesino de la Autonomía Originaria del Jatún Ayllu Yura
+3701,GAIOC de Charagua Iyambae,GAIOC de Charagua Iyambae,GAIOC,TRUE,TRUE,GAIOC de Charagua Iyambae
+3702,Gobierno Autónomo Indígena Guaraní Kereimba Iyaambae,Gobierno Autónomo Indígena Guaraní Kereimba Iyaambae,GAIOC,TRUE,TRUE,Gobierno Autónomo Indígena Guaraní Kereimba Iyaambae
+3801,Gobierno Indígena Autónomo del Territorio Indígena Multiétnico,Gobierno Indígena Autónomo del Territorio Indígena Multiétnico,GAIOC,TRUE,TRUE,Gobierno Indígena Autónomo del Territorio Indígena Multiétnico
+4601,Gobierno Autónomo Regional del Gran Chaco,Gobierno Autónomo Regional del Gran Chaco,GAR,TRUE,TRUE,Gobierno Autónomo Regional del Gran Chaco
