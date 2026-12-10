@@ -35,8 +35,7 @@ El detalle de cada cifra está en `salida/cifras.json`.
   proyecta 15,8 % de promedio anual. Con ella, el total bajaría 2,3 % descontada la inflación, y más entidades quedarían
   entre las que pierden.
 
-El repositorio calcula también el cambio por departamento y por municipio, que el artículo no usa y que se mostrará en el
-tablero del presupuesto.
+El repositorio calcula también el cambio por departamento y por municipio, que el artículo no usa.
 
 ## Correrlo
 
