@@ -12,26 +12,31 @@ comprobación que compara cada cifra recalculada con la del artículo: con los m
 
 ## Qué encuentra
 
-Montos en bolivianos corrientes, gasto consolidado (sin las transferencias entre entidades públicas, para no contar dos
-veces la misma plata). El detalle de cada cifra está en `salida/cifras.json`.
+Montos en bolivianos de cada año (nominal), gasto consolidado (sin las transferencias entre entidades públicas, para no
+contar dos veces la misma plata). Cada cambio se mide contra la inflación de 10,7 % que supone el proyecto, y eso separa
+tres situaciones: recibir menos bolivianos que en 2026, recibir más pero menos que la inflación, y crecer más que ella.
+El detalle de cada cifra está en `salida/cifras.json`.
 
-- El gasto consolidado sube de Bs 218.734 millones (2026) a Bs 247.407 millones (2027): 13,1 % en nominal y **2,2 % en
-  real**, con la inflación de 10,7 % que supone el proyecto.
+- El gasto consolidado sube de Bs 218.734 millones (2026) a Bs 247.407 millones (2027), 13,1 %, apenas más que la
+  inflación esperada (2,2 % descontada).
 - **YPFB y el Tesoro General de la Nación (TGN) explican el aumento.** YPFB pasa de Bs 43.904 a 62.745 millones y el TGN
-  de 45.576 a 56.893 millones; juntos se llevan el 105 % del aumento nominal del total.
-- **El resto del Estado cae**: de Bs 129.254 a 127.769 millones, 1,1 % menos en nominal y **10,7 % menos en real**
-  (Bs 13.835 millones menos, en bolivianos de 2026).
-- Por función, en el resto del Estado y en real: políticas económicas −22,0 %, medio ambiente −15,2 %, administración
-  −9,4 %, orden y seguridad −4,5 %, políticas sociales −4,3 % (salud −5,9 %, educación −5,5 %).
-- **La inversión en obras y equipos** (formación bruta de capital fijo) cae 22,4 % en nominal y 29,9 % en real.
-- Por grupo de entidades, en real: gobernaciones +5,5 %, municipios −4,5 %, universidades −6,4 %, cajas de salud −9,9 %,
-  ministerios −12,7 %, entidades descentralizadas −16,2 %.
-- **Municipios.** Las transferencias de capital que reciben de otras entidades públicas (dinero para obras) bajan de
-  Bs 1.115 a 379 millones. De los 55 municipios que dependían de ellas para al menos un cuarto de su gasto de 2026,
-  pierden 49 (mediana −28,8 % en real); de los 132 que no recibían nada, la mediana sube 3,7 %.
+  de 45.576 a 56.893 millones. Juntos se llevan el 105 % del aumento del total.
+- **El resto del Estado recibe menos bolivianos**, de Bs 129.254 a 127.769 millones (−1,1 %), en un año con 10,7 % de
+  inflación esperada.
+- De 571 entidades con presupuesto en los dos años, sin YPFB ni el Tesoro, 230 reciben menos bolivianos, 141 reciben
+  más pero menos que la inflación y 200 crecen más que ella.
+- Por función, en el resto del Estado: políticas económicas −13,7 %, medio ambiente −6,1 %, administración +0,2 %, orden y
+  seguridad +5,7 %, políticas sociales +5,9 % (salud +4,2 %, educación +4,6 %, protección social +33,1 %).
+- Por grupo de entidades: descentralizadas −7,3 %, ministerios −3,3 %, otras empresas públicas −2,9 %, cajas de salud
+  −0,3 %, universidades +3,6 %, municipios +5,7 % y gobernaciones +16,8 %, el único grupo que crece más que la inflación.
+- **La inversión en obras y equipos** (formación bruta de capital fijo) cae de Bs 25.536 a 19.822 millones, 22,4 % menos
+  bolivianos.
 - **Sensibilidad a la inflación.** El 10,7 % es la inflación de fin de 2027 que proyectan el Gobierno y el FMI. El FMI
-  proyecta 15,8 % de promedio anual, que es la que corresponde a comparar dos presupuestos anuales. Con ella, el total
-  baja 2,3 % en real, el resto del Estado cae 14,6 % y la inversión en obras, 33,0 %.
+  proyecta 15,8 % de promedio anual. Con ella, el total bajaría 2,3 % descontada la inflación, y más entidades quedarían
+  entre las que pierden.
+
+El repositorio calcula también el cambio por departamento y por municipio, que el artículo no usa y que se mostrará en el
+tablero del presupuesto.
 
 ## Correrlo
 
