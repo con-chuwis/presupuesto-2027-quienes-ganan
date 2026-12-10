@@ -289,6 +289,7 @@ cifra("validacion.cuadro2.ministerios", n_distinct(c2$codigo), "n")
 tot <- read_csv(file.path(RES, "totales.csv"), show_col_types = FALSE)
 cifra("validacion.consolidado.dif_2026", -tot$diferencia_pct[tot$anio == 2026], "%", "Cuánto menor es nuestro consolidado que el oficial")
 cifra("validacion.consolidado.dif_2027", -tot$diferencia_pct[tot$anio == 2027], "%")
+cifra("oficial.consolidado.2027", tot$oficial[tot$anio == 2027], "MBs", "Gasto consolidado oficial 2027 (flujo financiero del sector público)")
 # 2026 de cada entidad (gastos + usos de fondos) frente al "Ppto. Aprobado" del reporte de ejecución del SIGEP
 bej <- cuentas |> filter(anio == 2026, cuenta %in% c("B", "E", "J")) |> summarise(bej = sum(importe), .by = codigo)
 cruce <- inner_join(av, bej, by = "codigo") |> mutate(dif = bej - aprobado_2026, pct = 100 * abs(dif) / aprobado_2026)

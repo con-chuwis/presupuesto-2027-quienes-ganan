@@ -256,6 +256,7 @@
 "validacion.cuadro2.ministerios","validacion.cuadro2.ministerios","número","16",0,16
 "validacion.consolidado.dif_2026","Cuánto menor es nuestro consolidado que el oficial","%","2,6",1,2.61540425462609
 "validacion.consolidado.dif_2027","validacion.consolidado.dif_2027","%","1,0",1,1.0307985528506
+"oficial.consolidado.2027","Gasto consolidado oficial 2027 (flujo financiero del sector público)","millones de Bs","249.984",0,249983.790516
 "validacion.aprobado.cruzadas","validacion.aprobado.cruzadas","número","588",0,588
 "validacion.aprobado.coinciden","validacion.aprobado.coinciden","número","582",0,582
 "validacion.aprobado.difieren","validacion.aprobado.difieren","número","6",0,6
