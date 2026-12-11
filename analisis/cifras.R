@@ -363,6 +363,12 @@ for (k in list(c(903, "cochabamba"), c(906, "tarija"), c(901, "chuquisaca"))) {
   x <- filter(eco, codigo == as.integer(k[1]))
   cifra(paste0("gad_", k[2], ".var_nominal"), nom(s(x, "gasto", 2026), s(x, "gasto", 2027)), "%", paste("Gobernación de", k[2]))
 }
+# Comparación con el gasto consolidado oficial (flujo financiero del sector público, Tomo I) y la subvención anunciada
+cifra("oficial.consolidado.2026", tot$oficial[tot$anio == 2026], "MBs", "Gasto consolidado oficial 2026 (flujo financiero del sector público)")
+cifra("oficial.consolidado.var_nominal", nom(tot$oficial[tot$anio == 2026], tot$oficial[tot$anio == 2027]), "%", "Crecimiento del gasto consolidado oficial")
+SUBVENCION_GASOLINA_2027 <- 11000   # Bs millones que anunció el ministro Morales para la gasolina y el GNV (El País, 31-oct-2026)
+cifra("subvencion.anunciada.2027", SUBVENCION_GASOLINA_2027, "MBs", "Subvención a la gasolina y el GNV que anunció el ministro (prensa)")
+cifra("total.var_nominal_sin_subvencion", nom(t26, t27 - SUBVENCION_GASOLINA_2027), "%", "Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN")
 cifra("situacion.sobre_inflacion_fmi", sum(100 * (sit$m2027 / (1 + INFLACION_2027_PROMEDIO_FMI / 100) / sit$m2026 - 1) >= 0), "n",
       "Entidades que crecen más que la inflación promedio del FMI (15,8 %)")
 

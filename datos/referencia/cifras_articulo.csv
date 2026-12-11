@@ -357,4 +357,8 @@
 "gad_cochabamba.var_nominal","Gobernación de cochabamba","%","1,8",1,1.79773994745687
 "gad_tarija.var_nominal","Gobernación de tarija","%","6,9",1,6.85199955457736
 "gad_chuquisaca.var_nominal","Gobernación de chuquisaca","%","10,3",1,10.2903130796538
+"oficial.consolidado.2026","Gasto consolidado oficial 2026 (flujo financiero del sector público)","millones de Bs","224.609",0,224608.525799
+"oficial.consolidado.var_nominal","Crecimiento del gasto consolidado oficial","%","11,3",1,11.2975518746373
+"subvencion.anunciada.2027","Subvención a la gasolina y el GNV que anunció el ministro (prensa)","millones de Bs","11.000",0,11000
+"total.var_nominal_sin_subvencion","Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN","%","8,1",1,8.07960714374754
 "situacion.sobre_inflacion_fmi","Entidades que crecen más que la inflación promedio del FMI (15,8 %)","número","141",0,141
