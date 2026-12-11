@@ -368,11 +368,11 @@
 "gad_tarija.var_nominal","Gobernación de tarija","%","6,9",1,6.85199955457736
 "gad_chuquisaca.var_nominal","Gobernación de chuquisaca","%","10,3",1,10.2903130796538
 "obras_publicas.dif_nominal","Lo que crece el Ministerio de Obras Públicas, en Bs corrientes","millones de Bs","980",0,980.257149
-"resto.salud.dif_nominal","Lo que crece el gasto en salud del resto del Estado (finalidad 07)","millones de Bs","869",0,868.636577136076
-"resto.educacion.dif_nominal","Lo que crece el gasto en educación del resto del Estado (finalidad 09)","millones de Bs","1.361",0,1360.51979081412
-"resto.educacion.veces_obras","Gasto en educación 2026 / gasto del Ministerio de Obras Públicas 2026","veces","38,9",1,38.87716766274
 "minsalud.menos_bolivianos","En positivo (el artículo dice ""recibe Bs X millones menos"")","millones de Bs","44",0,43.827706
-"maestros.var_nominal","Direcciones departamentales de educación (sueldos de maestros), las 9","%","6,1",1,6.09495200127841
+"mineducacion.menos_bolivianos","Ministerio de Educación, en positivo","millones de Bs","93",0,93.024668
+"dde_lp.var_nominal","Dirección Departamental de Educación de La Paz","%","5,9",1,5.88472070690624
+"dde.n","Direcciones departamentales de educación","número","9",0,9
+"umsa.caida_nominal","Universidad Mayor de San Andrés, en positivo","%","0,7",1,0.730481655855253
 "vigente.resto.var","Proyecto 2027 frente al vigente 2026 (30-sep), resto del Estado, agregado","%","-14,9",1,-14.8938007517934
 "vigente.resto.caida","En positivo","%","14,9",1,14.8938007517934
 "vigente.ypfb_tgn.caida","YPFB y TGN frente al vigente 2026, en positivo","%","21,0",1,20.9716030018251
