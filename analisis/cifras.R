@@ -363,6 +363,17 @@ for (k in list(c(903, "cochabamba"), c(906, "tarija"), c(901, "chuquisaca"))) {
   x <- filter(eco, codigo == as.integer(k[1]))
   cifra(paste0("gad_", k[2], ".var_nominal"), nom(s(x, "gasto", 2026), s(x, "gasto", 2027)), "%", paste("Gobernación de", k[2]))
 }
+# El Ministerio de Obras Públicas frente a la salud y la educación (gráfico pge27-obras; 07_graficos.R, 5b)
+fd <- function(fin) { d <- filter(fr, finalidad == fin); s(d, "monto", 2027) - s(d, "monto", 2026) }
+cifra("obras_publicas.dif_nominal", ent$dif_nominal[ent$codigo == 81], "MBs", "Lo que crece el Ministerio de Obras Públicas, en Bs corrientes")
+cifra("resto.salud.dif_nominal", fd(7), "MBs", "Lo que crece el gasto en salud del resto del Estado (finalidad 07)")
+cifra("resto.educacion.dif_nominal", fd(9), "MBs", "Lo que crece el gasto en educación del resto del Estado (finalidad 09)")
+cifra("resto.educacion.veces_obras", s(filter(fr, finalidad == 9), "monto", 2026) / ent$m2026[ent$codigo == 81], "veces",
+      "Gasto en educación 2026 / gasto del Ministerio de Obras Públicas 2026")
+cifra("minsalud.menos_bolivianos", -ent$dif_nominal[ent$codigo == 46], "MBs", "En positivo (el artículo dice 'recibe Bs X millones menos')")
+dde <- ent[grepl("^Direc\\. Dptal\\. de Educación", ent$nombre), ]; stopifnot(nrow(dde) == 9)
+cifra("maestros.var_nominal", nom(sum(dde$m2026), sum(dde$m2027)), "%", "Direcciones departamentales de educación (sueldos de maestros), las 9")
+
 # Comparación con el gasto consolidado oficial (flujo financiero del sector público, Tomo I) y la subvención anunciada
 cifra("oficial.consolidado.2026", tot$oficial[tot$anio == 2026], "MBs", "Gasto consolidado oficial 2026 (flujo financiero del sector público)")
 cifra("oficial.consolidado.var_nominal", nom(tot$oficial[tot$anio == 2026], tot$oficial[tot$anio == 2027]), "%", "Crecimiento del gasto consolidado oficial")

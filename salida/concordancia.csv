@@ -357,6 +357,12 @@
 "gad_cochabamba.var_nominal","Gobernación de cochabamba","%","1,8",1.79773994745687,1.79773994745687,0,0.05,TRUE
 "gad_tarija.var_nominal","Gobernación de tarija","%","6,9",6.85199955457736,6.85199955457736,0,0.05,TRUE
 "gad_chuquisaca.var_nominal","Gobernación de chuquisaca","%","10,3",10.2903130796538,10.2903130796538,0,0.05,TRUE
+"obras_publicas.dif_nominal","Lo que crece el Ministerio de Obras Públicas, en Bs corrientes","millones de Bs","980",980.257149,980.257149,0,0.5,TRUE
+"resto.salud.dif_nominal","Lo que crece el gasto en salud del resto del Estado (finalidad 07)","millones de Bs","869",868.636577136076,868.636577136076,0,0.5,TRUE
+"resto.educacion.dif_nominal","Lo que crece el gasto en educación del resto del Estado (finalidad 09)","millones de Bs","1.361",1360.51979081412,1360.51979081412,0,0.5,TRUE
+"resto.educacion.veces_obras","Gasto en educación 2026 / gasto del Ministerio de Obras Públicas 2026","veces","38,9",38.87716766274,38.87716766274,0,0.05,TRUE
+"minsalud.menos_bolivianos","En positivo (el artículo dice ""recibe Bs X millones menos"")","millones de Bs","44",43.827706,43.827706,0,0.5,TRUE
+"maestros.var_nominal","Direcciones departamentales de educación (sueldos de maestros), las 9","%","6,1",6.09495200127841,6.09495200127841,0,0.05,TRUE
 "oficial.consolidado.2026","Gasto consolidado oficial 2026 (flujo financiero del sector público)","millones de Bs","224.609",224608.525799,224608.525799,0,0.5,TRUE
 "oficial.consolidado.var_nominal","Crecimiento del gasto consolidado oficial","%","11,3",11.2975518746373,11.2975518746373,0,0.05,TRUE
 "subvencion.anunciada.2027","Subvención a la gasolina y el GNV que anunció el ministro (prensa)","millones de Bs","11.000",11000,11000,0,0.5,TRUE

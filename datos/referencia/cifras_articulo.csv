@@ -357,6 +357,12 @@
 "gad_cochabamba.var_nominal","Gobernación de cochabamba","%","1,8",1,1.79773994745687
 "gad_tarija.var_nominal","Gobernación de tarija","%","6,9",1,6.85199955457736
 "gad_chuquisaca.var_nominal","Gobernación de chuquisaca","%","10,3",1,10.2903130796538
+"obras_publicas.dif_nominal","Lo que crece el Ministerio de Obras Públicas, en Bs corrientes","millones de Bs","980",0,980.257149
+"resto.salud.dif_nominal","Lo que crece el gasto en salud del resto del Estado (finalidad 07)","millones de Bs","869",0,868.636577136076
+"resto.educacion.dif_nominal","Lo que crece el gasto en educación del resto del Estado (finalidad 09)","millones de Bs","1.361",0,1360.51979081412
+"resto.educacion.veces_obras","Gasto en educación 2026 / gasto del Ministerio de Obras Públicas 2026","veces","38,9",1,38.87716766274
+"minsalud.menos_bolivianos","En positivo (el artículo dice ""recibe Bs X millones menos"")","millones de Bs","44",0,43.827706
+"maestros.var_nominal","Direcciones departamentales de educación (sueldos de maestros), las 9","%","6,1",1,6.09495200127841
 "oficial.consolidado.2026","Gasto consolidado oficial 2026 (flujo financiero del sector público)","millones de Bs","224.609",0,224608.525799
 "oficial.consolidado.var_nominal","Crecimiento del gasto consolidado oficial","%","11,3",1,11.2975518746373
 "subvencion.anunciada.2027","Subvención a la gasolina y el GNV que anunció el ministro (prensa)","millones de Bs","11.000",0,11000

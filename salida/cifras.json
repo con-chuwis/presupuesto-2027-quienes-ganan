@@ -366,10 +366,16 @@
     "gad_cochabamba.var_nominal": {"valor": 1.79773994745687, "unidad": "%", "linea": null, "nota": "Gobernación de cochabamba"},
     "gad_tarija.var_nominal": {"valor": 6.85199955457736, "unidad": "%", "linea": null, "nota": "Gobernación de tarija"},
     "gad_chuquisaca.var_nominal": {"valor": 10.2903130796538, "unidad": "%", "linea": null, "nota": "Gobernación de chuquisaca"},
-    "oficial.consolidado.2026": {"valor": 224608.525799, "unidad": "MBs", "linea": 367, "nota": "Gasto consolidado oficial 2026 (flujo financiero del sector público)"},
-    "oficial.consolidado.var_nominal": {"valor": 11.2975518746373, "unidad": "%", "linea": 368, "nota": "Crecimiento del gasto consolidado oficial"},
-    "subvencion.anunciada.2027": {"valor": 11000, "unidad": "MBs", "linea": 370, "nota": "Subvención a la gasolina y el GNV que anunció el ministro (prensa)"},
-    "total.var_nominal_sin_subvencion": {"valor": 8.07960714374754, "unidad": "%", "linea": 371, "nota": "Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN"},
-    "situacion.sobre_inflacion_fmi": {"valor": 141, "unidad": "n", "linea": 372, "nota": "Entidades que crecen más que la inflación promedio del FMI (15,8 %)"}
+    "obras_publicas.dif_nominal": {"valor": 980.257149, "unidad": "MBs", "linea": 368, "nota": "Lo que crece el Ministerio de Obras Públicas, en Bs corrientes"},
+    "resto.salud.dif_nominal": {"valor": 868.636577136076, "unidad": "MBs", "linea": 369, "nota": "Lo que crece el gasto en salud del resto del Estado (finalidad 07)"},
+    "resto.educacion.dif_nominal": {"valor": 1360.51979081412, "unidad": "MBs", "linea": 370, "nota": "Lo que crece el gasto en educación del resto del Estado (finalidad 09)"},
+    "resto.educacion.veces_obras": {"valor": 38.87716766274, "unidad": "veces", "linea": 371, "nota": "Gasto en educación 2026 / gasto del Ministerio de Obras Públicas 2026"},
+    "minsalud.menos_bolivianos": {"valor": 43.827706, "unidad": "MBs", "linea": 373, "nota": "En positivo (el artículo dice 'recibe Bs X millones menos')"},
+    "maestros.var_nominal": {"valor": 6.09495200127841, "unidad": "%", "linea": 375, "nota": "Direcciones departamentales de educación (sueldos de maestros), las 9"},
+    "oficial.consolidado.2026": {"valor": 224608.525799, "unidad": "MBs", "linea": 378, "nota": "Gasto consolidado oficial 2026 (flujo financiero del sector público)"},
+    "oficial.consolidado.var_nominal": {"valor": 11.2975518746373, "unidad": "%", "linea": 379, "nota": "Crecimiento del gasto consolidado oficial"},
+    "subvencion.anunciada.2027": {"valor": 11000, "unidad": "MBs", "linea": 381, "nota": "Subvención a la gasolina y el GNV que anunció el ministro (prensa)"},
+    "total.var_nominal_sin_subvencion": {"valor": 8.07960714374754, "unidad": "%", "linea": 382, "nota": "Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN"},
+    "situacion.sobre_inflacion_fmi": {"valor": 141, "unidad": "n", "linea": 383, "nota": "Entidades que crecen más que la inflación promedio del FMI (15,8 %)"}
   }
 }
