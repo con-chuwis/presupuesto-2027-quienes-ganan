@@ -24,6 +24,7 @@
 "tgn.sueldos.2026","Sueldos presupuestados en el TGN, sin entidad (reserva), 2026 (presupuesto inicial)","millones de Bs","2.314",2313.598772,2313.598772,0,0.5,TRUE
 "tgn.intereses.2026","Intereses que paga el TGN (el resto, otras entidades)","millones de Bs","18.948",18948.384951,18948.384951,0,0.5,TRUE
 "tgn.intereses.2027","Intereses que paga el TGN (el resto, otras entidades), 2027 (proyecto)","millones de Bs","21.108",21107.787704,21107.787704,0,0.5,TRUE
+"resto.con_reserva.var_nominal","El resto del Estado si recibiera todo lo que crecen las previsiones del TGN","%","4,6",4.56240335826601,4.56240335826601,0,0.05,TRUE
 "resto.2026","Todo el Estado menos YPFB y el TGN","millones de Bs","129.254",129253.974187,129253.974187,0,0.5,TRUE
 "resto.2027","Resto del Estado (sin YPFB ni el TGN), 2027 (proyecto)","millones de Bs","127.769",127768.876062,127768.876062,0,0.5,TRUE
 "resto.var_nominal","Resto del Estado (sin YPFB ni el TGN), variación nominal 2026-2027","%","-1,1",-1.14897676016632,-1.14897676016632,0,0.05,TRUE
@@ -347,6 +348,12 @@
 "emapa.transferencias.2027","Transferencias corrientes que recibe EMAPA del sector público, 2027 (proyecto)","millones de Bs","0",0,0,0,0.5,TRUE
 "sedem.aportes_capital.2026","Aportes de capital que recibe SEDEM","millones de Bs","1.761",1761.266223,1761.266223,0,0.5,TRUE
 "sedem.aportes_capital.2027","Aportes de capital que recibe SEDEM, 2027 (proyecto)","millones de Bs","200",199.889704,199.889704,0,0.5,TRUE
+"comibol.ventas.2026","Ingresos de operación de COMIBOL","millones de Bs","5.863",5862.617784,5862.617784,0,0.5,TRUE
+"comibol.ventas.2027","Ingresos de operación de COMIBOL, 2027 (proyecto)","millones de Bs","5.689",5689.25102,5689.25102,0,0.5,TRUE
+"comibol.activos_financieros.2027","Lo que COMIBOL presupuesta guardar en activos financieros (3.2.1.4)","millones de Bs","1.434",1434.239663,1434.239663,0,0.5,TRUE
+"comibol.activos_financieros.2026","Lo que COMIBOL presupuesta guardar en activos financieros (3.2.1.4), 2026 (presupuesto inicial)","millones de Bs","18",18,18,0,0.5,TRUE
+"eba.aportes_capital.2026","Aportes de capital que recibe EBA","millones de Bs","199",199.177294,199.177294,0,0.5,TRUE
+"eba.aportes_capital.2027","Aportes de capital que recibe EBA, 2027 (proyecto)","millones de Bs","77",76.590136,76.590136,0,0.5,TRUE
 "gestora.recibe.2027","Transferencias que recibe la Gestora del sector público en 2027 (bono PEPE II)","millones de Bs","1.287",1287.477438,1287.477438,0,0.5,TRUE
 "resto.proteccion.sin_gestora.var_nominal","Protección social sin YPFB, el TGN ni la Gestora","%","1,2",1.18559837771448,1.18559837771448,0,0.05,TRUE
 "resto.proteccion.gestora.pct_aumento","Parte del aumento de la protección social que es de la Gestora","%","96,9",96.8689820593056,96.8689820593056,0,0.05,TRUE
@@ -354,6 +361,9 @@
 "gestora.vigente_veces","Vigente 2026 al 30-09 / aprobado, Gestora (agregado)","veces","4,8",4.79681747127496,4.79681747127496,0,0.05,TRUE
 "gobernaciones.regalias.2026","Regalías que presupuestan las 9 gobernaciones","millones de Bs","2.537",2537.493933,2537.493933,0,0.5,TRUE
 "gobernaciones.regalias.2027","Regalías que presupuestan las 9 gobernaciones, 2027 (proyecto)","millones de Bs","5.415",5414.565003,5414.565003,0,0.5,TRUE
+"gobernaciones.depositos.2026","Lo que las gobernaciones presupuestan guardar (incremento de activos financieros, 3.2.1)","millones de Bs","62",61.662114,61.662114,0,0.5,TRUE
+"gobernaciones.depositos.2027","Lo que las gobernaciones presupuestan guardar (incremento de activos financieros, 3.2.1), 2027 (proyecto)","millones de Bs","1.838",1837.924999,1837.924999,0,0.5,TRUE
+"gobernaciones.oficial.var","Recursos de gobernaciones y regionales que difundió el Gobierno, frente al vigente 2026","%","61,7",61.7335177501153,61.7335177501153,0,0.05,TRUE
 "gad_cochabamba.var_nominal","Gobernación de cochabamba","%","1,8",1.79773994745687,1.79773994745687,0,0.05,TRUE
 "gad_tarija.var_nominal","Gobernación de tarija","%","6,9",6.85199955457736,6.85199955457736,0,0.05,TRUE
 "gad_chuquisaca.var_nominal","Gobernación de chuquisaca","%","10,3",10.2903130796538,10.2903130796538,0,0.05,TRUE
@@ -363,6 +373,9 @@
 "resto.educacion.veces_obras","Gasto en educación 2026 / gasto del Ministerio de Obras Públicas 2026","veces","38,9",38.87716766274,38.87716766274,0,0.05,TRUE
 "minsalud.menos_bolivianos","En positivo (el artículo dice ""recibe Bs X millones menos"")","millones de Bs","44",43.827706,43.827706,0,0.5,TRUE
 "maestros.var_nominal","Direcciones departamentales de educación (sueldos de maestros), las 9","%","6,1",6.09495200127841,6.09495200127841,0,0.05,TRUE
+"vigente.resto.var","Proyecto 2027 frente al vigente 2026 (30-sep), resto del Estado, agregado","%","-14,9",-14.8938007517934,-14.8938007517934,0,0.05,TRUE
+"vigente.resto.caida","En positivo","%","14,9",14.8938007517934,14.8938007517934,0,0.05,TRUE
+"vigente.ypfb_tgn.caida","YPFB y TGN frente al vigente 2026, en positivo","%","21,0",20.9716030018251,20.9716030018251,0,0.05,TRUE
 "oficial.consolidado.2026","Gasto consolidado oficial 2026 (flujo financiero del sector público)","millones de Bs","224.609",224608.525799,224608.525799,0,0.5,TRUE
 "oficial.consolidado.var_nominal","Crecimiento del gasto consolidado oficial","%","11,3",11.2975518746373,11.2975518746373,0,0.05,TRUE
 "subvencion.anunciada.2027","Subvención a la gasolina y el GNV que anunció el ministro (prensa)","millones de Bs","11.000",11000,11000,0,0.5,TRUE

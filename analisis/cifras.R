@@ -131,6 +131,8 @@ cifra("tgn.sueldos.2026", s(tg, "remuneraciones", 2026), "MBs")
 cifra("tgn.intereses.2026", s(tg, "intereses", 2026), "MBs", "Intereses que paga el TGN (el resto, otras entidades)")
 cifra("tgn.intereses.2027", s(tg, "intereses", 2027), "MBs")
 r26 <- s(r, "gasto", 2026); r27 <- s(r, "gasto", 2027)
+cifra("resto.con_reserva.var_nominal", nom(r26, r27 + s(prev, "monto", 2027) - s(prev, "monto", 2026)), "%",
+      "El resto del Estado si recibiera todo lo que crecen las previsiones del TGN")
 cifra("resto.2026", r26, "MBs", "Todo el Estado menos YPFB y el TGN"); cifra("resto.2027", r27, "MBs")
 cifra("resto.var_nominal", nom(r26, r27), "%"); cifra("resto.var_real", real(r26, r27), "%")
 cifra("resto.dif_real", r27 / DEFLACTOR_2027 - r26, "MBs", "Diferencia en bolivianos de 2026")
@@ -345,6 +347,11 @@ cifra("mutun.ventas.2026", cta(573, "1.1.1", 2026), "MBs", "Ingresos de operaci�
 cifra("emapa.transferencias.2026", cta(572, "1.1.9.2", 2026), "MBs", "Transferencias corrientes que recibe EMAPA del sector público")
 cifra("emapa.transferencias.2027", cta(572, "1.1.9.2", 2027), "MBs")
 cifra("sedem.aportes_capital.2026", cta(132, "3.1.3", 2026), "MBs", "Aportes de capital que recibe SEDEM"); cifra("sedem.aportes_capital.2027", cta(132, "3.1.3", 2027), "MBs")
+# Revisión incremental (2026-12-10): COMIBOL vende casi lo mismo, pero gasta menos y guarda; EBA recibe menos aportes.
+cifra("comibol.ventas.2026", cta(517, "1.1.1", 2026), "MBs", "Ingresos de operación de COMIBOL"); cifra("comibol.ventas.2027", cta(517, "1.1.1", 2027), "MBs")
+cifra("comibol.activos_financieros.2027", cta(517, "3.2.1.4", 2027), "MBs", "Lo que COMIBOL presupuesta guardar en activos financieros (3.2.1.4)")
+cifra("comibol.activos_financieros.2026", cta(517, "3.2.1.4", 2026), "MBs")
+cifra("eba.aportes_capital.2026", cta(599, "3.1.3", 2026), "MBs", "Aportes de capital que recibe EBA"); cifra("eba.aportes_capital.2027", cta(599, "3.1.3", 2027), "MBs")
 # La Gestora: en 2027 recibe de otras entidades públicas el bono PEPE II y lo paga a personas.
 cifra("gestora.recibe.2027", cta(595, "1.1.9.2", 2027) + cta(595, "2.1.3.2", 2027), "MBs", "Transferencias que recibe la Gestora del sector público en 2027 (bono PEPE II)")
 fp <- filter(fr, finalidad == 10L); fpg <- filter(fp, codigo != 595)
@@ -359,6 +366,11 @@ cifra("gestora.vigente_veces", vr(595), "veces", "Vigente 2026 al 30-09 / aproba
 gad <- eco$codigo[eco$nivel == "GAD"]
 cifra("gobernaciones.regalias.2026", cta(gad, "1.1.4", 2026), "MBs", "Regalías que presupuestan las 9 gobernaciones")
 cifra("gobernaciones.regalias.2027", cta(gad, "1.1.4", 2027), "MBs")
+cifra("gobernaciones.depositos.2026", cta(gad, "3.2.1", 2026), "MBs", "Lo que las gobernaciones presupuestan guardar (incremento de activos financieros, 3.2.1)")
+cifra("gobernaciones.depositos.2027", cta(gad, "3.2.1", 2027), "MBs")
+GOBERNACIONES_OFICIAL <- c(vigente_2026 = 4338, proyecto_2027 = 7016)   # techos que difundió el Gobierno (Red Uno, 4-nov-2026)
+cifra("gobernaciones.oficial.var", nom(GOBERNACIONES_OFICIAL[["vigente_2026"]], GOBERNACIONES_OFICIAL[["proyecto_2027"]]), "%",
+      "Recursos de gobernaciones y regionales que difundió el Gobierno, frente al vigente 2026")
 for (k in list(c(903, "cochabamba"), c(906, "tarija"), c(901, "chuquisaca"))) {
   x <- filter(eco, codigo == as.integer(k[1]))
   cifra(paste0("gad_", k[2], ".var_nominal"), nom(s(x, "gasto", 2026), s(x, "gasto", 2027)), "%", paste("Gobernación de", k[2]))
@@ -373,6 +385,13 @@ cifra("resto.educacion.veces_obras", s(filter(fr, finalidad == 9), "monto", 2026
 cifra("minsalud.menos_bolivianos", -ent$dif_nominal[ent$codigo == 46], "MBs", "En positivo (el artículo dice 'recibe Bs X millones menos')")
 dde <- ent[grepl("^Direc\\. Dptal\\. de Educación", ent$nombre), ]; stopifnot(nrow(dde) == 9)
 cifra("maestros.var_nominal", nom(sum(dde$m2026), sum(dde$m2027)), "%", "Direcciones departamentales de educación (sueldos de maestros), las 9")
+
+# Frente al vigente de 2026 (agregado, sin consolidar, solo las entidades con vigente en el reporte de ejecución)
+cv <- filter(ent, !is.na(vigente_2026), vigente_2026 > 0)
+vv <- function(d) nom(sum(d$vigente_2026), sum(d$m2027_agregado))
+cifra("vigente.resto.var", vv(filter(cv, !codigo %in% c(99, 513))), "%", "Proyecto 2027 frente al vigente 2026 (30-sep), resto del Estado, agregado")
+cifra("vigente.resto.caida", -vv(filter(cv, !codigo %in% c(99, 513))), "%", "En positivo")
+cifra("vigente.ypfb_tgn.caida", -vv(filter(cv, codigo %in% c(99, 513))), "%", "YPFB y TGN frente al vigente 2026, en positivo")
 
 # Comparación con el gasto consolidado oficial (flujo financiero del sector público, Tomo I) y la subvención anunciada
 cifra("oficial.consolidado.2026", tot$oficial[tot$anio == 2026], "MBs", "Gasto consolidado oficial 2026 (flujo financiero del sector público)")
