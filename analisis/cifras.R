@@ -395,6 +395,12 @@ cifra("oficial.consolidado.2026", tot$oficial[tot$anio == 2026], "MBs", "Gasto c
 cifra("oficial.consolidado.var_nominal", nom(tot$oficial[tot$anio == 2026], tot$oficial[tot$anio == 2027]), "%", "Crecimiento del gasto consolidado oficial")
 PRESUPUESTO_CONSOLIDADO_OFICIAL_2027 <- 335139.8   # 'presupuesto consolidado' del art. 2 del PL 003 (con amortizaciones y entidades financieras)
 cifra("oficial.presupuesto_consolidado.2027", PRESUPUESTO_CONSOLIDADO_OFICIAL_2027, "MBs", "Presupuesto consolidado que difundió el Gobierno (art. 2 del PL 003)")
+PRESUPUESTO_AGREGADO_OFICIAL_2027 <- 411244   # 'importe agregado' de la exposición de motivos, pág. 25 (con financiamiento y entidades financieras)
+cifra("oficial.presupuesto_agregado.2027", PRESUPUESTO_AGREGADO_OFICIAL_2027, "MBs", "Presupuesto agregado que difundió el Gobierno (exposición de motivos, pág. 25)")
+# Lo que el consolidado oficial deja y nosotros quitamos: los impuestos que pagan entidades públicas (fila "Impuestos, regalías,
+# tasas y otros" del consolidado del Tomo I). Explica la diferencia entre nuestro 13,1 % y el 11,3 % oficial.
+cifra("oficial.impuestos.2026", tot$impuestos_que_deja_el_oficial[tot$anio == 2026], "MBs", "Impuestos entre entidades que deja el consolidado oficial, 2026")
+cifra("oficial.impuestos.2027", tot$impuestos_que_deja_el_oficial[tot$anio == 2027], "MBs", "Impuestos entre entidades que deja el consolidado oficial, 2027")
 SUBVENCION_GASOLINA_2027 <- 11000   # Bs millones que anunció el ministro Morales para la gasolina y el GNV (El País, 31-oct-2026)
 cifra("subvencion.anunciada.2027", SUBVENCION_GASOLINA_2027, "MBs", "Subvención a la gasolina y el GNV que anunció el ministro (prensa)")
 cifra("total.var_nominal_sin_subvencion", nom(t26, t27 - SUBVENCION_GASOLINA_2027), "%", "Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN")

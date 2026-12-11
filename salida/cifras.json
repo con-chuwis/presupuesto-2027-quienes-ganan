@@ -388,8 +388,11 @@
     "oficial.consolidado.2026": {"valor": 224608.525799, "unidad": "MBs", "linea": 394, "nota": "Gasto consolidado oficial 2026 (flujo financiero del sector público)"},
     "oficial.consolidado.var_nominal": {"valor": 11.2975518746373, "unidad": "%", "linea": 395, "nota": "Crecimiento del gasto consolidado oficial"},
     "oficial.presupuesto_consolidado.2027": {"valor": 335139.8, "unidad": "MBs", "linea": 397, "nota": "Presupuesto consolidado que difundió el Gobierno (art. 2 del PL 003)"},
-    "subvencion.anunciada.2027": {"valor": 11000, "unidad": "MBs", "linea": 399, "nota": "Subvención a la gasolina y el GNV que anunció el ministro (prensa)"},
-    "total.var_nominal_sin_subvencion": {"valor": 8.07960714374754, "unidad": "%", "linea": 400, "nota": "Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN"},
-    "situacion.sobre_inflacion_fmi": {"valor": 141, "unidad": "n", "linea": 401, "nota": "Entidades que crecen más que la inflación promedio del FMI (15,8 %)"}
+    "oficial.presupuesto_agregado.2027": {"valor": 411244, "unidad": "MBs", "linea": 399, "nota": "Presupuesto agregado que difundió el Gobierno (exposición de motivos, pág. 25)"},
+    "oficial.impuestos.2026": {"valor": 5874.42093999998, "unidad": "MBs", "linea": 402, "nota": "Impuestos entre entidades que deja el consolidado oficial, 2026"},
+    "oficial.impuestos.2027": {"valor": 2576.829295, "unidad": "MBs", "linea": 403, "nota": "Impuestos entre entidades que deja el consolidado oficial, 2027"},
+    "subvencion.anunciada.2027": {"valor": 11000, "unidad": "MBs", "linea": 405, "nota": "Subvención a la gasolina y el GNV que anunció el ministro (prensa)"},
+    "total.var_nominal_sin_subvencion": {"valor": 8.07960714374754, "unidad": "%", "linea": 406, "nota": "Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN"},
+    "situacion.sobre_inflacion_fmi": {"valor": 141, "unidad": "n", "linea": 407, "nota": "Entidades que crecen más que la inflación promedio del FMI (15,8 %)"}
   }
 }

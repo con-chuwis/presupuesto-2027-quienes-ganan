@@ -9,7 +9,7 @@ una pregunta: **¿qué entidades, funciones del Estado y territorios ganan y cu�
 Este repositorio trae los reportes públicos del SIGEP con que se hizo, los scripts que los leen y los calculan, y una
 comprobación que compara cada cifra recalculada con la de referencia: las que cita el artículo y otras de contexto que
 calcula el mismo análisis (por departamento, por municipio y de validación). Con los mismos archivos,
-**las 383 cifras coinciden**.
+**las 386 cifras coinciden**.
 
 ## Qué encuentra
 
@@ -101,7 +101,7 @@ proyectos se ejecutó en promedio 65 % de lo aprobado entre 2016 y 2025, y 51 % 
 | `datos/tipologia/` | Decisiones de clasificación, con su motivo: categorías COFOG, fusiones de ministerios, claves manuales, Cuadro N° 2 y correspondencia de municipios |
 | `datos/procesado/` | Tablas que producen los scripts (documentadas abajo) |
 | `datos/historia/` | Ejecución 2016-2025 (ver arriba) |
-| `datos/referencia/` | `cifras_articulo.csv`: las 383 cifras de referencia, calculadas con el análisis con que se escribió el artículo (clave, descripción, valor y redondeo) |
+| `datos/referencia/` | `cifras_articulo.csv`: las 386 cifras de referencia, calculadas con el análisis con que se escribió el artículo (clave, descripción, valor y redondeo) |
 | `salida/` | `cifras.json` (cifras recalculadas) y `concordancia.csv` (la comparación) |
 | `tests/testthat/` | Pruebas: totales, categorías, validaciones, concordancia y manifiesto |
 
@@ -166,8 +166,8 @@ Las comprueban los scripts (`stopifnot`) y las pruebas:
 (1 decimal en porcentajes; enteros en millones de bolivianos o de dólares y en conteos). Son las cifras que cita el
 artículo y otras de contexto que el artículo no usa (por departamento, por municipio, validaciones). `run.R` recalcula
 todas y las compara: una cifra coincide si la diferencia no pasa de media unidad de la última cifra publicada (0,5 para
-"Bs 247.407 millones"; 0,05 para "13,1 %") y, redondeada igual, es el mismo número. Resultado: 383 de
-383, con diferencia cero.
+"Bs 247.407 millones"; 0,05 para "13,1 %") y, redondeada igual, es el mismo número. Resultado: 386 de
+386, con diferencia cero.
 
 ## Límites
 
