@@ -36,7 +36,7 @@ El detalle de cada cifra está en `salida/cifras.json`.
   millones de otras entidades para pagarlo): sin la Gestora, crecería 1,2 %.
 - Por grupo de entidades: descentralizadas −7,3 %, ministerios −3,3 %, otras empresas públicas −2,9 %, cajas de salud
   −0,3 %, universidades +3,6 %, municipios +5,7 % y gobernaciones +16,8 %, el único grupo que crece más que la inflación.
-  Las gobernaciones crecen por sus regalías, que se cobran en dólares: pasan de Bs 2.538 a 5.415 millones.
+  Las gobernaciones crecen por sus regalías, que se cobran en dólares: pasan de Bs 2.537 a 5.415 millones.
 - **Las empresas públicas que más caen esperan vender menos.** EMAPA (−64,2 %) prevé ingresos de operación de Bs 1.415
   millones, frente a 3.165 millones en 2026, y la Siderúrgica del Mutún (−72,3 %), de Bs 411 millones, frente a 1.428.
 - **La inversión en obras y equipos** (formación bruta de capital fijo) cae de Bs 25.536 a 19.822 millones, 22,4 % menos
