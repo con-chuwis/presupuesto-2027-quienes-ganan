@@ -7,8 +7,9 @@ El artículo compara el presupuesto inicial 2026 de cada entidad pública de Bol
 General del Estado (PGE) 2027, consolidado, en bolivianos corrientes (nominal) y en bolivianos de 2026 (real), y responde
 una pregunta: **¿qué entidades, funciones del Estado y territorios ganan y cuáles pierden recursos programados en 2027?**
 Este repositorio trae los reportes públicos del SIGEP con que se hizo, los scripts que los leen y los calculan, y una
-comprobación que compara cada cifra recalculada con la del artículo: con los mismos archivos,
-**las 271 cifras coinciden**.
+comprobación que compara cada cifra recalculada con la de referencia: las que cita el artículo y otras de contexto que
+calcula el mismo análisis (por departamento, por municipio y de validación). Con los mismos archivos,
+**las 359 cifras coinciden**.
 
 ## Qué encuentra
 
@@ -21,19 +22,29 @@ El detalle de cada cifra está en `salida/cifras.json`.
   inflación esperada (2,2 % descontada).
 - **YPFB y el Tesoro General de la Nación (TGN) explican el aumento.** YPFB pasa de Bs 43.904 a 62.745 millones y el TGN
   de 45.576 a 56.893 millones. Juntos se llevan el 105 % del aumento del total.
+- **El aumento de YPFB es el dólar.** Compra el combustible que importa con el dólar a Bs 12,02 (6,96 en el PGE 2026) y
+  ahora lo paga con sus ventas: el Tesoro le transfiere Bs 493 millones, frente a 12.010 millones en 2026. En dólares, su
+  presupuesto baja 17,2 %, de USD 6.308 a 5.220 millones.
+- **El Tesoro guarda una reserva sin entidad asignada** de Bs 20.276 millones, frente a 12.894 millones en 2026.
 - **El resto del Estado recibe menos bolivianos**, de Bs 129.254 a 127.769 millones (−1,1 %), en un año con 10,7 % de
   inflación esperada.
 - De 571 entidades con presupuesto en los dos años, sin YPFB ni el Tesoro, 230 reciben menos bolivianos, 141 reciben
   más pero menos que la inflación y 200 crecen más que ella.
 - Por función, en el resto del Estado: políticas económicas −13,7 %, medio ambiente −6,1 %, administración +0,2 %, orden y
-  seguridad +5,7 %, políticas sociales +5,9 % (salud +4,2 %, educación +4,6 %, protección social +33,1 %).
+  seguridad +5,7 %, políticas sociales +5,9 % (salud +4,2 %, educación +4,6 %, protección social +33,1 %). La protección
+  social crece casi toda por el bono PEPE II, que paga la Gestora Pública de la Seguridad Social (recibe Bs 1.287
+  millones de otras entidades para pagarlo): sin la Gestora, crecería 1,2 %.
 - Por grupo de entidades: descentralizadas −7,3 %, ministerios −3,3 %, otras empresas públicas −2,9 %, cajas de salud
   −0,3 %, universidades +3,6 %, municipios +5,7 % y gobernaciones +16,8 %, el único grupo que crece más que la inflación.
+  Las gobernaciones crecen por sus regalías, que se cobran en dólares: pasan de Bs 2.538 a 5.415 millones.
+- **Las empresas públicas que más caen esperan vender menos.** EMAPA (−64,2 %) prevé ingresos de operación de Bs 1.415
+  millones, frente a 3.165 millones en 2026, y la Siderúrgica del Mutún (−72,3 %), de Bs 411 millones, frente a 1.428.
 - **La inversión en obras y equipos** (formación bruta de capital fijo) cae de Bs 25.536 a 19.822 millones, 22,4 % menos
   bolivianos.
 - **Sensibilidad a la inflación.** El 10,7 % es la inflación de fin de 2027 que proyectan el Gobierno y el FMI. El FMI
-  proyecta 15,8 % de promedio anual. Con ella, el total bajaría 2,3 % descontada la inflación, y más entidades quedarían
-  entre las que pierden.
+  proyecta 15,8 % de promedio anual. Con ella, el resto del Estado perdería 14,6 % en términos reales, en lugar de 10,7 %;
+  la inversión caería 33 % y las gobernaciones crecerían apenas 0,9 %. Las entidades que crecen más que la inflación
+  bajarían de 200 a 141.
 
 El repositorio calcula también el cambio por departamento y por municipio, que el artículo no usa.
 
@@ -82,7 +93,7 @@ proyectos se ejecutó en promedio 65 % de lo aprobado entre 2016 y 2025, y 51 % 
 | `analisis/05_poblacion.R` | Población por departamento (Censo 2024) |
 | `analisis/06_comparar.R` | Comparaciones 2026-2027 en nominal y real por función, rubro, entidad, grupo y departamento → `datos/procesado/resultados/`; comprueba los totales y el Cuadro N° 2 |
 | `analisis/08_municipios.R` | Gasto por habitante de cada municipio y autonomía indígena → `resultados/municipios.csv` |
-| `analisis/cifras.R` | Cada cifra del artículo con su clave → `salida/cifras.json` |
+| `analisis/cifras.R` | Cada cifra del artículo, y las de contexto, con su clave → `salida/cifras.json` |
 | `analisis/supuestos.R` | Inflación, tipo de cambio y totales oficiales que usan los scripts |
 | `R/` | Funciones de `run.R` y las pruebas: manifiesto con sha256 y concordancia |
 | `captura/sigep_tomo2.py` | Script (Python y Playwright) con que se bajaron los PDF del Tomo II; instrucciones en su cabecera |
@@ -90,7 +101,7 @@ proyectos se ejecutó en promedio 65 % de lo aprobado entre 2016 y 2025, y 51 % 
 | `datos/tipologia/` | Decisiones de clasificación, con su motivo: categorías COFOG, fusiones de ministerios, claves manuales, Cuadro N° 2 y correspondencia de municipios |
 | `datos/procesado/` | Tablas que producen los scripts (documentadas abajo) |
 | `datos/historia/` | Ejecución 2016-2025 (ver arriba) |
-| `datos/referencia/` | `cifras_articulo.csv`: las 271 cifras con que se escribió el artículo (clave, valor y redondeo) |
+| `datos/referencia/` | `cifras_articulo.csv`: las 359 cifras de referencia, calculadas con el análisis con que se escribió el artículo (clave, descripción, valor y redondeo) |
 | `salida/` | `cifras.json` (cifras recalculadas) y `concordancia.csv` (la comparación) |
 | `tests/testthat/` | Pruebas: totales, categorías, validaciones, concordancia y manifiesto |
 
@@ -152,9 +163,11 @@ Las comprueban los scripts (`stopifnot`) y las pruebas:
 ## Concordancia
 
 `datos/referencia/cifras_articulo.csv` guarda, para cada cifra, el valor con que se escribió el artículo y su redondeo
-(1 decimal en porcentajes, enteros en millones de bolivianos). `run.R` recalcula todas y las compara: una cifra
-coincide si la diferencia no pasa de media unidad de la última cifra publicada (0,5 para "Bs 247.407 millones"; 0,05
-para "13,1 %") y, redondeada igual, es el mismo número. Resultado: 271 de 271, con diferencia cero.
+(1 decimal en porcentajes; enteros en millones de bolivianos o de dólares y en conteos). Son las cifras que cita el
+artículo y otras de contexto que el artículo no usa (por departamento, por municipio, validaciones). `run.R` recalcula
+todas y las compara: una cifra coincide si la diferencia no pasa de media unidad de la última cifra publicada (0,5 para
+"Bs 247.407 millones"; 0,05 para "13,1 %") y, redondeada igual, es el mismo número. Resultado: 359 de
+359, con diferencia cero.
 
 ## Límites
 
@@ -165,7 +178,8 @@ para "13,1 %") y, redondeada igual, es el mismo número. Resultado: 271 de 271, 
 - **Dólar.** El PGE 2026 se armó con el dólar a Bs 6,96 y el proyecto 2027 con unos Bs 12. Lo que se paga en dólares
   (intereses externos, importación de combustibles de YPFB) crece en bolivianos sin que cambie la política.
 - **No se compara con el presupuesto vigente de 2026**, que ya incluye el reformulado (Ley 1755) y los saldos de caja del
-  año anterior: las gobernaciones suben 23,3 % y los municipios 19,9 % sobre lo aprobado. Se usa solo como contexto.
+  año anterior: a septiembre era 6,2 % mayor que el aprobado (las gobernaciones, 23,3 %, y los municipios, 19,9 %). Se
+  usa solo como contexto.
 - **Lectura de los PDF.** Si el SIGEP cambia el formato de sus reportes, `01_leer_flujos.R` falla en su control (en cada
   flujo, los totales de gastos corrientes y de capital tienen que cuadrar con la suma de sus partes).
 

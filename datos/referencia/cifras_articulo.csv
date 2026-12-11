@@ -1,338 +1,360 @@
 "clave","descripcion","unidad","publicado","decimales","valor"
 "total.2026","Gasto consolidado 2026 (PGE inicial), sin instituciones financieras","millones de Bs","218.734",0,218734.104859
 "total.2027","Gasto consolidado 2027 (proyecto)","millones de Bs","247.407",0,247406.961221
-"total.var_nominal","total.var_nominal","%","13,1",1,13.1085439924803
-"total.var_real","total.var_real","%","2,2",1,2.17573983060551
-"ypfb.2026","ypfb.2026","millones de Bs","43.904",0,43903.988412
-"ypfb.2027","ypfb.2027","millones de Bs","62.745",0,62745.384748
-"ypfb.var_real","ypfb.var_real","%","29,1",1,29.1011737463123
+"total.var_nominal","Gasto consolidado total, variación nominal 2026-2027","%","13,1",1,13.1085439924803
+"total.var_real","Gasto consolidado total, variación real 2026-2027 (en bolivianos de 2026)","%","2,2",1,2.17573983060551
+"ypfb.2026","YPFB, gasto consolidado, 2026 (presupuesto inicial)","millones de Bs","43.904",0,43903.988412
+"ypfb.2027","YPFB, gasto consolidado, 2027 (proyecto)","millones de Bs","62.745",0,62745.384748
+"ypfb.var_real","YPFB, gasto consolidado, variación real 2026-2027 (en bolivianos de 2026)","%","29,1",1,29.1011737463123
 "ypfb.bys.2026","Bienes y servicios de YPFB: sobre todo combustible importado","millones de Bs","38.150",0,38149.559133
-"ypfb.bys.2027","ypfb.bys.2027","millones de Bs","58.562",0,58562.052247
+"ypfb.bys.2027","Bienes y servicios de YPFB: sobre todo combustible importado, 2027 (proyecto)","millones de Bs","58.562",0,58562.052247
 "ypfb.transferencias.2026","Transferencias corrientes que recibe YPFB del sector público","millones de Bs","12.010",0,12009.858843
-"ypfb.transferencias.2027","ypfb.transferencias.2027","millones de Bs","493",0,493.376957
+"ypfb.transferencias.2027","Transferencias corrientes que recibe YPFB del sector público, 2027 (proyecto)","millones de Bs","493",0,493.376957
 "ypfb.ventas.2026","Venta de bienes de YPFB","millones de Bs","36.174",0,36174.285693
-"ypfb.ventas.2027","ypfb.ventas.2027","millones de Bs","67.289",0,67288.689588
-"tgn.2026","tgn.2026","millones de Bs","45.576",0,45576.14226
-"tgn.2027","tgn.2027","millones de Bs","56.893",0,56892.700411
-"tgn.var_real","tgn.var_real","%","12,8",1,12.7642316615626
-"tgn.previsiones.2026","tgn.previsiones.2026","millones de Bs","12.894",0,12893.886216
-"tgn.previsiones.2027","tgn.previsiones.2027","millones de Bs","20.276",0,20276.072
+"ypfb.ventas.2027","Venta de bienes de YPFB, 2027 (proyecto)","millones de Bs","67.289",0,67288.689588
+"tgn.2026","Tesoro General de la Nación (TGN), gasto consolidado, 2026 (presupuesto inicial)","millones de Bs","45.576",0,45576.14226
+"tgn.2027","Tesoro General de la Nación (TGN), gasto consolidado, 2027 (proyecto)","millones de Bs","56.893",0,56892.700411
+"tgn.var_real","Tesoro General de la Nación (TGN), gasto consolidado, variación real 2026-2027 (en bolivianos de 2026)","%","12,8",1,12.7642316615626
+"tgn.previsiones.2026","Previsiones del TGN sin destino publicado (reserva sin entidad asignada), 2026 (presupuesto inicial)","millones de Bs","12.894",0,12893.886216
+"tgn.previsiones.2027","Previsiones del TGN sin destino publicado (reserva sin entidad asignada), 2027 (proyecto)","millones de Bs","20.276",0,20276.072
 "tgn.previsiones.pct_2027","Peso de las previsiones en el gasto consolidado 2027","%","8,2",1,8.19543310339117
-"tgn.otros_gastos.2026","tgn.otros_gastos.2026","millones de Bs","1.299",0,1298.558121
-"tgn.otros_gastos.2027","tgn.otros_gastos.2027","millones de Bs","16.170",0,16169.83057
+"tgn.otros_gastos.2026","Otros gastos corrientes del TGN, 2026 (presupuesto inicial)","millones de Bs","1.299",0,1298.558121
+"tgn.otros_gastos.2027","Otros gastos corrientes del TGN, 2027 (proyecto)","millones de Bs","16.170",0,16169.83057
 "tgn.sueldos.2027","Sueldos presupuestados en el TGN, sin entidad (reserva)","millones de Bs","4.106",0,4106.24143
-"tgn.sueldos.2026","tgn.sueldos.2026","millones de Bs","2.314",0,2313.598772
+"tgn.sueldos.2026","Sueldos presupuestados en el TGN, sin entidad (reserva), 2026 (presupuesto inicial)","millones de Bs","2.314",0,2313.598772
 "tgn.intereses.2026","Intereses que paga el TGN (el resto, otras entidades)","millones de Bs","18.948",0,18948.384951
-"tgn.intereses.2027","tgn.intereses.2027","millones de Bs","21.108",0,21107.787704
+"tgn.intereses.2027","Intereses que paga el TGN (el resto, otras entidades), 2027 (proyecto)","millones de Bs","21.108",0,21107.787704
 "resto.2026","Todo el Estado menos YPFB y el TGN","millones de Bs","129.254",0,129253.974187
-"resto.2027","resto.2027","millones de Bs","127.769",0,127768.876062
-"resto.var_nominal","resto.var_nominal","%","-1,1",1,-1.14897676016632
-"resto.var_real","resto.var_real","%","-10,7",1,-10.7036827101773
+"resto.2027","Resto del Estado (sin YPFB ni el TGN), 2027 (proyecto)","millones de Bs","127.769",0,127768.876062
+"resto.var_nominal","Resto del Estado (sin YPFB ni el TGN), variación nominal 2026-2027","%","-1,1",1,-1.14897676016632
+"resto.var_real","Resto del Estado (sin YPFB ni el TGN), variación real 2026-2027 (en bolivianos de 2026)","%","-10,7",1,-10.7036827101773
 "resto.dif_real","Diferencia en bolivianos de 2026","millones de Bs","-13.835",0,-13834.935287271
 "resto.caida_nominal","La caída nominal del resto del Estado, en positivo (el artículo dice ""X % menos en bolivianos"")","%","1,1",1,1.14897676016632
 "resto.caida_real","La caída real del resto del Estado, en positivo (el artículo dice ""la caída es de"")","%","10,7",1,10.7036827101773
 "resto.perdida_real","Lo que pierde el resto del Estado, en bolivianos de 2026, en positivo","millones de Bs","13.835",0,13834.935287271
 "aumento.ypfb_tgn.pct","Parte del aumento nominal del gasto que se llevan YPFB y el TGN","%","105,2",1,105.17945650845
-"todo.economica.var_real","Con YPFB y el TGN","%","4,1",1,4.09930483975987
-"todo.economica.var_nominal","Con YPFB y el TGN","%","15,2",1,15.2379304576141
-"resto.social.2026","resto.social.2026","millones de Bs","60.489",0,60489.1992303692
-"resto.social.2027","resto.social.2027","millones de Bs","64.064",0,64064.3627260235
-"resto.social.var_real","resto.social.var_real","%","-4,3",1,-4.32663386846441
-"resto.social.var_nominal","resto.social.var_nominal","%","5,9",1,5.91041630760989
-"resto.economica.2026","resto.economica.2026","millones de Bs","42.080",0,42079.5937007298
-"resto.economica.2027","resto.economica.2027","millones de Bs","36.318",0,36318.2763954514
-"resto.economica.var_real","resto.economica.var_real","%","-22,0",1,-22.0338532996981
-"resto.economica.var_nominal","resto.economica.var_nominal","%","-13,7",1,-13.6914756027658
-"resto.administracion.2026","resto.administracion.2026","millones de Bs","10.926",0,10925.5398221706
-"resto.administracion.2027","resto.administracion.2027","millones de Bs","10.953",0,10952.5940674621
-"resto.administracion.var_real","resto.administracion.var_real","%","-9,4",1,-9.44207418517993
-"resto.administracion.var_nominal","resto.administracion.var_nominal","%","0,2",1,0.247623877005809
-"resto.orden.2026","resto.orden.2026","millones de Bs","11.969",0,11969.3447914583
-"resto.orden.2027","resto.orden.2027","millones de Bs","12.650",0,12649.9926766625
-"resto.orden.var_real","resto.orden.var_real","%","-4,5",1,-4.52882323057617
-"resto.orden.var_nominal","resto.orden.var_nominal","%","5,7",1,5.68659268375218
-"resto.ambiente.2026","resto.ambiente.2026","millones de Bs","2.894",0,2894.02061227224
-"resto.ambiente.2027","resto.ambiente.2027","millones de Bs","2.718",0,2717.97781540037
-"resto.ambiente.var_real","resto.ambiente.var_real","%","-15,2",1,-15.1607800530126
-"resto.ambiente.var_nominal","resto.ambiente.var_nominal","%","-6,1",1,-6.08298351868497
-"resto.salud.var_real","resto.salud.var_real","%","-5,9",1,-5.86097734411022
-"resto.salud.var_nominal","resto.salud.var_nominal","%","4,2",1,4.21189808006999
-"resto.educacion.var_real","resto.educacion.var_real","%","-5,5",1,-5.51366238446426
-"resto.educacion.var_nominal","resto.educacion.var_nominal","%","4,6",1,4.59637574039806
-"resto.proteccion.var_real","resto.proteccion.var_real","%","20,2",1,20.2436800121321
-"resto.proteccion.var_nominal","resto.proteccion.var_nominal","%","33,1",1,33.1097537734302
+"todo.economica.var_real","Todo el Estado (con YPFB y el TGN), políticas económicas (función asignada), variación real 2026-2027 (en bolivianos de 2026)","%","4,1",1,4.09930483975987
+"todo.economica.var_nominal","Todo el Estado (con YPFB y el TGN), políticas económicas (función asignada), variación nominal 2026-2027","%","15,2",1,15.2379304576141
+"resto.social.2026","Resto del Estado, políticas sociales (función asignada), 2026 (presupuesto inicial)","millones de Bs","60.489",0,60489.1992303692
+"resto.social.2027","Resto del Estado, políticas sociales (función asignada), 2027 (proyecto)","millones de Bs","64.064",0,64064.3627260235
+"resto.social.var_real","Resto del Estado, políticas sociales (función asignada), variación real 2026-2027 (en bolivianos de 2026)","%","-4,3",1,-4.32663386846441
+"resto.social.var_nominal","Resto del Estado, políticas sociales (función asignada), variación nominal 2026-2027","%","5,9",1,5.91041630760989
+"resto.economica.2026","Resto del Estado, políticas económicas (función asignada), 2026 (presupuesto inicial)","millones de Bs","42.080",0,42079.5937007298
+"resto.economica.2027","Resto del Estado, políticas económicas (función asignada), 2027 (proyecto)","millones de Bs","36.318",0,36318.2763954514
+"resto.economica.var_real","Resto del Estado, políticas económicas (función asignada), variación real 2026-2027 (en bolivianos de 2026)","%","-22,0",1,-22.0338532996981
+"resto.economica.var_nominal","Resto del Estado, políticas económicas (función asignada), variación nominal 2026-2027","%","-13,7",1,-13.6914756027658
+"resto.administracion.2026","Resto del Estado, administración del Estado (función asignada), 2026 (presupuesto inicial)","millones de Bs","10.926",0,10925.5398221706
+"resto.administracion.2027","Resto del Estado, administración del Estado (función asignada), 2027 (proyecto)","millones de Bs","10.953",0,10952.5940674621
+"resto.administracion.var_real","Resto del Estado, administración del Estado (función asignada), variación real 2026-2027 (en bolivianos de 2026)","%","-9,4",1,-9.44207418517993
+"resto.administracion.var_nominal","Resto del Estado, administración del Estado (función asignada), variación nominal 2026-2027","%","0,2",1,0.247623877005809
+"resto.orden.2026","Resto del Estado, orden, seguridad y justicia (función asignada), 2026 (presupuesto inicial)","millones de Bs","11.969",0,11969.3447914583
+"resto.orden.2027","Resto del Estado, orden, seguridad y justicia (función asignada), 2027 (proyecto)","millones de Bs","12.650",0,12649.9926766625
+"resto.orden.var_real","Resto del Estado, orden, seguridad y justicia (función asignada), variación real 2026-2027 (en bolivianos de 2026)","%","-4,5",1,-4.52882323057617
+"resto.orden.var_nominal","Resto del Estado, orden, seguridad y justicia (función asignada), variación nominal 2026-2027","%","5,7",1,5.68659268375218
+"resto.ambiente.2026","Resto del Estado, medio ambiente y bienes colectivos (función asignada), 2026 (presupuesto inicial)","millones de Bs","2.894",0,2894.02061227224
+"resto.ambiente.2027","Resto del Estado, medio ambiente y bienes colectivos (función asignada), 2027 (proyecto)","millones de Bs","2.718",0,2717.97781540037
+"resto.ambiente.var_real","Resto del Estado, medio ambiente y bienes colectivos (función asignada), variación real 2026-2027 (en bolivianos de 2026)","%","-15,2",1,-15.1607800530126
+"resto.ambiente.var_nominal","Resto del Estado, medio ambiente y bienes colectivos (función asignada), variación nominal 2026-2027","%","-6,1",1,-6.08298351868497
+"resto.salud.var_real","Resto del Estado, salud (finalidad 07, asignada), variación real 2026-2027 (en bolivianos de 2026)","%","-5,9",1,-5.86097734411022
+"resto.salud.var_nominal","Resto del Estado, salud (finalidad 07, asignada), variación nominal 2026-2027","%","4,2",1,4.21189808006999
+"resto.educacion.var_real","Resto del Estado, educación (finalidad 09, asignada), variación real 2026-2027 (en bolivianos de 2026)","%","-5,5",1,-5.51366238446426
+"resto.educacion.var_nominal","Resto del Estado, educación (finalidad 09, asignada), variación nominal 2026-2027","%","4,6",1,4.59637574039806
+"resto.proteccion.var_real","Resto del Estado, protección social (finalidad 10, asignada), variación real 2026-2027 (en bolivianos de 2026)","%","20,2",1,20.2436800121321
+"resto.proteccion.var_nominal","Resto del Estado, protección social (finalidad 10, asignada), variación nominal 2026-2027","%","33,1",1,33.1097537734302
 "resto.salud.caida_real","Caída real de salud (finalidad 07), en positivo","%","5,9",1,5.86097734411022
 "resto.educacion.caida_real","Caída real de educación (finalidad 09), en positivo","%","5,5",1,5.51366238446426
 "obras.2026","Formación bruta de capital fijo: construcciones, maquinaria y equipo, estudios","millones de Bs","25.536",0,25536.23875
-"obras.2027","obras.2027","millones de Bs","19.822",0,19822.478398
-"obras.var_real","obras.var_real","%","-29,9",1,-29.8781440511131
-"obras.var_nominal","obras.var_nominal","%","-22,4",1,-22.3751054645822
-"construcciones.2026","construcciones.2026","millones de Bs","17.092",0,17092.295132
-"construcciones.2027","construcciones.2027","millones de Bs","12.559",0,12558.616028
-"sueldos.2026","sueldos.2026","millones de Bs","61.751",0,61750.704153
-"sueldos.2027","sueldos.2027","millones de Bs","66.394",0,66393.8334
-"sueldos.var_nominal","sueldos.var_nominal","%","7,5",1,7.51915190391304
-"sueldos.var_real","sueldos.var_real","%","-2,9",1,-2.8733948474137
-"intereses.2026","intereses.2026","millones de Bs","19.938",0,19937.598087
-"intereses.2027","intereses.2027","millones de Bs","22.259",0,22258.519466
-"intereses_externos.usd.2026","intereses_externos.usd.2026","millones de USD","1.057",0,1057.38908922414
-"intereses_externos.usd.2027","intereses_externos.usd.2027","millones de USD","874",0,873.822090016639
-"intereses_externos.2026","intereses_externos.2026","millones de Bs","7.359",0,7359.428061
-"intereses_externos.2027","intereses_externos.2027","millones de Bs","10.503",0,10503.341522
-"corriente.pct_2027","corriente.pct_2027","%","91,0",1,90.9854471434707
-"empresas.transferencias.2026","empresas.transferencias.2026","millones de Bs","13.964",0,13964.228102
-"empresas.transferencias.2027","empresas.transferencias.2027","millones de Bs","2.664",0,2664.391306
+"obras.2027","Inversión de todo el Estado (formación bruta de capital fijo), 2027 (proyecto)","millones de Bs","19.822",0,19822.478398
+"obras.var_real","Inversión de todo el Estado (formación bruta de capital fijo), variación real 2026-2027 (en bolivianos de 2026)","%","-29,9",1,-29.8781440511131
+"obras.var_nominal","Inversión de todo el Estado (formación bruta de capital fijo), variación nominal 2026-2027","%","-22,4",1,-22.3751054645822
+"construcciones.2026","Construcciones (formación bruta de capital fijo), todo el Estado, 2026 (presupuesto inicial)","millones de Bs","17.092",0,17092.295132
+"construcciones.2027","Construcciones (formación bruta de capital fijo), todo el Estado, 2027 (proyecto)","millones de Bs","12.559",0,12558.616028
+"sueldos.2026","Sueldos y salarios, todo el Estado, 2026 (presupuesto inicial)","millones de Bs","61.751",0,61750.704153
+"sueldos.2027","Sueldos y salarios, todo el Estado, 2027 (proyecto)","millones de Bs","66.394",0,66393.8334
+"sueldos.var_nominal","Sueldos y salarios, todo el Estado, variación nominal 2026-2027","%","7,5",1,7.51915190391304
+"sueldos.var_real","Sueldos y salarios, todo el Estado, variación real 2026-2027 (en bolivianos de 2026)","%","-2,9",1,-2.8733948474137
+"intereses.2026","Intereses de la deuda, todo el Estado, 2026 (presupuesto inicial)","millones de Bs","19.938",0,19937.598087
+"intereses.2027","Intereses de la deuda, todo el Estado, 2027 (proyecto)","millones de Bs","22.259",0,22258.519466
+"intereses_externos.usd.2026","Intereses de la deuda externa en millones de dólares, al tipo de cambio de cada presupuesto, 2026 (presupuesto inicial)","millones de USD","1.057",0,1057.38908922414
+"intereses_externos.usd.2027","Intereses de la deuda externa en millones de dólares, al tipo de cambio de cada presupuesto, 2027 (proyecto)","millones de USD","874",0,873.822090016639
+"intereses_externos.2026","Intereses de la deuda externa, todo el Estado, 2026 (presupuesto inicial)","millones de Bs","7.359",0,7359.428061
+"intereses_externos.2027","Intereses de la deuda externa, todo el Estado, 2027 (proyecto)","millones de Bs","10.503",0,10503.341522
+"corriente.pct_2027","Gasto corriente como % del gasto consolidado 2027","%","91,0",1,90.9854471434707
+"empresas.transferencias.2026","Transferencias corrientes y de capital que reciben las empresas públicas del sector público, 2026 (presupuesto inicial)","millones de Bs","13.964",0,13964.228102
+"empresas.transferencias.2027","Transferencias corrientes y de capital que reciben las empresas públicas del sector público, 2027 (proyecto)","millones de Bs","2.664",0,2664.391306
 "empresas.transferencias.pct","Lo que reciben en 2027 como % de lo de 2026 (nominal)","%","19,1",1,19.0801187615834
-"emapa.2026","emapa.2026","millones de Bs","4.109",0,4108.626972
-"emapa.2027","emapa.2027","millones de Bs","1.470",0,1469.885861
-"emapa.var_real","emapa.var_real","%","-67,7",1,-67.6823868025176
-"emapa.dif_real","emapa.dif_real","millones de Bs","-2.781",0,-2780.81679946161
-"emapa.var_nominal","emapa.var_nominal","%","-64,2",1,-64.224402190387
-"emapa.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","64,2",1,64.224402190387
-"sedem.2026","sedem.2026","millones de Bs","3.933",0,3933.071689
-"sedem.2027","sedem.2027","millones de Bs","1.941",0,1941.455238
-"sedem.var_real","sedem.var_real","%","-55,4",1,-55.40892950025
-"sedem.dif_real","sedem.dif_real","millones de Bs","-2.179",0,-2179.2729193523
-"sedem.var_nominal","sedem.var_nominal","%","-50,6",1,-50.6376849567768
-"sedem.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","50,6",1,50.6376849567768
-"comibol.2026","comibol.2026","millones de Bs","5.752",0,5752.010559
-"comibol.2027","comibol.2027","millones de Bs","4.182",0,4182.347034
-"comibol.var_real","comibol.var_real","%","-34,3",1,-34.3170317658542
-"comibol.dif_real","comibol.dif_real","millones de Bs","-1.974",0,-1973.91929070732
-"comibol.var_nominal","comibol.var_nominal","%","-27,3",1,-27.2889541648006
-"comibol.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","27,3",1,27.2889541648006
-"mutun.2026","mutun.2026","millones de Bs","1.451",0,1450.806011
-"mutun.2027","mutun.2027","millones de Bs","401",0,401.273922
-"mutun.var_real","mutun.var_real","%","-75,0",1,-75.014734453196
-"mutun.dif_real","mutun.dif_real","millones de Bs","-1.088",0,-1088.31827658266
-"mutun.var_nominal","mutun.var_nominal","%","-72,3",1,-72.341311039688
-"mutun.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","72,3",1,72.341311039688
-"eba.2026","eba.2026","millones de Bs","891",0,891.359629
-"eba.2027","eba.2027","millones de Bs","476",0,476.470488
-"eba.var_real","eba.var_real","%","-51,7",1,-51.7124217525244
-"eba.dif_real","eba.dif_real","millones de Bs","-461",0,-460.943650680217
-"eba.var_nominal","eba.var_nominal","%","-46,5",1,-46.5456508800445
-"eba.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","46,5",1,46.5456508800445
-"abc.2026","abc.2026","millones de Bs","4.143",0,4142.580066
-"abc.2027","abc.2027","millones de Bs","2.563",0,2562.872982
-"abc.var_real","abc.var_real","%","-44,1",1,-44.1132891007
-"abc.dif_real","abc.dif_real","millones de Bs","-1.827",0,-1827.42832074255
-"abc.var_nominal","abc.var_nominal","%","-38,1",1,-38.1334110344749
-"abc.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","38,1",1,38.1334110344749
+"emapa.2026","Empresa de Apoyo a la Producción de Alimentos (EMAPA), 2026 (presupuesto inicial)","millones de Bs","4.109",0,4108.626972
+"emapa.2027","Empresa de Apoyo a la Producción de Alimentos (EMAPA), 2027 (proyecto)","millones de Bs","1.470",0,1469.885861
+"emapa.var_real","Empresa de Apoyo a la Producción de Alimentos (EMAPA), variación real 2026-2027 (en bolivianos de 2026)","%","-67,7",1,-67.6823868025176
+"emapa.dif_real","Empresa de Apoyo a la Producción de Alimentos (EMAPA), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-2.781",0,-2780.81679946161
+"emapa.var_nominal","Empresa de Apoyo a la Producción de Alimentos (EMAPA), variación nominal 2026-2027","%","-64,2",1,-64.224402190387
+"emapa.caida_nominal","Empresa de Apoyo a la Producción de Alimentos (EMAPA), caída nominal 2026-2027, en positivo","%","64,2",1,64.224402190387
+"sedem.2026","Servicio de Desarrollo de las Empresas Públicas Productivas (SEDEM), 2026 (presupuesto inicial)","millones de Bs","3.933",0,3933.071689
+"sedem.2027","Servicio de Desarrollo de las Empresas Públicas Productivas (SEDEM), 2027 (proyecto)","millones de Bs","1.941",0,1941.455238
+"sedem.var_real","Servicio de Desarrollo de las Empresas Públicas Productivas (SEDEM), variación real 2026-2027 (en bolivianos de 2026)","%","-55,4",1,-55.40892950025
+"sedem.dif_real","Servicio de Desarrollo de las Empresas Públicas Productivas (SEDEM), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-2.179",0,-2179.2729193523
+"sedem.var_nominal","Servicio de Desarrollo de las Empresas Públicas Productivas (SEDEM), variación nominal 2026-2027","%","-50,6",1,-50.6376849567768
+"sedem.caida_nominal","Servicio de Desarrollo de las Empresas Públicas Productivas (SEDEM), caída nominal 2026-2027, en positivo","%","50,6",1,50.6376849567768
+"comibol.2026","Corporación Minera de Bolivia (COMIBOL), 2026 (presupuesto inicial)","millones de Bs","5.752",0,5752.010559
+"comibol.2027","Corporación Minera de Bolivia (COMIBOL), 2027 (proyecto)","millones de Bs","4.182",0,4182.347034
+"comibol.var_real","Corporación Minera de Bolivia (COMIBOL), variación real 2026-2027 (en bolivianos de 2026)","%","-34,3",1,-34.3170317658542
+"comibol.dif_real","Corporación Minera de Bolivia (COMIBOL), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-1.974",0,-1973.91929070732
+"comibol.var_nominal","Corporación Minera de Bolivia (COMIBOL), variación nominal 2026-2027","%","-27,3",1,-27.2889541648006
+"comibol.caida_nominal","Corporación Minera de Bolivia (COMIBOL), caída nominal 2026-2027, en positivo","%","27,3",1,27.2889541648006
+"mutun.2026","Empresa Siderúrgica del Mutún, 2026 (presupuesto inicial)","millones de Bs","1.451",0,1450.806011
+"mutun.2027","Empresa Siderúrgica del Mutún, 2027 (proyecto)","millones de Bs","401",0,401.273922
+"mutun.var_real","Empresa Siderúrgica del Mutún, variación real 2026-2027 (en bolivianos de 2026)","%","-75,0",1,-75.014734453196
+"mutun.dif_real","Empresa Siderúrgica del Mutún, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-1.088",0,-1088.31827658266
+"mutun.var_nominal","Empresa Siderúrgica del Mutún, variación nominal 2026-2027","%","-72,3",1,-72.341311039688
+"mutun.caida_nominal","Empresa Siderúrgica del Mutún, caída nominal 2026-2027, en positivo","%","72,3",1,72.341311039688
+"eba.2026","Empresa Boliviana de Alimentos y Derivados, 2026 (presupuesto inicial)","millones de Bs","891",0,891.359629
+"eba.2027","Empresa Boliviana de Alimentos y Derivados, 2027 (proyecto)","millones de Bs","476",0,476.470488
+"eba.var_real","Empresa Boliviana de Alimentos y Derivados, variación real 2026-2027 (en bolivianos de 2026)","%","-51,7",1,-51.7124217525244
+"eba.dif_real","Empresa Boliviana de Alimentos y Derivados, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-461",0,-460.943650680217
+"eba.var_nominal","Empresa Boliviana de Alimentos y Derivados, variación nominal 2026-2027","%","-46,5",1,-46.5456508800445
+"eba.caida_nominal","Empresa Boliviana de Alimentos y Derivados, caída nominal 2026-2027, en positivo","%","46,5",1,46.5456508800445
+"abc.2026","Administradora Boliviana de Carreteras (ABC), 2026 (presupuesto inicial)","millones de Bs","4.143",0,4142.580066
+"abc.2027","Administradora Boliviana de Carreteras (ABC), 2027 (proyecto)","millones de Bs","2.563",0,2562.872982
+"abc.var_real","Administradora Boliviana de Carreteras (ABC), variación real 2026-2027 (en bolivianos de 2026)","%","-44,1",1,-44.1132891007
+"abc.dif_real","Administradora Boliviana de Carreteras (ABC), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-1.827",0,-1827.42832074255
+"abc.var_nominal","Administradora Boliviana de Carreteras (ABC), variación nominal 2026-2027","%","-38,1",1,-38.1334110344749
+"abc.caida_nominal","Administradora Boliviana de Carreteras (ABC), caída nominal 2026-2027, en positivo","%","38,1",1,38.1334110344749
 "produccion.2026","Ministerio de Desarrollo Productivo, Rural y Agua con los que absorbe (Desarrollo Rural y Tierras, Medio Ambiente y Agua)","millones de Bs","3.630",0,3629.593613
-"produccion.2027","produccion.2027","millones de Bs","1.846",0,1845.556126
-"produccion.var_real","produccion.var_real","%","-54,1",1,-54.0673359994773
-"produccion.dif_real","produccion.dif_real","millones de Bs","-1.962",0,-1962.42457415628
-"produccion.var_nominal","produccion.var_nominal","%","-49,2",1,-49.1525409514214
-"produccion.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","49,2",1,49.1525409514214
-"minsalud.2026","minsalud.2026","millones de Bs","4.461",0,4461.09204
-"minsalud.2027","minsalud.2027","millones de Bs","4.417",0,4417.264334
-"minsalud.var_real","minsalud.var_real","%","-10,6",1,-10.5532461045828
-"minsalud.dif_real","minsalud.dif_real","millones de Bs","-471",0,-470.790021933153
-"minsalud.var_nominal","minsalud.var_nominal","%","-1,0",1,-0.98244343777314
-"minsalud.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","1,0",1,0.98244343777314
-"cns.2026","cns.2026","millones de Bs","5.411",0,5410.953814
-"cns.2027","cns.2027","millones de Bs","5.413",0,5412.588641
-"cns.var_real","cns.var_real","%","-9,6",1,-9.63847038220166
-"cns.dif_real","cns.dif_real","millones de Bs","-522",0,-521.533180757001
-"cns.var_nominal","cns.var_nominal","%","0,0",1,0.0302132869027583
-"cns.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-0,0",1,-0.0302132869027583
-"defensa.2026","defensa.2026","millones de Bs","3.648",0,3648.274005
-"defensa.2027","defensa.2027","millones de Bs","3.663",0,3662.518495
-"defensa.var_real","defensa.var_real","%","-9,3",1,-9.31305814666768
-"defensa.dif_real","defensa.dif_real","millones de Bs","-340",0,-339.765879435412
-"defensa.var_nominal","defensa.var_nominal","%","0,4",1,0.390444631638887
-"defensa.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-0,4",1,-0.390444631638887
-"sin.2026","sin.2026","millones de Bs","878",0,877.966725
-"sin.2027","sin.2027","millones de Bs","514",0,513.819625
-"sin.var_real","sin.var_real","%","-47,1",1,-47.1329581273488
-"sin.dif_real","sin.dif_real","millones de Bs","-414",0,-413.811688866305
-"sin.var_nominal","sin.var_nominal","%","-41,5",1,-41.4761846469751
-"sin.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","41,5",1,41.4761846469751
-"boa.2026","boa.2026","millones de Bs","3.651",0,3651.374209
-"boa.2027","boa.2027","millones de Bs","5.269",0,5268.956538
-"boa.var_real","boa.var_real","%","30,4",1,30.3528862543021
-"boa.dif_real","boa.dif_real","millones de Bs","1.108",0,1108.29746037669
-"boa.var_nominal","boa.var_nominal","%","44,3",1,44.3006450835125
-"boa.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-44,3",1,-44.3006450835125
-"vinto.2026","vinto.2026","millones de Bs","2.528",0,2527.948116
-"vinto.2027","vinto.2027","millones de Bs","3.707",0,3707.37581
-"vinto.var_real","vinto.var_real","%","32,5",1,32.4801572257843
-"vinto.dif_real","vinto.dif_real","millones de Bs","821",0,821.081522663053
-"vinto.var_nominal","vinto.var_nominal","%","46,7",1,46.6555340489433
-"vinto.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-46,7",1,-46.6555340489433
-"obras_publicas.2026","obras_publicas.2026","millones de Bs","761",0,761.36818
-"obras_publicas.2027","obras_publicas.2027","millones de Bs","1.742",0,1741.625329
-"obras_publicas.var_real","obras_publicas.var_real","%","106,6",1,106.639046394453
-"obras_publicas.dif_real","obras_publicas.dif_real","millones de Bs","812",0,811.9157667028
-"obras_publicas.var_nominal","obras_publicas.var_nominal","%","128,7",1,128.749424358659
-"obras_publicas.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-128,7",1,-128.749424358659
-"cancilleria.2026","cancilleria.2026","millones de Bs","443",0,442.85473
-"cancilleria.2027","cancilleria.2027","millones de Bs","567",0,566.592582
-"cancilleria.var_real","cancilleria.var_real","%","15,6",1,15.5744873744128
-"cancilleria.dif_real","cancilleria.dif_real","millones de Bs","69",0,68.9723540108401
-"cancilleria.var_nominal","cancilleria.var_nominal","%","27,9",1,27.940957523475
-"cancilleria.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-27,9",1,-27.940957523475
-"gestora.2026","gestora.2026","millones de Bs","501",0,501.208447
-"gestora.2027","gestora.2027","millones de Bs","1.776",0,1775.858204
-"gestora.var_real","gestora.var_real","%","220,1",1,220.068020127801
-"gestora.dif_real","gestora.dif_real","millones de Bs","1.103",0,1102.9995060262
-"gestora.var_nominal","gestora.var_nominal","%","254,3",1,254.315298281475
-"gestora.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-254,3",1,-254.315298281475
-"fps.2026","fps.2026","millones de Bs","382",0,381.870073
-"fps.2027","fps.2027","millones de Bs","771",0,770.725976
-"fps.var_real","fps.var_real","%","82,3",1,82.3210239575227
-"fps.dif_real","fps.dif_real","millones de Bs","314",0,314.359354280939
-"fps.var_nominal","fps.var_nominal","%","101,8",1,101.829373520978
-"fps.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-101,8",1,-101.829373520978
-"ylb.2026","ylb.2026","millones de Bs","539",0,538.574718
-"ylb.2027","ylb.2027","millones de Bs","944",0,943.746488
-"ylb.var_real","ylb.var_real","%","58,3",1,58.2930200018278
-"ylb.dif_real","ylb.dif_real","millones de Bs","314",0,313.951468088528
-"ylb.var_nominal","ylb.var_nominal","%","75,2",1,75.2303731420234
-"ylb.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-75,2",1,-75.2303731420234
-"gam_la_paz.2026","gam_la_paz.2026","millones de Bs","1.379",0,1378.57481
-"gam_la_paz.2027","gam_la_paz.2027","millones de Bs","2.136",0,2135.839724
-"gam_la_paz.var_real","gam_la_paz.var_real","%","40,0",1,39.9557352489111
-"gam_la_paz.dif_real","gam_la_paz.dif_real","millones de Bs","551",0,550.819701291779
-"gam_la_paz.var_nominal","gam_la_paz.var_nominal","%","54,9",1,54.9309989205446
-"gam_la_paz.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","-54,9",1,-54.9309989205446
-"gam_santa_cruz.2026","gam_santa_cruz.2026","millones de Bs","4.311",0,4311.189295
-"gam_santa_cruz.2027","gam_santa_cruz.2027","millones de Bs","3.831",0,3831.061697
-"gam_santa_cruz.var_real","gam_santa_cruz.var_real","%","-19,7",1,-19.7260870782508
-"gam_santa_cruz.dif_real","gam_santa_cruz.dif_real","millones de Bs","-850",0,-850.428954439928
-"gam_santa_cruz.var_nominal","gam_santa_cruz.var_nominal","%","-11,1",1,-11.1367783956237
-"gam_santa_cruz.caida_nominal","La variación nominal en positivo (el artículo dice ""X % menos"")","%","11,1",1,11.1367783956237
+"produccion.2027","Ministerio de Producción Sostenible, Medio Ambiente y Agua, con los que absorbe, 2027 (proyecto)","millones de Bs","1.846",0,1845.556126
+"produccion.var_real","Ministerio de Producción Sostenible, Medio Ambiente y Agua, con los que absorbe, variación real 2026-2027 (en bolivianos de 2026)","%","-54,1",1,-54.0673359994773
+"produccion.dif_real","Ministerio de Producción Sostenible, Medio Ambiente y Agua, con los que absorbe, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-1.962",0,-1962.42457415628
+"produccion.var_nominal","Ministerio de Producción Sostenible, Medio Ambiente y Agua, con los que absorbe, variación nominal 2026-2027","%","-49,2",1,-49.1525409514214
+"produccion.caida_nominal","Ministerio de Producción Sostenible, Medio Ambiente y Agua, con los que absorbe, caída nominal 2026-2027, en positivo","%","49,2",1,49.1525409514214
+"minsalud.2026","Ministerio de Salud y Deportes, 2026 (presupuesto inicial)","millones de Bs","4.461",0,4461.09204
+"minsalud.2027","Ministerio de Salud y Deportes, 2027 (proyecto)","millones de Bs","4.417",0,4417.264334
+"minsalud.var_real","Ministerio de Salud y Deportes, variación real 2026-2027 (en bolivianos de 2026)","%","-10,6",1,-10.5532461045828
+"minsalud.dif_real","Ministerio de Salud y Deportes, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-471",0,-470.790021933153
+"minsalud.var_nominal","Ministerio de Salud y Deportes, variación nominal 2026-2027","%","-1,0",1,-0.98244343777314
+"minsalud.caida_nominal","Ministerio de Salud y Deportes, caída nominal 2026-2027, en positivo","%","1,0",1,0.98244343777314
+"cns.2026","Caja Nacional de Salud, 2026 (presupuesto inicial)","millones de Bs","5.411",0,5410.953814
+"cns.2027","Caja Nacional de Salud, 2027 (proyecto)","millones de Bs","5.413",0,5412.588641
+"cns.var_real","Caja Nacional de Salud, variación real 2026-2027 (en bolivianos de 2026)","%","-9,6",1,-9.63847038220166
+"cns.dif_real","Caja Nacional de Salud, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-522",0,-521.533180757001
+"cns.var_nominal","Caja Nacional de Salud, variación nominal 2026-2027","%","0,0",1,0.0302132869027583
+"cns.caida_nominal","Caja Nacional de Salud, caída nominal 2026-2027, en positivo","%","-0,0",1,-0.0302132869027583
+"defensa.2026","Ministerio de Defensa, 2026 (presupuesto inicial)","millones de Bs","3.648",0,3648.274005
+"defensa.2027","Ministerio de Defensa, 2027 (proyecto)","millones de Bs","3.663",0,3662.518495
+"defensa.var_real","Ministerio de Defensa, variación real 2026-2027 (en bolivianos de 2026)","%","-9,3",1,-9.31305814666768
+"defensa.dif_real","Ministerio de Defensa, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-340",0,-339.765879435412
+"defensa.var_nominal","Ministerio de Defensa, variación nominal 2026-2027","%","0,4",1,0.390444631638887
+"defensa.caida_nominal","Ministerio de Defensa, caída nominal 2026-2027, en positivo","%","-0,4",1,-0.390444631638887
+"sin.2026","Servicio de Impuestos Nacionales, 2026 (presupuesto inicial)","millones de Bs","878",0,877.966725
+"sin.2027","Servicio de Impuestos Nacionales, 2027 (proyecto)","millones de Bs","514",0,513.819625
+"sin.var_real","Servicio de Impuestos Nacionales, variación real 2026-2027 (en bolivianos de 2026)","%","-47,1",1,-47.1329581273488
+"sin.dif_real","Servicio de Impuestos Nacionales, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-414",0,-413.811688866305
+"sin.var_nominal","Servicio de Impuestos Nacionales, variación nominal 2026-2027","%","-41,5",1,-41.4761846469751
+"sin.caida_nominal","Servicio de Impuestos Nacionales, caída nominal 2026-2027, en positivo","%","41,5",1,41.4761846469751
+"boa.2026","Boliviana de Aviación (BoA), 2026 (presupuesto inicial)","millones de Bs","3.651",0,3651.374209
+"boa.2027","Boliviana de Aviación (BoA), 2027 (proyecto)","millones de Bs","5.269",0,5268.956538
+"boa.var_real","Boliviana de Aviación (BoA), variación real 2026-2027 (en bolivianos de 2026)","%","30,4",1,30.3528862543021
+"boa.dif_real","Boliviana de Aviación (BoA), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","1.108",0,1108.29746037669
+"boa.var_nominal","Boliviana de Aviación (BoA), variación nominal 2026-2027","%","44,3",1,44.3006450835125
+"boa.caida_nominal","Boliviana de Aviación (BoA), caída nominal 2026-2027, en positivo","%","-44,3",1,-44.3006450835125
+"vinto.2026","Empresa Metalúrgica Vinto, 2026 (presupuesto inicial)","millones de Bs","2.528",0,2527.948116
+"vinto.2027","Empresa Metalúrgica Vinto, 2027 (proyecto)","millones de Bs","3.707",0,3707.37581
+"vinto.var_real","Empresa Metalúrgica Vinto, variación real 2026-2027 (en bolivianos de 2026)","%","32,5",1,32.4801572257843
+"vinto.dif_real","Empresa Metalúrgica Vinto, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","821",0,821.081522663053
+"vinto.var_nominal","Empresa Metalúrgica Vinto, variación nominal 2026-2027","%","46,7",1,46.6555340489433
+"vinto.caida_nominal","Empresa Metalúrgica Vinto, caída nominal 2026-2027, en positivo","%","-46,7",1,-46.6555340489433
+"obras_publicas.2026","Ministerio de Obras Públicas, Servicios y Vivienda, 2026 (presupuesto inicial)","millones de Bs","761",0,761.36818
+"obras_publicas.2027","Ministerio de Obras Públicas, Servicios y Vivienda, 2027 (proyecto)","millones de Bs","1.742",0,1741.625329
+"obras_publicas.var_real","Ministerio de Obras Públicas, Servicios y Vivienda, variación real 2026-2027 (en bolivianos de 2026)","%","106,6",1,106.639046394453
+"obras_publicas.dif_real","Ministerio de Obras Públicas, Servicios y Vivienda, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","812",0,811.9157667028
+"obras_publicas.var_nominal","Ministerio de Obras Públicas, Servicios y Vivienda, variación nominal 2026-2027","%","128,7",1,128.749424358659
+"obras_publicas.caida_nominal","Ministerio de Obras Públicas, Servicios y Vivienda, caída nominal 2026-2027, en positivo","%","-128,7",1,-128.749424358659
+"cancilleria.2026","Ministerio de Relaciones Exteriores (con Culturas y Turismo), 2026 (presupuesto inicial)","millones de Bs","443",0,442.85473
+"cancilleria.2027","Ministerio de Relaciones Exteriores (con Culturas y Turismo), 2027 (proyecto)","millones de Bs","567",0,566.592582
+"cancilleria.var_real","Ministerio de Relaciones Exteriores (con Culturas y Turismo), variación real 2026-2027 (en bolivianos de 2026)","%","15,6",1,15.5744873744128
+"cancilleria.dif_real","Ministerio de Relaciones Exteriores (con Culturas y Turismo), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","69",0,68.9723540108401
+"cancilleria.var_nominal","Ministerio de Relaciones Exteriores (con Culturas y Turismo), variación nominal 2026-2027","%","27,9",1,27.940957523475
+"cancilleria.caida_nominal","Ministerio de Relaciones Exteriores (con Culturas y Turismo), caída nominal 2026-2027, en positivo","%","-27,9",1,-27.940957523475
+"gestora.2026","Gestora Pública de la Seguridad Social de Largo Plazo, 2026 (presupuesto inicial)","millones de Bs","501",0,501.208447
+"gestora.2027","Gestora Pública de la Seguridad Social de Largo Plazo, 2027 (proyecto)","millones de Bs","1.776",0,1775.858204
+"gestora.var_real","Gestora Pública de la Seguridad Social de Largo Plazo, variación real 2026-2027 (en bolivianos de 2026)","%","220,1",1,220.068020127801
+"gestora.dif_real","Gestora Pública de la Seguridad Social de Largo Plazo, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","1.103",0,1102.9995060262
+"gestora.var_nominal","Gestora Pública de la Seguridad Social de Largo Plazo, variación nominal 2026-2027","%","254,3",1,254.315298281475
+"gestora.caida_nominal","Gestora Pública de la Seguridad Social de Largo Plazo, caída nominal 2026-2027, en positivo","%","-254,3",1,-254.315298281475
+"fps.2026","Fondo Nacional de Inversión Productiva y Social (FPS), 2026 (presupuesto inicial)","millones de Bs","382",0,381.870073
+"fps.2027","Fondo Nacional de Inversión Productiva y Social (FPS), 2027 (proyecto)","millones de Bs","771",0,770.725976
+"fps.var_real","Fondo Nacional de Inversión Productiva y Social (FPS), variación real 2026-2027 (en bolivianos de 2026)","%","82,3",1,82.3210239575227
+"fps.dif_real","Fondo Nacional de Inversión Productiva y Social (FPS), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","314",0,314.359354280939
+"fps.var_nominal","Fondo Nacional de Inversión Productiva y Social (FPS), variación nominal 2026-2027","%","101,8",1,101.829373520978
+"fps.caida_nominal","Fondo Nacional de Inversión Productiva y Social (FPS), caída nominal 2026-2027, en positivo","%","-101,8",1,-101.829373520978
+"ylb.2026","Yacimientos de Litio Bolivianos (YLB), 2026 (presupuesto inicial)","millones de Bs","539",0,538.574718
+"ylb.2027","Yacimientos de Litio Bolivianos (YLB), 2027 (proyecto)","millones de Bs","944",0,943.746488
+"ylb.var_real","Yacimientos de Litio Bolivianos (YLB), variación real 2026-2027 (en bolivianos de 2026)","%","58,3",1,58.2930200018278
+"ylb.dif_real","Yacimientos de Litio Bolivianos (YLB), diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","314",0,313.951468088528
+"ylb.var_nominal","Yacimientos de Litio Bolivianos (YLB), variación nominal 2026-2027","%","75,2",1,75.2303731420234
+"ylb.caida_nominal","Yacimientos de Litio Bolivianos (YLB), caída nominal 2026-2027, en positivo","%","-75,2",1,-75.2303731420234
+"gam_la_paz.2026","Gobierno Autónomo Municipal de La Paz, 2026 (presupuesto inicial)","millones de Bs","1.379",0,1378.57481
+"gam_la_paz.2027","Gobierno Autónomo Municipal de La Paz, 2027 (proyecto)","millones de Bs","2.136",0,2135.839724
+"gam_la_paz.var_real","Gobierno Autónomo Municipal de La Paz, variación real 2026-2027 (en bolivianos de 2026)","%","40,0",1,39.9557352489111
+"gam_la_paz.dif_real","Gobierno Autónomo Municipal de La Paz, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","551",0,550.819701291779
+"gam_la_paz.var_nominal","Gobierno Autónomo Municipal de La Paz, variación nominal 2026-2027","%","54,9",1,54.9309989205446
+"gam_la_paz.caida_nominal","Gobierno Autónomo Municipal de La Paz, caída nominal 2026-2027, en positivo","%","-54,9",1,-54.9309989205446
+"gam_santa_cruz.2026","Gobierno Autónomo Municipal de Santa Cruz de la Sierra, 2026 (presupuesto inicial)","millones de Bs","4.311",0,4311.189295
+"gam_santa_cruz.2027","Gobierno Autónomo Municipal de Santa Cruz de la Sierra, 2027 (proyecto)","millones de Bs","3.831",0,3831.061697
+"gam_santa_cruz.var_real","Gobierno Autónomo Municipal de Santa Cruz de la Sierra, variación real 2026-2027 (en bolivianos de 2026)","%","-19,7",1,-19.7260870782508
+"gam_santa_cruz.dif_real","Gobierno Autónomo Municipal de Santa Cruz de la Sierra, diferencia real 2027-2026 (en bolivianos de 2026)","millones de Bs","-850",0,-850.428954439928
+"gam_santa_cruz.var_nominal","Gobierno Autónomo Municipal de Santa Cruz de la Sierra, variación nominal 2026-2027","%","-11,1",1,-11.1367783956237
+"gam_santa_cruz.caida_nominal","Gobierno Autónomo Municipal de Santa Cruz de la Sierra, caída nominal 2026-2027, en positivo","%","11,1",1,11.1367783956237
 "abc.inversion.2026","Formación bruta de capital fijo de la ABC","millones de Bs","3.872",0,3872.426976
-"abc.inversion.2027","abc.inversion.2027","millones de Bs","2.223",0,2223.459586
+"abc.inversion.2027","Formación bruta de capital fijo de la ABC, 2027 (proyecto)","millones de Bs","2.223",0,2223.459586
 "abc.inversion.perdida","Lo que pierde de inversión la ABC, nominal, en positivo","millones de Bs","1.649",0,1648.96739
-"obras_publicas.inversion.2026","obras_publicas.inversion.2026","millones de Bs","613",0,612.941112
-"obras_publicas.inversion.2027","obras_publicas.inversion.2027","millones de Bs","1.598",0,1597.699589
+"obras_publicas.inversion.2026","Inversión (formación bruta de capital fijo) del Ministerio de Obras Públicas, 2026 (presupuesto inicial)","millones de Bs","613",0,612.941112
+"obras_publicas.inversion.2027","Inversión (formación bruta de capital fijo) del Ministerio de Obras Públicas, 2027 (proyecto)","millones de Bs","1.598",0,1597.699589
 "sector_obras.inversion.2026","Ministerio de Obras Públicas + ABC + Agencia Estatal de Vivienda","millones de Bs","4.487",0,4486.647588
-"sector_obras.inversion.2027","sector_obras.inversion.2027","millones de Bs","3.824",0,3824.339425
+"sector_obras.inversion.2027","Inversión (formación bruta de capital fijo) del Ministerio de Obras Públicas, la ABC y la Agencia Estatal de Vivienda, 2027 (proyecto)","millones de Bs","3.824",0,3824.339425
 "sector_obras.inversion.caida_nominal","En positivo (el artículo dice ""invierten X % menos bolivianos"")","%","14,8",1,14.7617603123412
 "sector_obras.inversion.caida_real","Caída real, en positivo (el artículo dice ""invierten X % menos"")","%","23,0",1,23.0006868223498
 "gestora.transferencias.2027","Transferencias al sector privado de la Gestora en 2027 (nuevas)","millones de Bs","1.264",0,1264.3315
-"municipios.n","Gobiernos municipales y autonomías indígenas con gasto en los dos años","","343,000",3,343
-"municipios.tc.con_2026","Municipios que recibían transferencias de capital en 2026","","211,000",3,211
-"municipios.tc.2026","municipios.tc.2026","millones de Bs","1.115",0,1115.464204
-"municipios.tc.2027","municipios.tc.2027","millones de Bs","379",0,378.925305
+"municipios.n","Gobiernos municipales y autonomías indígenas con gasto en los dos años","número","343",0,343
+"municipios.tc.con_2026","Municipios que recibían transferencias de capital en 2026","número","211",0,211
+"municipios.tc.2026","Transferencias de capital que reciben los municipios del sector público, 2026 (presupuesto inicial)","millones de Bs","1.115",0,1115.464204
+"municipios.tc.2027","Transferencias de capital que reciben los municipios del sector público, 2027 (proyecto)","millones de Bs","379",0,378.925305
 "presidencia.tc.2026","Transferencias de capital del Ministerio de la Presidencia a otras entidades públicas","millones de Bs","851",0,851.261284
-"presidencia.tc.2027","presidencia.tc.2027","millones de Bs","0",0,0
-"planificacion.tc.2026","planificacion.tc.2026","millones de Bs","124",0,123.997074
-"planificacion.tc.2027","planificacion.tc.2027","millones de Bs","0",0,0
+"presidencia.tc.2027","Transferencias de capital del Ministerio de la Presidencia a otras entidades públicas, 2027 (proyecto)","millones de Bs","0",0,0
+"planificacion.tc.2026","Transferencias de capital del Ministerio de Planificación del Desarrollo a otras entidades públicas, 2026 (presupuesto inicial)","millones de Bs","124",0,123.997074
+"planificacion.tc.2027","Transferencias de capital del Ministerio de Planificación del Desarrollo a otras entidades públicas, 2027 (proyecto)","millones de Bs","0",0,0
 "agua.tc.2026","Ministerio de Medio Ambiente y Agua","millones de Bs","362",0,362.113418
 "agua.tc.2027","El ministerio productivo, que lo absorbe","millones de Bs","228",0,227.756751
-"municipios.dep25.n","municipios.dep25.n","","55,000",3,55
-"municipios.dep25.pierden","municipios.dep25.pierden","","49,000",3,49
-"municipios.dep25.mediana_real","municipios.dep25.mediana_real","%","-28,8",1,-28.752574060427
-"municipios.dep25.mediana_caida_real","En positivo (el artículo dice ""caída mediana de"")","%","28,8",1,28.752574060427
-"municipios.dep0.n","municipios.dep0.n","","132,000",3,132
-"municipios.dep0.pierden","municipios.dep0.pierden","","53,000",3,53
-"municipios.dep0.mediana_real","municipios.dep0.mediana_real","%","3,7",1,3.71822617051271
-"municipios.dep0.mediana_caida_real","En positivo (el artículo dice ""caída mediana de"")","%","-3,7",1,-3.71822617051271
-"situacion.entidades","Entidades con presupuesto en los dos años, sin YPFB ni el Tesoro","","571,000",3,571
-"situacion.menos_bolivianos","situacion.menos_bolivianos","","230,000",3,230
-"situacion.bajo_inflacion","situacion.bajo_inflacion","","141,000",3,141
-"situacion.sobre_inflacion","situacion.sobre_inflacion","","200,000",3,200
-"gobernaciones.var_real","gobernaciones.var_real","%","5,5",1,5.53612156490875
-"gobernaciones.var_nominal","gobernaciones.var_nominal","%","16,8",1,16.828486572354
-"gobernaciones.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","-5,5",1,-5.53612156490875
-"gobernaciones.2027","gobernaciones.2027","millones de Bs","10.003",0,10002.834691
-"gobernaciones.2026","gobernaciones.2026","millones de Bs","8.562",0,8561.982599
-"municipios.var_real","municipios.var_real","%","-4,5",1,-4.54349934198626
-"municipios.var_nominal","municipios.var_nominal","%","5,7",1,5.67034622842122
-"municipios.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","4,5",1,4.54349934198626
-"municipios.2027","municipios.2027","millones de Bs","20.429",0,20429.169425
-"municipios.2026","municipios.2026","millones de Bs","19.333",0,19332.925607
-"universidades.var_real","universidades.var_real","%","-6,4",1,-6.42226122562762
-"universidades.var_nominal","universidades.var_nominal","%","3,6",1,3.59055682323022
-"universidades.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","6,4",1,6.42226122562762
-"universidades.2027","universidades.2027","millones de Bs","6.724",0,6724.185071
-"universidades.2026","universidades.2026","millones de Bs","6.491",0,6491.117798
-"cajas.var_real","cajas.var_real","%","-9,9",1,-9.91171628016343
-"cajas.var_nominal","cajas.var_nominal","%","-0,3",1,-0.272269922140911
-"cajas.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","9,9",1,9.91171628016343
-"cajas.2027","cajas.2027","millones de Bs","8.911",0,8911.294065
-"cajas.2026","cajas.2026","millones de Bs","8.936",0,8935.623079
-"ministerios.var_real","ministerios.var_real","%","-12,7",1,-12.6784383610687
-"ministerios.var_nominal","ministerios.var_nominal","%","-3,3",1,-3.33503126570307
-"ministerios.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","12,7",1,12.6784383610687
-"ministerios.2027","ministerios.2027","millones de Bs","21.753",0,21752.974055
-"ministerios.2026","ministerios.2026","millones de Bs","22.503",0,22503.471878
-"descentralizadas.var_real","descentralizadas.var_real","%","-16,2",1,-16.2274628986341
-"descentralizadas.var_nominal","descentralizadas.var_nominal","%","-7,3",1,-7.26380142878801
-"descentralizadas.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","16,2",1,16.2274628986341
-"descentralizadas.2027","descentralizadas.2027","millones de Bs","34.742",0,34742.28168
-"descentralizadas.2026","descentralizadas.2026","millones de Bs","37.464",0,37463.560309
-"otras_empresas.var_real","otras_empresas.var_real","%","-12,3",1,-12.3068952277289
-"otras_empresas.var_nominal","otras_empresas.var_nominal","%","-2,9",1,-2.92373301709593
-"otras_empresas.caida_real","La caída real, en positivo (el artículo dice ""pierden"")","%","12,3",1,12.3068952277289
-"otras_empresas.2027","otras_empresas.2027","millones de Bs","25.206",0,25206.137075
-"otras_empresas.2026","otras_empresas.2026","millones de Bs","25.965",0,25965.292917
-"ypfb.peso_2026","ypfb.peso_2026","%","20,1",1,20.0718531937675
-"ypfb.peso_2027","ypfb.peso_2027","%","25,4",1,25.3612042435426
-"tgn.peso_2026","tgn.peso_2026","%","20,8",1,20.8363219304
-"tgn.peso_2027","tgn.peso_2027","%","23,0",1,22.9955940326916
-"descentralizadas.peso_2026","descentralizadas.peso_2026","%","17,1",1,17.1274435384229
-"descentralizadas.peso_2027","descentralizadas.peso_2027","%","14,0",1,14.0425643274305
-"ministerios.peso_2026","ministerios.peso_2026","%","10,3",1,10.2880489956087
-"ministerios.peso_2027","ministerios.peso_2027","%","8,8",1,8.79238560938018
+"municipios.dep25.n","Municipios cuyo gasto 2026 dependía en 25 % o más de transferencias de capital, cuántos son","número","55",0,55
+"municipios.dep25.pierden","Municipios cuyo gasto 2026 dependía en 25 % o más de transferencias de capital, cuántos pierden en términos reales","número","49",0,49
+"municipios.dep25.mediana_real","Municipios cuyo gasto 2026 dependía en 25 % o más de transferencias de capital, variación real mediana","%","-28,8",1,-28.752574060427
+"municipios.dep25.mediana_caida_real","Municipios cuyo gasto 2026 dependía en 25 % o más de transferencias de capital, caída real mediana, en positivo","%","28,8",1,28.752574060427
+"municipios.dep0.n","Municipios sin transferencias de capital en 2026, cuántos son","número","132",0,132
+"municipios.dep0.pierden","Municipios sin transferencias de capital en 2026, cuántos pierden en términos reales","número","53",0,53
+"municipios.dep0.mediana_real","Municipios sin transferencias de capital en 2026, variación real mediana","%","3,7",1,3.71822617051271
+"municipios.dep0.mediana_caida_real","Municipios sin transferencias de capital en 2026, caída real mediana, en positivo","%","-3,7",1,-3.71822617051271
+"situacion.entidades","Entidades con presupuesto en los dos años, sin YPFB ni el Tesoro","número","571",0,571
+"situacion.menos_bolivianos","Entidades que reciben menos bolivianos que en 2026 (sin YPFB ni el TGN)","número","230",0,230
+"situacion.bajo_inflacion","Entidades que reciben más bolivianos que en 2026, pero crecen menos que la inflación esperada (sin YPFB ni el TGN)","número","141",0,141
+"situacion.sobre_inflacion","Entidades que crecen más que la inflación esperada de 10,7 % (sin YPFB ni el TGN)","número","200",0,200
+"gobernaciones.var_real","Gobernaciones, variación real 2026-2027 (en bolivianos de 2026)","%","5,5",1,5.53612156490875
+"gobernaciones.var_nominal","Gobernaciones, variación nominal 2026-2027","%","16,8",1,16.828486572354
+"gobernaciones.caida_real","Gobernaciones, caída real 2026-2027, en positivo","%","-5,5",1,-5.53612156490875
+"gobernaciones.2027","Gobernaciones, 2027 (proyecto)","millones de Bs","10.003",0,10002.834691
+"gobernaciones.2026","Gobernaciones, 2026 (presupuesto inicial)","millones de Bs","8.562",0,8561.982599
+"municipios.var_real","Municipios y autonomías indígenas y regional, variación real 2026-2027 (en bolivianos de 2026)","%","-4,5",1,-4.54349934198626
+"municipios.var_nominal","Municipios y autonomías indígenas y regional, variación nominal 2026-2027","%","5,7",1,5.67034622842122
+"municipios.caida_real","Municipios y autonomías indígenas y regional, caída real 2026-2027, en positivo","%","4,5",1,4.54349934198626
+"municipios.2027","Municipios y autonomías indígenas y regional, 2027 (proyecto)","millones de Bs","20.429",0,20429.169425
+"municipios.2026","Municipios y autonomías indígenas y regional, 2026 (presupuesto inicial)","millones de Bs","19.333",0,19332.925607
+"universidades.var_real","Universidades públicas, variación real 2026-2027 (en bolivianos de 2026)","%","-6,4",1,-6.42226122562762
+"universidades.var_nominal","Universidades públicas, variación nominal 2026-2027","%","3,6",1,3.59055682323022
+"universidades.caida_real","Universidades públicas, caída real 2026-2027, en positivo","%","6,4",1,6.42226122562762
+"universidades.2027","Universidades públicas, 2027 (proyecto)","millones de Bs","6.724",0,6724.185071
+"universidades.2026","Universidades públicas, 2026 (presupuesto inicial)","millones de Bs","6.491",0,6491.117798
+"cajas.var_real","Cajas de salud (seguridad social), variación real 2026-2027 (en bolivianos de 2026)","%","-9,9",1,-9.91171628016343
+"cajas.var_nominal","Cajas de salud (seguridad social), variación nominal 2026-2027","%","-0,3",1,-0.272269922140911
+"cajas.caida_real","Cajas de salud (seguridad social), caída real 2026-2027, en positivo","%","9,9",1,9.91171628016343
+"cajas.2027","Cajas de salud (seguridad social), 2027 (proyecto)","millones de Bs","8.911",0,8911.294065
+"cajas.2026","Cajas de salud (seguridad social), 2026 (presupuesto inicial)","millones de Bs","8.936",0,8935.623079
+"ministerios.var_real","Nivel central: ministerios, órganos del Estado y control, variación real 2026-2027 (en bolivianos de 2026)","%","-12,7",1,-12.6784383610687
+"ministerios.var_nominal","Nivel central: ministerios, órganos del Estado y control, variación nominal 2026-2027","%","-3,3",1,-3.33503126570307
+"ministerios.caida_real","Nivel central: ministerios, órganos del Estado y control, caída real 2026-2027, en positivo","%","12,7",1,12.6784383610687
+"ministerios.2027","Nivel central: ministerios, órganos del Estado y control, 2027 (proyecto)","millones de Bs","21.753",0,21752.974055
+"ministerios.2026","Nivel central: ministerios, órganos del Estado y control, 2026 (presupuesto inicial)","millones de Bs","22.503",0,22503.471878
+"descentralizadas.var_real","Nivel central: entidades descentralizadas, variación real 2026-2027 (en bolivianos de 2026)","%","-16,2",1,-16.2274628986341
+"descentralizadas.var_nominal","Nivel central: entidades descentralizadas, variación nominal 2026-2027","%","-7,3",1,-7.26380142878801
+"descentralizadas.caida_real","Nivel central: entidades descentralizadas, caída real 2026-2027, en positivo","%","16,2",1,16.2274628986341
+"descentralizadas.2027","Nivel central: entidades descentralizadas, 2027 (proyecto)","millones de Bs","34.742",0,34742.28168
+"descentralizadas.2026","Nivel central: entidades descentralizadas, 2026 (presupuesto inicial)","millones de Bs","37.464",0,37463.560309
+"otras_empresas.var_real","Otras empresas públicas (sin YPFB), variación real 2026-2027 (en bolivianos de 2026)","%","-12,3",1,-12.3068952277289
+"otras_empresas.var_nominal","Otras empresas públicas (sin YPFB), variación nominal 2026-2027","%","-2,9",1,-2.92373301709593
+"otras_empresas.caida_real","Otras empresas públicas (sin YPFB), caída real 2026-2027, en positivo","%","12,3",1,12.3068952277289
+"otras_empresas.2027","Otras empresas públicas (sin YPFB), 2027 (proyecto)","millones de Bs","25.206",0,25206.137075
+"otras_empresas.2026","Otras empresas públicas (sin YPFB), 2026 (presupuesto inicial)","millones de Bs","25.965",0,25965.292917
+"ypfb.peso_2026","YPFB, gasto consolidado, peso en el gasto consolidado total, 2026","%","20,1",1,20.0718531937675
+"ypfb.peso_2027","YPFB, gasto consolidado, peso en el gasto consolidado total, 2027","%","25,4",1,25.3612042435426
+"tgn.peso_2026","Tesoro General de la Nación (TGN), gasto consolidado, peso en el gasto consolidado total, 2026","%","20,8",1,20.8363219304
+"tgn.peso_2027","Tesoro General de la Nación (TGN), gasto consolidado, peso en el gasto consolidado total, 2027","%","23,0",1,22.9955940326916
+"descentralizadas.peso_2026","Nivel central: entidades descentralizadas, peso en el gasto consolidado total, 2026","%","17,1",1,17.1274435384229
+"descentralizadas.peso_2027","Nivel central: entidades descentralizadas, peso en el gasto consolidado total, 2027","%","14,0",1,14.0425643274305
+"ministerios.peso_2026","Nivel central: ministerios, órganos del Estado y control, peso en el gasto consolidado total, 2026","%","10,3",1,10.2880489956087
+"ministerios.peso_2027","Nivel central: ministerios, órganos del Estado y control, peso en el gasto consolidado total, 2027","%","8,8",1,8.79238560938018
 "territorios.recursos.var_nominal","Transferencias del sector público y regalías de gobernaciones y municipios","%","27,3",1,27.2894483806548
-"territorios.regalias.2026","territorios.regalias.2026","millones de Bs","3.027",0,3027.319438
-"territorios.regalias.2027","territorios.regalias.2027","millones de Bs","6.441",0,6440.526983
+"territorios.regalias.2026","Regalías que presupuestan gobernaciones y municipios, 2026 (presupuesto inicial)","millones de Bs","3.027",0,3027.319438
+"territorios.regalias.2027","Regalías que presupuestan gobernaciones y municipios, 2027 (proyecto)","millones de Bs","6.441",0,6440.526983
 "territorios.activos_financieros.2026","Incremento de la inversión financiera (disponibilidades y otros activos): recursos que no se programan como gasto","millones de Bs","513",0,512.880514
-"territorios.activos_financieros.2027","territorios.activos_financieros.2027","millones de Bs","3.446",0,3445.796686
+"territorios.activos_financieros.2027","Incremento de la inversión financiera (disponibilidades y otros activos): recursos que no se programan como gasto, 2027 (proyecto)","millones de Bs","3.446",0,3445.796686
 "municipios.inversion.2026","Formación bruta de capital fijo de municipios y autonomías","millones de Bs","3.361",0,3361.120215
-"municipios.inversion.2027","municipios.inversion.2027","millones de Bs","2.886",0,2885.975191
-"municipios.inversion.var_nominal","municipios.inversion.var_nominal","%","-14,1",1,-14.1365078785199
-"municipios.inversion.var_real","municipios.inversion.var_real","%","-22,4",1,-22.4358698089611
-"municipios.corriente.var_nominal","municipios.corriente.var_nominal","%","22,9",1,22.9395198857086
-"territorios.gasto.var_nominal","territorios.gasto.var_nominal","%","9,0",1,9.04713404172563
-"dep.chuquisaca.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","-0,2",1,-0.176377253664917
-"dep.la_paz.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","3,8",1,3.81355922085747
-"dep.cochabamba.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","-8,2",1,-8.15506927246561
-"dep.oruro.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","-1,8",1,-1.82671212362046
-"dep.potosi.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","10,4",1,10.4473052457646
-"dep.tarija.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","-7,8",1,-7.840948670892
-"dep.santa_cruz.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","-8,4",1,-8.43813136379179
-"dep.beni.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","0,0",1,0.013252680110698
-"dep.pando.pc_var_real","Gasto por habitante de gobernación, municipios y universidad","%","5,2",1,5.23718508229001
+"municipios.inversion.2027","Formación bruta de capital fijo de municipios y autonomías, 2027 (proyecto)","millones de Bs","2.886",0,2885.975191
+"municipios.inversion.var_nominal","Formación bruta de capital fijo de municipios y autonomías, variación nominal 2026-2027","%","-14,1",1,-14.1365078785199
+"municipios.inversion.var_real","Formación bruta de capital fijo de municipios y autonomías, variación real 2026-2027 (en bolivianos de 2026)","%","-22,4",1,-22.4358698089611
+"municipios.corriente.var_nominal","Gasto corriente de municipios y autonomías, variación nominal 2026-2027","%","22,9",1,22.9395198857086
+"territorios.gasto.var_nominal","Gasto consolidado de gobernaciones, municipios y autonomías, variación nominal 2026-2027","%","9,0",1,9.04713404172563
+"dep.chuquisaca.pc_var_real","Chuquisaca, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","-0,2",1,-0.176377253664917
+"dep.la_paz.pc_var_real","La Paz, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","3,8",1,3.81355922085747
+"dep.cochabamba.pc_var_real","Cochabamba, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","-8,2",1,-8.15506927246561
+"dep.oruro.pc_var_real","Oruro, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","-1,8",1,-1.82671212362046
+"dep.potosi.pc_var_real","Potosí, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","10,4",1,10.4473052457646
+"dep.tarija.pc_var_real","Tarija, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","-7,8",1,-7.840948670892
+"dep.santa_cruz.pc_var_real","Santa Cruz, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","-8,4",1,-8.43813136379179
+"dep.beni.pc_var_real","Beni, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","0,0",1,0.013252680110698
+"dep.pando.pc_var_real","Pando, gasto por habitante de gobernación, municipios y universidad, variación real 2026-2027","%","5,2",1,5.23718508229001
 "agregado_con_financiamiento.2027","Suma sin consolidar de gastos y usos de fondos de todas las entidades, financieras incluidas","millones de Bs","411.120",0,411120.406152
-"amortizaciones.2027","amortizaciones.2027","millones de Bs","55.561",0,55561.443194
-"validacion.cuadro2.coinciden","validacion.cuadro2.coinciden","número","32",0,32
-"validacion.cuadro2.total","validacion.cuadro2.total","número","32",0,32
-"entidades.2026","entidades.2026","número","602",0,602
-"entidades.2027","entidades.2027","número","599",0,599
+"amortizaciones.2027","Amortizaciones de deuda de todas las entidades, 2027 (no son gasto)","millones de Bs","55.561",0,55561.443194
+"validacion.cuadro2.coinciden","Montos del Cuadro N° 2 (ministerios, 2026 y 2027) que coinciden al décimo de millón","número","32",0,32
+"validacion.cuadro2.total","Montos comparados con el Cuadro N° 2 de la exposición de motivos","número","32",0,32
+"entidades.2026","Entidades con flujo financiero institucional en el Tomo II, 2026","número","602",0,602
+"entidades.2027","Entidades con flujo financiero institucional en el Tomo II, 2027","número","599",0,599
 "reformulado.var","Vigente al 30-09-2026 frente al aprobado (agregado, todas las entidades)","%","6,2",1,6.15463499925264
 "reformulado.gobernaciones.var","Vigente al 30-09-2026 frente al aprobado, gobernaciones","%","23,3",1,23.2571410074735
 "reformulado.municipios.var","Vigente al 30-09-2026 frente al aprobado, municipios y autonomías indígenas","%","19,9",1,19.9079129641857
 "historia.inversion.ejecutada_pct","Inversión en proyectos devengada como % de la aprobada, 2016-2025","%","64,7",1,64.6774600192219
 "historia.inversion.ejecutada_pct_2025","Inversión en proyectos devengada como % de la aprobada, 2025","%","51,5",1,51.4910990515799
 "historia.vigente_sobre_inicial","Cuánto supera en promedio el presupuesto vigente al aprobado, 2016-2025 (agregado)","%","13,8",1,13.7722250780641
-"validacion.cuadro2.ministerios","validacion.cuadro2.ministerios","número","16",0,16
+"validacion.cuadro2.ministerios","Ministerios comparables del Cuadro N° 2","número","16",0,16
 "validacion.consolidado.dif_2026","Cuánto menor es nuestro consolidado que el oficial","%","2,6",1,2.61540425462609
-"validacion.consolidado.dif_2027","validacion.consolidado.dif_2027","%","1,0",1,1.0307985528506
+"validacion.consolidado.dif_2027","Cuánto menor es nuestro consolidado que el oficial, 2027","%","1,0",1,1.0307985528506
 "oficial.consolidado.2027","Gasto consolidado oficial 2027 (flujo financiero del sector público)","millones de Bs","249.984",0,249983.790516
-"validacion.aprobado.cruzadas","validacion.aprobado.cruzadas","número","588",0,588
-"validacion.aprobado.coinciden","validacion.aprobado.coinciden","número","582",0,582
-"validacion.aprobado.difieren","validacion.aprobado.difieren","número","6",0,6
+"validacion.aprobado.cruzadas","Entidades de 2026 cruzadas con el reporte de ejecución del SIGEP","número","588",0,588
+"validacion.aprobado.coinciden","Entidades de 2026 que coinciden al boliviano con el Ppto. Aprobado del reporte de ejecución","número","582",0,582
+"validacion.aprobado.difieren","Entidades de 2026 que no coinciden al boliviano con el Ppto. Aprobado del reporte de ejecución","número","6",0,6
 "validacion.aprobado.max_pct","Mayor diferencia entre las que no coinciden al boliviano","%","3,4",1,3.36716453502408
-"inflacion.2027","inflacion.2027","%","10,7",1,10.7
-"deflactor.2027","deflactor.2027","","1,107",3,1.107
+"inflacion.2027","Inflación esperada a fin de 2027 (Cuadro N° 1 del proyecto)","%","10,7",1,10.7
+"deflactor.2027","Deflactor 2027: 1 + inflación esperada","","1,107",3,1.107
 "inflacion.fmi_fin_2027","Inflación a fin de 2027 del FMI (la misma del proyecto)","%","10,7",1,10.7
 "inflacion.fmi_promedio_2027","Inflación de promedio anual 2027 del FMI","%","15,8",1,15.8
 "sensibilidad.total.var_real","Total, con la inflación promedio del FMI","%","-2,3",1,-2.3242279857683
 "sensibilidad.resto.caida_real","Resto del Estado, caída con la inflación promedio del FMI, en positivo","%","14,6",1,14.6364220726825
 "sensibilidad.obras.caida_real","Inversión, caída con la inflación promedio del FMI, en positivo","%","33,0",1,32.966412318292
 "sensibilidad.gobernaciones.var_real","Gobernaciones, con la inflación promedio del FMI","%","0,9",1,0.888157661791
-"produccion.caida_real","-produccion.var_real, en positivo","%","54,1",1,54.0673359994773
-"obras.caida_nominal","-obras.var_nominal, en positivo","%","22,4",1,22.3751054645822
-"obras.caida_real","-obras.var_real, en positivo","%","29,9",1,29.8781440511131
-"municipios.inversion.caida_real","-municipios.inversion.var_real, en positivo","%","22,4",1,22.4358698089611
-"resto.economica.caida_real","-resto.economica.var_real, en positivo","%","22,0",1,22.0338532996981
-"resto.social.caida_real","-resto.social.var_real, en positivo","%","4,3",1,4.32663386846441
-"resto.economica.caida_nominal","-resto.economica.var_nominal, en positivo","%","13,7",1,13.6914756027658
-"sensibilidad.total.caida_real","-sensibilidad.total.var_real, en positivo","%","2,3",1,2.3242279857683
-"tipo_cambio.2026","tipo_cambio.2026","Bs/USD","6,96",2,6.96
-"tipo_cambio.2027","tipo_cambio.2027","Bs/USD","12,02",2,12.02
+"produccion.caida_real","Ministerio de Producción Sostenible, Medio Ambiente y Agua, con los que absorbe, variación real 2026-2027 (en bolivianos de 2026); caída en positivo","%","54,1",1,54.0673359994773
+"obras.caida_nominal","Inversión de todo el Estado (formación bruta de capital fijo), variación nominal 2026-2027; caída en positivo","%","22,4",1,22.3751054645822
+"obras.caida_real","Inversión de todo el Estado (formación bruta de capital fijo), variación real 2026-2027 (en bolivianos de 2026); caída en positivo","%","29,9",1,29.8781440511131
+"municipios.inversion.caida_real","Formación bruta de capital fijo de municipios y autonomías, variación real 2026-2027 (en bolivianos de 2026); caída en positivo","%","22,4",1,22.4358698089611
+"resto.economica.caida_real","Resto del Estado, políticas económicas (función asignada), variación real 2026-2027 (en bolivianos de 2026); caída en positivo","%","22,0",1,22.0338532996981
+"resto.social.caida_real","Resto del Estado, políticas sociales (función asignada), variación real 2026-2027 (en bolivianos de 2026); caída en positivo","%","4,3",1,4.32663386846441
+"resto.economica.caida_nominal","Resto del Estado, políticas económicas (función asignada), variación nominal 2026-2027; caída en positivo","%","13,7",1,13.6914756027658
+"sensibilidad.total.caida_real","Total, con la inflación promedio del FMI; caída en positivo","%","2,3",1,2.3242279857683
+"tipo_cambio.2026","Tipo de cambio con que se armó el PGE 2026","Bs/USD","6,96",2,6.96
+"tipo_cambio.2027","Tipo de cambio con que se armó el proyecto 2027","Bs/USD","12,02",2,12.02
+"ypfb.usd.2026","Gasto consolidado de YPFB en dólares (6,96)","millones de USD","6.308",0,6308.04431206897
+"ypfb.usd.2027","Gasto consolidado de YPFB en dólares (12,02)","millones de USD","5.220",0,5220.08192579035
+"ypfb.usd.caida","Caída del presupuesto de YPFB en dólares, en positivo","%","17,2",1,17.24722168164
+"emapa.ventas.2026","Ingresos de operación de EMAPA","millones de Bs","3.165",0,3164.901467
+"emapa.ventas.2027","Ingresos de operación de EMAPA, 2027 (proyecto)","millones de Bs","1.415",0,1414.559704
+"mutun.ventas.2026","Ingresos de operación del Mutún","millones de Bs","1.428",0,1427.580767
+"mutun.ventas.2027","Ingresos de operación del Mutún, 2027 (proyecto)","millones de Bs","411",0,411.330988
+"emapa.transferencias.2026","Transferencias corrientes que recibe EMAPA del sector público","millones de Bs","826",0,825.73646
+"emapa.transferencias.2027","Transferencias corrientes que recibe EMAPA del sector público, 2027 (proyecto)","millones de Bs","0",0,0
+"sedem.aportes_capital.2026","Aportes de capital que recibe SEDEM","millones de Bs","1.761",0,1761.266223
+"sedem.aportes_capital.2027","Aportes de capital que recibe SEDEM, 2027 (proyecto)","millones de Bs","200",0,199.889704
+"gestora.recibe.2027","Transferencias que recibe la Gestora del sector público en 2027 (bono PEPE II)","millones de Bs","1.287",0,1287.477438
+"resto.proteccion.sin_gestora.var_nominal","Protección social sin YPFB, el TGN ni la Gestora","%","1,2",1,1.18559837771448
+"resto.proteccion.gestora.pct_aumento","Parte del aumento de la protección social que es de la Gestora","%","96,9",1,96.8689820593056
+"obras_publicas.vigente_veces","Vigente 2026 al 30-09 / aprobado, Ministerio de Obras Públicas (agregado)","veces","2,7",1,2.71167688659177
+"gestora.vigente_veces","Vigente 2026 al 30-09 / aprobado, Gestora (agregado)","veces","4,8",1,4.79681747127496
+"gobernaciones.regalias.2026","Regalías que presupuestan las 9 gobernaciones","millones de Bs","2.537",0,2537.493933
+"gobernaciones.regalias.2027","Regalías que presupuestan las 9 gobernaciones, 2027 (proyecto)","millones de Bs","5.415",0,5414.565003
+"gad_cochabamba.var_nominal","Gobernación de cochabamba","%","1,8",1,1.79773994745687
+"gad_tarija.var_nominal","Gobernación de tarija","%","6,9",1,6.85199955457736
+"gad_chuquisaca.var_nominal","Gobernación de chuquisaca","%","10,3",1,10.2903130796538
+"situacion.sobre_inflacion_fmi","Entidades que crecen más que la inflación promedio del FMI (15,8 %)","número","141",0,141
