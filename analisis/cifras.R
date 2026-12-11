@@ -393,6 +393,8 @@ cifra("vigente.ypfb_tgn.caida", -vv(filter(cv, codigo %in% c(99, 513))), "%", "Y
 # Comparación con el gasto consolidado oficial (flujo financiero del sector público, Tomo I) y la subvención anunciada
 cifra("oficial.consolidado.2026", tot$oficial[tot$anio == 2026], "MBs", "Gasto consolidado oficial 2026 (flujo financiero del sector público)")
 cifra("oficial.consolidado.var_nominal", nom(tot$oficial[tot$anio == 2026], tot$oficial[tot$anio == 2027]), "%", "Crecimiento del gasto consolidado oficial")
+PRESUPUESTO_CONSOLIDADO_OFICIAL_2027 <- 335139.8   # 'presupuesto consolidado' del art. 2 del PL 003 (con amortizaciones y entidades financieras)
+cifra("oficial.presupuesto_consolidado.2027", PRESUPUESTO_CONSOLIDADO_OFICIAL_2027, "MBs", "Presupuesto consolidado que difundió el Gobierno (art. 2 del PL 003)")
 SUBVENCION_GASOLINA_2027 <- 11000   # Bs millones que anunció el ministro Morales para la gasolina y el GNV (El País, 31-oct-2026)
 cifra("subvencion.anunciada.2027", SUBVENCION_GASOLINA_2027, "MBs", "Subvención a la gasolina y el GNV que anunció el ministro (prensa)")
 cifra("total.var_nominal_sin_subvencion", nom(t26, t27 - SUBVENCION_GASOLINA_2027), "%", "Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN")

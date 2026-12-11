@@ -378,6 +378,7 @@
 "vigente.ypfb_tgn.caida","YPFB y TGN frente al vigente 2026, en positivo","%","21,0",1,20.9716030018251
 "oficial.consolidado.2026","Gasto consolidado oficial 2026 (flujo financiero del sector público)","millones de Bs","224.609",0,224608.525799
 "oficial.consolidado.var_nominal","Crecimiento del gasto consolidado oficial","%","11,3",1,11.2975518746373
+"oficial.presupuesto_consolidado.2027","Presupuesto consolidado que difundió el Gobierno (art. 2 del PL 003)","millones de Bs","335.140",0,335139.8
 "subvencion.anunciada.2027","Subvención a la gasolina y el GNV que anunció el ministro (prensa)","millones de Bs","11.000",0,11000
 "total.var_nominal_sin_subvencion","Crecimiento del total si se quitan los Bs 11.000 M, por si están en los otros gastos del TGN","%","8,1",1,8.07960714374754
 "situacion.sobre_inflacion_fmi","Entidades que crecen más que la inflación promedio del FMI (15,8 %)","número","141",0,141
